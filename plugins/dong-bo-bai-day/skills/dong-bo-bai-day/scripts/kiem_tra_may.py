@@ -2,16 +2,16 @@
 """Kiểm tra máy đã đủ công cụ chưa.
     python kiem_tra_may.py          chỉ kiểm tra
     python kiem_tra_may.py --cai    cài phần còn thiếu (cho riêng người dùng này)"""
-import importlib.util, os, shutil, subprocess, sys
+import importlib.util, os, shutil, site, subprocess, sys
 
 sys.stdout.reconfigure(encoding="utf-8")
-CAN = [("docx", "python-docx", "tạo file Word"), ("pptx", "python-pptx", "tạo slide"), ("PIL", "pillow", "vẽ khung video"), ("edge_tts", "edge-tts", "giọng đọc tiếng Việt"), ("gtts", "gTTS", "giọng đọc dự phòng"), ("pypdf", "pypdf", "đọc file PDF"), ("openpyxl", "openpyxl", "đọc file Excel")]
+CAN = [("docx", "python-docx", "tạo file Word"), ("pptx", "python-pptx", "tạo slide"), ("PIL", "pillow", "vẽ khung video"), ("pypdf", "pypdf", "đọc file PDF"), ("openpyxl", "openpyxl", "đọc file Excel")]
 co = lambda m: importlib.util.find_spec(m) is not None
 co_ff = lambda: bool(shutil.which("ffmpeg")) or co("imageio_ffmpeg")
 def thieu(): return [p for m, p, _ in CAN if not co(m)] + ([] if co_ff() else ["imageio-ffmpeg"])
-if sys.version_info < (3, 9): sys.exit(f"Python {sys.version.split()[0]} quá cũ. Cần từ 3.9 trở lên: https://www.python.org/downloads/")
+if sys.version_info < (3, 10): sys.exit(f"Python {sys.version.split()[0]} quá cũ. Cần từ 3.10 trở lên: https://www.python.org/downloads/")
 t = thieu()
-if t and "--cai" in sys.argv: print("Đang cài:", ", ".join(t)); subprocess.run([sys.executable, "-m", "pip", "install", "--user", "-q", *t] if sys.prefix == sys.base_prefix else [sys.executable, "-m", "pip", "install", "-q", *t]); importlib.invalidate_caches(); t = thieu()
+if t and "--cai" in sys.argv: print("Đang cài:", ", ".join(t)); subprocess.run([sys.executable, "-m", "pip", "install", "--user", "-q", *t] if sys.prefix == sys.base_prefix else [sys.executable, "-m", "pip", "install", "-q", *t]); site.addsitedir(site.getusersitepackages()); importlib.invalidate_caches(); t = thieu()
 print(f"[ĐỦ] Python {sys.version.split()[0]}")
 for m, p, d in CAN: print(f"[{'ĐỦ' if co(m) else 'THIẾU'}] {p}: {d}")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import doc_loi
