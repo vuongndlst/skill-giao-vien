@@ -25,7 +25,7 @@ Dùng khi trường không cho tạo mã. Cần extension Claude in Chrome và g
 1. Mở `<link_khoa>/content_migrations`.
 2. Content Type: **Canvas Course Export Package**.
 3. Chọn file `<ma>_Canvas.imscc` bằng công cụ tải file của trình duyệt. Công cụ báo file quá lớn hoặc không chọn được thì nhờ giáo viên bấm Choose File và chọn file đó.
-4. Chọn **All content**, bấm Import, chờ Completed.
+4. Chọn **All content**, bấm **Add to Import Queue** (bản cũ ghi Import), chờ Completed.
 
 ## Kiểm tra sau khi nhập
 

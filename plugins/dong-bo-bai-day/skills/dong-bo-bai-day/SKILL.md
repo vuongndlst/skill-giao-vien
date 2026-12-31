@@ -11,6 +11,8 @@ Mọi sản phẩm sinh từ **một file** `bai_day.json`. Sửa nội dung th�
 
 `S` bên dưới là thư mục chứa file SKILL.md này. Gọi Python bằng `python`, `py` hoặc `python3`, tùy máy.
 
+**Xưng hô.** Nói với người dùng là "thầy cô", xưng "Claude" hoặc bỏ chủ ngữ. Biết rõ người dùng muốn được gọi là thầy hay cô thì gọi đúng vậy, không tự đoán theo tên. Chữ dành cho học sinh trong bài dùng "bạn", "em" hoặc "con", theo đúng cách khóa học đang dùng.
+
 ## Giáo viên cần đưa gì
 
 | Thông tin | Nếu thiếu |
@@ -32,7 +34,7 @@ Chỉ hỏi **một lần**, gộp mọi câu còn thiếu. Đủ thông tin th�
 python "S/scripts/kiem_tra_may.py"
 ```
 
-Thiếu gì thì chạy thêm `--cai`. Lần đầu dùng, đọc [references/cai-dat.md](references/cai-dat.md).
+Báo đủ thì làm tiếp. Thiếu gì thì nói cho thầy cô biết rồi chạy thêm `--cai`: thư viện, ffmpeg và giọng đọc VieNeu (khoảng 1,5 GB) cài **một lần**, các tuần sau không cần nữa. Người que, bảng, sơ đồ cho video có sẵn trong skill. Chi tiết: [references/cai-dat.md](references/cai-dat.md).
 
 ### 2. Đọc đầu vào
 
@@ -57,10 +59,20 @@ Nguyên tắc nội dung:
 - Rubric mô tả điều **nhìn thấy được trong bài làm**, không viết "tốt", "khá" chung chung.
 - **Chi tiết ngang bài mẫu.** Mỗi ý có ví dụ giải mẫu, lỗi hay gặp, câu hỏi kiểm tra. Bài nhóm có tình huống, dữ liệu cho sẵn, đáp án và phần "nhìn kỹ những chỗ này". Đừng nén bài cho nhanh.
 - Ví dụ trong sổ tay và bài mẫu phải **khác** đề bài tập, để học sinh hiểu cách làm chứ không chép.
+- **Lời đọc video** viết từ tiếng Anh đúng chính tả (`Canvas`, `Regression`), không phiên âm kiểu "can vợt". Từ dễ nhầm với tiếng Việt và chữ viết tắt thì bọc thẻ: `<en>Do</en>`, `<en>M A E</en>`. Xem mục "Giọng đọc" trong `bai-day-json.md`.
+- **Hình thật** khi dạy thao tác trên phần mềm, trang web, dụng cụ: dùng ảnh chụp thật, cắt bỏ tên, ảnh đại diện, điểm. Vẽ minh họa thì ghi rõ là minh họa.
 - Học sinh làm trước, giải thích sau: cho đoán, tìm lỗi, tìm quy tắc.
 - Không đưa tên, điểm, ảnh học sinh vào bất kỳ sản phẩm nào.
 
 ### 4. Dựng trọn bộ
+
+Soát phát âm trước khi dựng video. Lệnh này in phiên âm từng từ tiếng Anh và báo từ nghi đọc sai:
+
+```
+python "S/scripts/doc_loi.py" --xem bai_day.json
+```
+
+Rồi dựng:
 
 ```
 python "S/scripts/dung_bo.py" bai_day.json San_pham --video --pdf
@@ -73,7 +85,7 @@ Lần dựng nháp bỏ `--video --pdf` cho nhanh. Bộ dựng dừng lại nế
 Mở và nhìn thật, không chỉ tin báo cáo:
 
 - PDF của slide, giáo án, phiếu: chữ tràn, bảng vỡ, trang trống.
-- Mỗi cảnh video một khung hình: chữ đủ dấu, không đè nhau. Báo cáo ghi rõ đã dùng giọng đọc nào.
+- Mỗi cảnh video một khung hình: chữ đủ dấu, không đè nhau. Báo cáo phải ghi giọng VieNeu hoặc giọng thầy cô tự thu; ghi "giọng dự phòng" thì chạy `doc_loi.py --cai` rồi dựng lại, vì giọng dự phòng đọc tiếng Anh sai.
 - `Web/index.html`: đi hết bài một lượt, thử cả khung điện thoại.
 - `*_Canvas_xem_thu.html`: đối chiếu với tuần trước của khóa.
 

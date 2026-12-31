@@ -100,6 +100,9 @@ def do_day(b):
     can(all(x.get("chot") for x in sl if x["kieu"] not in ("tu_kiem_tra", "ghi_nho")), "mỗi slide nội dung cần câu chốt 'chot' ở cuối trang.")
     if v:
         can(len(v) >= 9, f"video có {len(v)} cảnh, cần ít nhất 9."); tu = sum(len(x["loi"].split()) for x in v); can(tu >= 300, f"lời video có {tu} tiếng, cần ít nhất 300 (khoảng 2 phút).")
+        import doc_loi
+        for x in v:
+            for t_ in doc_loi.BOI.findall(doc_loi.bo_the(x["loi"])): can(False, f"lời video viết tiếng Anh kiểu bồi '{t_}'. Viết đúng chính tả, từ dễ đọc nhầm bọc <en>...</en>.")
         can(sum(any(x.get(k) for k in ("hinh", "bang", "cong_thuc", "the", "so_sanh")) for x in v) >= 6, "video cần ít nhất 6 cảnh có hình, bảng, công thức hoặc thẻ."); can(any(x.get("thu") for x in v), "video cần một chỗ cho học sinh dừng lại tự làm ('thu' và 'dung_lai').")
     for x in sl:
         if x["kieu"] == "tu_kiem_tra": can(0 < x.get("cau", 0) <= len(b["quiz"]) and "so" not in b["quiz"][x["cau"] - 1], f"slide '{x['tieu_de']}' phải trỏ tới một câu trắc nghiệm trong quiz ('cau').")
@@ -604,6 +607,7 @@ def main():
     if "--video" in sys.argv and b.get("video"):
         import dung_video; vid = n("Video.mp4"); dl, nguon = dung_video.dung(b, vid, os.path.dirname(os.path.abspath(a[0]))); db = dung_video.do_tieng(vid)
         bao(f"Video: {dl:.0f} giây, lời đọc: {nguon}, phụ đề .srt và .vtt")
+        if "dự phòng" in nguon: ly.append("Video đang dùng giọng dự phòng, đọc tiếng Anh chưa chuẩn. Chạy doc_loi.py --cai một lần rồi dựng lại.")
         if db < -50 or nguon == "KHÔNG CÓ LỜI": ly.append("Video chưa có đủ lời đọc. Thử chạy lại khi mạng ổn, hoặc tự thu âm từng cảnh vào thư mục loi_doc (01.mp3, 02.mp3...).")
         if os.path.getsize(vid) > 150e6: nhac.append("Video nặng hơn 150 MB, nên đăng YouTube rồi điền link.")
     elif b.get("video"): nhac.append("Chưa dựng video. Thêm --video khi chạy.")
@@ -627,7 +631,7 @@ def main():
     lc, m = canvas(b, n("Canvas.imscc"), n("Phieu_hoc_tap.docx"), [n("Giao_an.docx"), n("Slide.pptx"), n("Phieu_dap_an.docx"), n("Kahoot.xlsx")], [(n("Phieu_bao_cao.docx"), "Phiếu báo cáo (file Word để điền)"), (n("Rubric.docx"), "Rubric")] + ([(tep("So_tay.docx"), "Sổ tay")] if b.get("so_tay") else []), vid, lk, [(n("Slide.pdf"), "Slide cho học sinh (có đáp án tự kiểm tra)")] if os.path.exists(n("Slide.pdf")) else []); lc = ly + lc
     bao(f"Gói Canvas: {m} mục, có rubric chấm điểm, tất cả chưa công bố")
     bc = [f"# Kiểm tra {b['ma']}: {b['ten']}", "", f"- Lỗi: {len(lc)}", f"- Nhắc: {len(nhac)}", ""] + [f"- LỖI: {x}" for x in lc] + [f"- Nhắc: {x}" for x in nhac]
-    bc += ["", "## Giáo viên cần tự duyệt", "", "- [ ] Kiến thức đúng và vừa sức lớp mình", "- [ ] Generalization đúng ý mình muốn học sinh hiểu", "- [ ] Rubric: đọc từng mức, chấm thử một bài", "- [ ] Tự làm quiz một lượt, đáp án đúng", "- [ ] Nghe hết video, lời đọc đúng thuật ngữ", "- [ ] Mở website trên điện thoại và máy tính", "- [ ] Nhập Canvas vào khóa thử, xem bằng Student View, rồi mới Publish"]
+    bc += ["", "## Giáo viên cần tự duyệt", "", "- [ ] Kiến thức đúng và vừa sức lớp mình", "- [ ] Generalization đúng ý mình muốn học sinh hiểu", "- [ ] Rubric: đọc từng mức, chấm thử một bài", "- [ ] Tự làm quiz một lượt, đáp án đúng", "- [ ] Nghe hết video, lời đọc đúng thuật ngữ", "- [ ] Mở website trên điện thoại và máy tính", "- [ ] Nhập Canvas vào khóa thử, xem bằng View as Student, rồi mới Publish"]
     open(n("Bao_cao_kiem_tra.md"), "w", encoding="utf-8").write("\n".join(bc) + "\n")
     for x in lc: print("LỖI:", x)
     for x in nhac: print("Nhắc:", x)

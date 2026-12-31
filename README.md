@@ -1,16 +1,18 @@
 # Skill Claude cho giáo viên
 
-Bạn đưa tài liệu bài học và link khóa Canvas. Claude soạn trọn một module tuần rồi đưa lên Canvas.
+Thầy cô đưa tài liệu bài học và link khóa Canvas. Claude soạn trọn một module tuần rồi đưa lên Canvas.
 
 Bộ sản phẩm của một tuần:
 
 - Trên máy: giáo án, slide PowerPoint, phiếu học tập, đáp án, rubric, phiếu báo cáo, sổ tay, Kahoot, video có lời đọc và phụ đề.
 - Trên mạng: website tự học có chứng chỉ (GitHub Pages), video (YouTube).
-- Trên Canvas: trang mục tiêu, trang từng chặng, bài nhóm, đáp án, bài cá nhân có rubric, quiz. Tất cả ở trạng thái chưa công bố để bạn duyệt.
+- Trên Canvas: trang mục tiêu, trang từng chặng, bài nhóm, đáp án, bài cá nhân có rubric, quiz. Tất cả ở trạng thái chưa công bố để thầy cô duyệt.
 
 Dùng được cho mọi môn. Có sẵn hai bài mẫu: Tin học 10 và Khoa học tự nhiên 7.
 
-## Cần chuẩn bị
+## Cài đặt: làm một lần
+
+**1. Chuẩn bị tài khoản và ứng dụng**
 
 | Cần | Lấy ở đâu |
 |---|---|
@@ -20,36 +22,49 @@ Dùng được cho mọi môn. Có sẵn hai bài mẫu: Tin học 10 và Khoa h
 | Tài khoản GitHub, để đăng website | [github.com/signup](https://github.com/signup) |
 | Kênh YouTube, để đăng video | Tùy chọn |
 
-## Cài skill
-
-1. Mở [claude.ai/customize/plugins](https://claude.ai/customize/plugins), đăng nhập đúng tài khoản Claude của bạn.
-2. Bấm **Add**, chọn **Add marketplace**, dán `vuongndlst/skill-giao-vien`.
-3. Tìm `dong-bo-bai-day` trong danh sách rồi cài.
-4. Mở ứng dụng Claude, mục Code, tạo phiên mới. Gõ `/`, thấy `dong-bo-bai-day` là được.
-
-Không thêm được marketplace: tải [dong-bo-bai-day.zip](tai-ve/dong-bo-bai-day.zip), ở bước 2 chọn **Upload plugin** rồi chọn file này.
-
-Quen dùng cửa sổ lệnh:
+**2. Dán câu này vào mục Code của ứng dụng Claude**
 
 ```
-claude plugin marketplace add vuongndlst/skill-giao-vien
-claude plugin install dong-bo-bai-day@skill-giao-vien
+Cài giúp tôi trọn bộ skill soạn bài ở https://github.com/vuongndlst/skill-giao-vien
+Đọc file CAI_DAT.md trong đó rồi làm hết các bước: công cụ nền, skill, giọng đọc, công cụ làm video.
+Làm thử một video ngắn cho tôi nghe. Bước nào cần tôi đăng nhập thì dừng lại và chỉ cho tôi.
 ```
 
-## Dùng lần đầu
+Claude tự cài các thứ sau. Cần khoảng 3 GB trống.
+
+| Tài nguyên | Để làm gì |
+|---|---|
+| Python, Git, GitHub CLI, LibreOffice | Chạy bộ dựng, đăng website, xuất PDF |
+| 7 skill trong kho này | Quy trình soạn bài |
+| Thư viện tạo file, ffmpeg | Word, PowerPoint, Excel, ghép video |
+| Giọng đọc [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) | Đọc lời video, tiếng Việt và tiếng Anh cùng một giọng |
+| Người que, bảng, sơ đồ | Hình trong video, có sẵn trong skill |
+
+**3. Mở phiên mới, gõ `/`.** Thấy `dong-bo-bai-day` là được. Muốn cập nhật, dán lại đúng câu trên.
+
+<details><summary>Cách cài khác</summary>
+
+- Qua trang web: mở [claude.ai/customize/plugins](https://claude.ai/customize/plugins), bấm **Add**, chọn **Add marketplace**, dán `vuongndlst/skill-giao-vien`, rồi cài `dong-bo-bai-day` và `soan-giang`.
+- Từ file: tải [dong-bo-bai-day.zip](tai-ve/dong-bo-bai-day.zip), chọn **Upload plugin**.
+- Bằng cửa sổ lệnh: `claude plugin marketplace add vuongndlst/skill-giao-vien`, rồi `claude plugin install dong-bo-bai-day@skill-giao-vien`.
+
+Ba cách này chỉ cài skill. Lần đầu dùng, Claude sẽ cài tiếp giọng đọc và thư viện.
+
+</details>
+
+## Dùng mỗi tuần
 
 1. Tạo một thư mục cho tuần cần soạn. Chép tài liệu vào đó.
 2. Mở ứng dụng Claude, mục Code, chọn thư mục này.
 3. Gửi câu sau, thay phần trong ngoặc:
 
 ```
-Dùng skill dong-bo-bai-day. Kiểm tra máy của tôi trước, thiếu gì thì hướng dẫn tôi cài.
-Sau đó làm trọn module tuần [22] môn [Khoa học tự nhiên 7], [2 tiết, 80 phút].
+Dùng skill dong-bo-bai-day làm trọn module tuần [22] môn [Khoa học tự nhiên 7], [2 tiết, 80 phút].
 Tài liệu nằm trong thư mục này. Khóa Canvas: [dán link].
 Đăng web lên GitHub, video lên YouTube (không công khai), rồi đưa lên Canvas, chưa công bố.
 ```
 
-4. Khi Claude báo xong, mở module trên Canvas, đọc lại nội dung, rồi bạn tự bấm Publish.
+4. Khi Claude báo xong, mở module trên Canvas, đọc lại nội dung, rồi thầy cô tự bấm Publish.
 
 Hướng dẫn có hình: [PDF từng bước](huong-dan/Huong_dan_tung_buoc.pdf) · [Video](huong-dan/Video_huong_dan.mp4).
 
@@ -65,11 +80,9 @@ Hướng dẫn có hình: [PDF từng bước](huong-dan/Huong_dan_tung_buoc.pdf
 | | van-phong-hoc-lieu | Rà câu chữ học liệu cho học sinh THCS |
 | | soan-giang-khoa-hoc | Soạn cả khóa Tin học hoặc AI |
 
-Cài bộ thứ hai theo cùng cách, chọn `soan-giang`.
-
 ## Skill của tác giả khác
 
-Kho này không chép lại skill của người khác. Bạn cài từ nguồn gốc:
+Kho này không chép lại skill của người khác. Thầy cô cài từ nguồn gốc:
 
 | Skill | Dùng để | Nguồn | Giấy phép |
 |---|---|---|---|
@@ -87,7 +100,7 @@ Kho này không chép lại skill của người khác. Bạn cài từ nguồn 
 
 - Đọc lại mọi nội dung và đáp án. Claude có thể sai.
 - Không đưa tên, điểm, ảnh, email của học sinh vào tài liệu gửi cho Claude.
-- Website trên GitHub Pages là công khai. Chỉ dùng hình bạn có quyền dùng.
+- Website trên GitHub Pages là công khai. Chỉ dùng hình thầy cô có quyền dùng.
 - Không dán mật khẩu hay mã truy cập vào khung chat.
 
 ## Giấy phép

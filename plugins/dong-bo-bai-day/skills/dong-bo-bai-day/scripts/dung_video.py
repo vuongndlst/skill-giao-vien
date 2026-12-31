@@ -5,12 +5,15 @@
 
 Lời đọc lấy theo thứ tự:
   1. File thầy cô tự thu: thư mục loi_doc/ cạnh bai_day.json (01.mp3, 02.mp3... theo thứ tự cảnh; nhận wav, m4a)
-  2. Giọng đọc edge-tts (Microsoft), hỏng thì thử giọng edge khác, rồi tới giọng Google.
-     Cần Internet; lời đọc được gửi tới dịch vụ này nên không để thông tin riêng trong lời.
-  3. Không có lời, chỉ có phụ đề. Bộ dựng sẽ báo rõ khi rơi vào trường hợp này.
-Đổi giọng: đặt biến môi trường GIONG=vi-VN-HoaiMyNeural (nữ) hoặc vi-VN-NamMinhNeural (nam)."""
+  2. Giọng VieNeu chạy trên máy (doc_loi.py --cai): một giọng đọc đúng cả tiếng Việt và tiếng Anh.
+  3. Dự phòng khi chưa cài VieNeu: giọng Microsoft, rồi giọng Google. Cần Internet, đọc tiếng Anh chưa chuẩn,
+     và lời đọc được gửi tới dịch vụ đó nên không để thông tin riêng trong lời.
+  4. Không có lời, chỉ có phụ đề. Bộ dựng sẽ báo rõ khi rơi vào trường hợp này.
+Từ tiếng Anh viết đúng chính tả; từ dễ đọc nhầm bọc <en>...</en>. Xem doc_loi.py."""
 from concurrent.futures import ThreadPoolExecutor
 import asyncio, glob, hashlib, json, os, re, shutil, subprocess, sys, tempfile, textwrap, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import doc_loi
 
 GIONG = os.environ.get("GIONG", "vi-VN-NamMinhNeural")
 if os.name == "nt": asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
@@ -218,8 +221,11 @@ def doc_google(loi, tep):
 def lay_loi(ds, goc, tam):
     """Lấy lời cho mọi cảnh, cả video dùng chung một giọng. Lời đã đọc được giữ lại để lần sau khỏi đọc lại."""
     thu = [[x for x in glob.glob(os.path.join(goc, "loi_doc", f"{i:02d}.*")) if x.lower().endswith((".mp3", ".wav", ".m4a"))] for i in range(1, len(ds) + 1)]
-    if all(thu): return [x[0] for x in thu], "file âm thanh trong thư mục loi_doc"
-    kho = os.path.join(goc, "_bo_dem_loi"); os.makedirs(kho, exist_ok=True); khac = "vi-VN-HoaiMyNeural" if "NamMinh" in GIONG else "vi-VN-NamMinhNeural"
+    if all(thu): return [x[0] for x in thu], "file âm thanh trong thư mục loi_doc", None
+    kho = os.path.join(goc, "_bo_dem_loi"); os.makedirs(kho, exist_ok=True)
+    kq = doc_loi.doc(ds, kho)
+    if kq: return [f for f, _ in kq], "giọng VieNeu " + doc_loi.GIONG, [d for _, d in kq]
+    ds = [doc_loi.bo_the(l) for l in ds]; khac = "vi-VN-HoaiMyNeural" if "NamMinh" in GIONG else "vi-VN-NamMinhNeural"
     for ten, may in ((GIONG, doc_edge(GIONG)), (khac, doc_edge(khac)), ("Google", doc_google)):
         def mot(l):
             f = os.path.join(kho, hashlib.md5(f"{ten}|{l}".encode()).hexdigest() + ".mp3")
@@ -231,8 +237,8 @@ def lay_loi(ds, goc, tam):
         if not dau: continue
         with ThreadPoolExecutor(3) as ex: ra = [dau, *ex.map(mot, ds[1:])]
         ra = [f or mot(l) for f, l in zip(ra, ds)]
-        if all(ra): return ra, "giọng " + ten
-    return [None] * len(ds), "KHÔNG CÓ LỜI"
+        if all(ra): return ra, "giọng dự phòng " + ten, None
+    return [None] * len(ds), "KHÔNG CÓ LỜI", None
 
 
 def cau(t): return [x.strip() for x in re.split(r"(?<=[.!?])\s+", t.strip()) if x.strip()]
@@ -240,22 +246,24 @@ def cau(t): return [x.strip() for x in re.split(r"(?<=[.!?])\s+", t.strip()) if 
 
 def dung(b, ra, goc="."):
     if not b.get("video"): raise SystemExit("bai_day.json chưa có mục 'video'.")
+    if b.get("giong") and not os.environ.get("GIONG_VIENEU"): doc_loi.GIONG = b["giong"]
+    loi = [c["loi"] for c in b["video"]]; b = {**b, "video": [{**c, "loi": doc_loi.bo_the(c["loi"])} for c in b["video"]]}
     chay = lambda *a: subprocess.run([ff(), "-v", "error", "-y", *a], check=True)
     gio = lambda s, p=",": f"{int(s // 3600):02d}:{int(s % 3600 // 60):02d}:{int(s % 60):02d}{p}{int(s % 1 * 1000):03d}"
     from PIL import Image, ImageDraw
     cue, luc, n = [], 0.0, len(b["video"]); V = (1710, 960)
     with tempfile.TemporaryDirectory() as t:
-        anh, viec = [], []; ams, nguon = lay_loi([c["loi"] for c in b["video"]], goc, t); tieng = [os.path.join(t, f"{i}.wav") for i in range(n)]; nghis = [1.0 + c.get("dung_lai", 0) for c in b["video"]]
+        anh, viec = [], []; ams, nguon, tung = lay_loi(loi, goc, t); tieng = [os.path.join(t, f"{i}.wav") for i in range(n)]; nghis = [1.0 + c.get("dung_lai", 0) for c in b["video"]]
         with ThreadPoolExecutor(6) as ex:
             dais = list(ex.map(lambda i: dai(ams[i]) if ams[i] else len(b["video"][i]["loi"].split()) / 2.6, range(n)))
             list(ex.map(lambda i: chay(*(["-i", ams[i]] if ams[i] else ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono"]), "-af", "apad", "-t", f"{dais[i] + nghis[i]:.3f}", "-ar", "48000", "-ac", "1", tieng[i]), range(n)))
         def canh(i):
             """Vẽ mọi khung của một cảnh: phần tử hiện dần theo câu nói, nhân vật cử động khi nói."""
-            c = b["video"][i]; cs = cau(c["loi"]); pt = phan_tu(c, goc, i == 0) if i else [0] * max(1, len(c.get("y", []))); tong = sum(map(len, cs)); r, dang = [], c.get("nhan_vat") or ("vay" if i == 0 else "vui" if i == n - 1 else ["chi", "nghi"][c.get("thu") is not None]); so = 0; cu = None; k = 0
+            c = b["video"][i]; cs = cau(c["loi"]); pt = phan_tu(c, goc, i == 0) if i else [0] * max(1, len(c.get("y", []))); tong = sum(map(len, cs)); gc = [x * dais[i] / sum(tung[i]) for x in tung[i]] if tung else [dais[i] * len(l) / tong for l in cs]; r, dang = [], c.get("nhan_vat") or ("vay" if i == 0 else "vui" if i == n - 1 else ["chi", "nghi"][c.get("thu") is not None]); so = 0; cu = None; k = 0
             def luu(im, x):
                 nonlocal so; p = os.path.join(t, f"k{i:02d}_{so:04d}.jpg"); so += 1; im.save(p, quality=92); r.append((p, x))
             for j, l in enumerate(cs):
-                dl = dais[i] * len(l) / tong; hien = -(-len(pt) * (j + 1) // len(cs)); nen = nen_canh(b, c, i, n, pt, hien, goc); con = dl; d = ImageDraw.Draw(nen); phu_de_ve(d, l)
+                dl = gc[j]; hien = -(-len(pt) * (j + 1) // len(cs)); nen = nen_canh(b, c, i, n, pt, hien, goc); con = dl; d = ImageDraw.Draw(nen); phu_de_ve(d, l)
                 if cu is not None:
                     for q in (.25, .5, .75):                         # chuyển mềm khi có phần tử mới
                         x = Image.blend(cu, nen, q); nguoi(ImageDraw.Draw(x), *V, dang, False, 0); luu(x, .05); con -= .05
@@ -264,11 +272,11 @@ def dung(b, ra, goc="."):
                     x = nen.copy(); nguoi(ImageDraw.Draw(x), *V, dang, k % 2 == 0, [0, 1, 0, -1][k % 4]); b_ = con if con < .4 else .2; luu(x, b_); con -= b_; k += 1
             x = cu.copy(); nguoi(ImageDraw.Draw(x), *V, dang, False, 0)
             if c.get("dung_lai"): d = ImageDraw.Draw(x); d.rounded_rectangle((1560, 180, 1860, 330), 20, fill="#fef3c7", outline="#d97706", width=5); d.text((1710, 255), "Tạm dừng,\nthử làm nhé", font=but(36, True), fill="#92400e", anchor="mm", align="center")
-            luu(x, nghis[i]); return r, cs, dais[i], tong
+            luu(x, nghis[i]); return r, cs, dais[i], gc
         with ThreadPoolExecutor(min(8, os.cpu_count() or 4)) as ex: kq = list(ex.map(canh, range(n)))
-        for i, (r, cs, s, tong) in enumerate(kq):
+        for i, (r, cs, s, gc) in enumerate(kq):
             anh += r; x = luc
-            for l in cs: dl = s * len(l) / tong; cue.append((x, x + dl, l)); x += dl
+            for l, dl in zip(cs, gc): cue.append((x, x + dl, l)); x += dl
             luc += s + nghis[i]
         q = lambda p: p.replace("\\", "/"); la, lt = os.path.join(t, "a.txt"), os.path.join(t, "t.txt")
         open(la, "w", encoding="utf-8").write("".join(f"file '{q(p)}'\nduration {x:.3f}\n" for p, x in anh) + f"file '{q(anh[-1][0])}'\n"); open(lt, "w", encoding="utf-8").write("".join(f"file '{q(p)}'\n" for p in tieng))

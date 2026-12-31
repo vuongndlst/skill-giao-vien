@@ -81,7 +81,18 @@ Giáo viên muốn bản ngắn thì thêm `"gon": true`. Khi đó bộ dựng k
 
 Lời viết theo cách đọc: "y bằng mười lăm nhân x". Hai câu ngắn hơn một câu dài.
 
-Giọng đọc: có `loi_doc/01.mp3`, `02.mp3`… cạnh `bai_day.json`, đủ mọi cảnh, thì dùng giọng đó (thầy cô tự thu hoặc tạo bằng công cụ khác). Không có thì tự lấy giọng đọc trên mạng.
+Giọng đọc: có `loi_doc/01.mp3`, `02.mp3`… cạnh `bai_day.json`, đủ mọi cảnh, thì dùng giọng đó (thầy cô tự thu hoặc tạo bằng công cụ khác). Không có thì dùng VieNeu, một giọng cho cả tiếng Việt và tiếng Anh, chạy trên máy.
+
+Quy tắc viết `loi` để đọc đúng tiếng Anh:
+
+| Trường hợp | Viết | Không viết |
+|---|---|---|
+| Từ tiếng Anh | `Canvas`, `Regression`, `rubric` | `can vợt`, `ri-grét-sừn` |
+| Từ trùng mặt chữ tiếng Việt | `<en>Do</en>`, `<en>can</en>` | `Do`, `can` |
+| Chữ viết tắt đọc từng chữ | `<en>K U D</en>` | `KUD`, `ca u đê` |
+| Cụm hoặc câu tiếng Anh | `<en>What do you see?</en>` | để trần, dễ lẫn hai thứ tiếng |
+
+Thẻ `<en>` tự bị bỏ khỏi phụ đề. Soát bằng `doc_loi.py --xem bai_day.json`: đọc cột phiên âm, từ nào bị báo thì thêm thẻ. Đổi giọng: thêm `"giong": "Tên giọng"` ở ngoài cùng `bai_day.json`; mặc định là Hải Đăng.
 
 ## `quiz`: `{nhom, hoi, dung, sai: [3], giai, ma}`
 
