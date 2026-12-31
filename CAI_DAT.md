@@ -58,3 +58,20 @@ Chưa cần website thì bỏ qua GitHub. Chưa cần đăng video thì bỏ qua
 - Nhắc thầy cô **mở phiên mới** trong mục Code, rồi đưa câu mẫu: "Dùng skill dong-bo-bai-day làm trọn module tuần … môn …, tài liệu trong thư mục này, khóa Canvas: …".
 
 Chưa kiểm tra được bước nào thì nói rõ là chưa kiểm tra.
+
+Thầy cô muốn xem từng bước có video: https://vuongndlst.github.io/skill-giao-vien/
+
+## Tùy chọn, cài khi thầy cô cần
+
+- **Node.js 18 trở lên**: `winget install -e --id OpenJS.NodeJS.LTS`. Cần cho hai mục dưới.
+- **explainer-video**: video hoạt hình, 3D, bản đồ. Xem `references/video-theo-mon.md` trong skill.
+- **find-skills**: tìm thêm skill cho môn. Xem `references/tim-skill.md` trong skill.
+
+Hỏi thầy cô trước khi cài các mục này.
+
+## Dùng với Codex hoặc Antigravity
+
+Chưa chạy thử trọn quy trình, nói rõ điều này với thầy cô. Làm bước 1 đến bước 4 như trên, khác hai chỗ:
+
+1. Chạy bộ cài kèm tên công cụ: `python cai_dat.py --codex` (chép skill vào `~/.agents/skills`) hoặc `python cai_dat.py --antigravity` (chép vào `~/.gemini/config/skills`). Mở lại ứng dụng sau khi cài.
+2. Thay Claude in Chrome bằng ego lite: thầy cô tải từ https://lite.ego.app, tự cài, tự đăng nhập Canvas và YouTube trong đó. Skill điều khiển: https://github.com/citrolabs/ego-lite. Không cài được thì dựng file trên máy, thầy cô tự nhập gói `.imscc` theo `references/len-canvas.md`.

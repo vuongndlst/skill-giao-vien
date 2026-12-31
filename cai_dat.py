@@ -1,12 +1,13 @@
 # -*- coding: utf-8 -*-
 """Cài trọn bộ skill cho giáo viên. Chạy một lần, chạy lại để cập nhật.
     python cai_dat.py            cài skill, thư viện, giọng đọc, rồi dựng một video thử
-    python cai_dat.py --chi-skill   chỉ chép skill, không cài thư viện và giọng đọc"""
+    python cai_dat.py --chi-skill   chỉ chép skill, không cài thư viện và giọng đọc
+    python cai_dat.py --codex | --antigravity   đặt skill vào nơi Codex hoặc Antigravity đọc (chưa thử trọn quy trình)"""
 import json, os, shutil, subprocess, sys, time
 
 sys.stdout.reconfigure(encoding="utf-8")
 if sys.version_info < (3, 10): sys.exit(f"Cần Python 3.10 trở lên, máy đang chạy {sys.version.split()[0]}. Tải ở https://www.python.org/downloads/")
-G = os.path.dirname(os.path.abspath(__file__)); NHA = os.path.expanduser("~"); D = os.path.join(NHA, ".claude", "skills"); DAU = ".tu-kho-skill-giao-vien"
+G = os.path.dirname(os.path.abspath(__file__)); NHA = os.path.expanduser("~"); D = os.path.join(NHA, *((".agents", "skills") if "--codex" in sys.argv else (".gemini", "config", "skills") if "--antigravity" in sys.argv else (".claude", "skills"))); DAU = ".tu-kho-skill-giao-vien"
 xong, thieu = [], []
 os.makedirs(D, exist_ok=True)
 for p in sorted(os.listdir(os.path.join(G, "plugins"))):
@@ -29,4 +30,4 @@ if "--chi-skill" not in sys.argv:
     if r.returncode or not os.path.exists(thu): thieu.append("Video thử chưa dựng được")
     elif "VieNeu" not in r.stdout: thieu.append("Giọng đọc VieNeu (video thử đang dùng giọng dự phòng)")
     else: print("[ĐỦ] Video thử:", thu)
-print("\n" + ("CÀI XONG. Mở phiên mới trong mục Code để dùng skill." if not thieu else "CÒN VIỆC CẦN XEM:\n- " + "\n- ".join(thieu))); sys.exit(1 if thieu else 0)
+print("\n" + ("CÀI XONG. Mở phiên mới để dùng skill." if not thieu else "CÒN VIỆC CẦN XEM:\n- " + "\n- ".join(thieu))); sys.exit(1 if thieu else 0)

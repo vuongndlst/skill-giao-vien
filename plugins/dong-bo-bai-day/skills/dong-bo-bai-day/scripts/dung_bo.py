@@ -103,7 +103,7 @@ def do_day(b):
         import doc_loi
         for x in v:
             for t_ in doc_loi.BOI.findall(doc_loi.bo_the(x["loi"])): can(False, f"lời video viết tiếng Anh kiểu bồi '{t_}'. Viết đúng chính tả, từ dễ đọc nhầm bọc <en>...</en>.")
-        can(sum(any(x.get(k) for k in ("hinh", "bang", "cong_thuc", "the", "so_sanh")) for x in v) >= 6, "video cần ít nhất 6 cảnh có hình, bảng, công thức hoặc thẻ."); can(any(x.get("thu") for x in v), "video cần một chỗ cho học sinh dừng lại tự làm ('thu' và 'dung_lai').")
+        can(bool(b.get("phim")) or sum(any(x.get(k) for k in ("hinh", "bang", "cong_thuc", "the", "so_sanh")) for x in v) >= 6, "video cần ít nhất 6 cảnh có hình, bảng, công thức hoặc thẻ."); can(any(x.get("thu") or x.get("dung_lai") for x in v), "video cần một chỗ cho học sinh dừng lại tự làm ('thu' và 'dung_lai').")
     for x in sl:
         if x["kieu"] == "tu_kiem_tra": can(0 < x.get("cau", 0) <= len(b["quiz"]) and "so" not in b["quiz"][x["cau"] - 1], f"slide '{x['tieu_de']}' phải trỏ tới một câu trắc nghiệm trong quiz ('cau').")
     for k, n in RUT.items(): c = sum(q.get("nhom") == k for q in b["quiz"]); can(c >= n + 1, f"quiz nhóm {TEN_NHOM[k]} ({k}) có {c} câu, cần ít nhất {n + 1} để rút ngẫu nhiên {n} câu.")

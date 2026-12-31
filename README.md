@@ -1,11 +1,13 @@
 # Skill Claude cho giáo viên
 
-Thầy cô đưa tài liệu bài học và link khóa Canvas. Claude soạn trọn một module tuần rồi đưa lên Canvas.
+Thầy cô đưa tài liệu một lần. Claude dựng một tuần, một chương hoặc cả khóa rồi đưa lên Canvas ở trạng thái nháp. Thầy cô duyệt và tự bấm Publish.
+
+**[Mở trang tự học từng bước](https://vuongndlst.github.io/skill-giao-vien/)**: 9 bước có video ngắn, hình chụp thật, chỗ viết sẵn câu yêu cầu và hai bài mẫu.
 
 Bộ sản phẩm của một tuần:
 
 - Trên máy: giáo án, slide PowerPoint, phiếu học tập, đáp án, rubric, phiếu báo cáo, sổ tay, Kahoot, video có lời đọc và phụ đề.
-- Trên mạng: website tự học có chứng chỉ (GitHub Pages), video (YouTube).
+- Trên mạng: website tự học có chứng chỉ (GitHub Pages), video (YouTube, tùy chọn).
 - Trên Canvas: trang mục tiêu, trang từng chặng, bài nhóm, đáp án, bài cá nhân có rubric, quiz. Tất cả ở trạng thái chưa công bố để thầy cô duyệt.
 
 Dùng được cho mọi môn. Có sẵn hai bài mẫu: Tin học 10 và Khoa học tự nhiên 7.
@@ -52,6 +54,14 @@ Ba cách này chỉ cài skill. Lần đầu dùng, Claude sẽ cài tiếp gi�
 
 </details>
 
+## Ba câu cần chốt trước
+
+| Câu hỏi | Chọn |
+|---|---|
+| Tôi cần làm bao nhiêu? | Một tuần, một chương, hoặc cả khóa |
+| Học sinh cần nhìn thấy gì thì mới hiểu? | Bước, công thức, bảng: video người que, có sẵn. Tế bào, bản đồ, máy móc: [explainer-video](https://github.com/doorlessai/explainer-video) |
+| Môn của tôi có việc gì đặc thù? | Có thì nhờ Claude dùng [find-skills](https://github.com/vercel-labs/skills) tìm thêm, thầy cô chọn rồi mới cài |
+
 ## Dùng mỗi tuần
 
 1. Tạo một thư mục cho tuần cần soạn. Chép tài liệu vào đó.
@@ -61,10 +71,20 @@ Ba cách này chỉ cài skill. Lần đầu dùng, Claude sẽ cài tiếp gi�
 ```
 Dùng skill dong-bo-bai-day làm trọn module tuần [22] môn [Khoa học tự nhiên 7], [2 tiết, 80 phút].
 Tài liệu nằm trong thư mục này. Khóa Canvas: [dán link].
-Đăng web lên GitHub, video lên YouTube (không công khai), rồi đưa lên Canvas, chưa công bố.
+Đăng web lên GitHub, rồi đưa lên Canvas, chưa công bố. Không đăng YouTube.
 ```
 
 4. Khi Claude báo xong, mở module trên Canvas, đọc lại nội dung, rồi thầy cô tự bấm Publish.
+
+### Làm cả chương hoặc cả khóa
+
+```
+Dùng skill dong-bo-bai-day làm trọn chương [Trao đổi chất ở thực vật], môn [Khoa học tự nhiên 7], mỗi bài [2 tiết].
+Toàn bộ tài liệu nằm trong thư mục này. Lập bản đồ khóa cho tôi duyệt.
+Làm trọn bài đầu tiên, tôi duyệt xong thì làm lần lượt các bài còn lại. Khóa Canvas: [dán link], để chưa công bố.
+```
+
+Dừng giữa chừng thì hôm sau mở lại thư mục và gửi: `Làm tiếp khóa trong thư mục này.`
 
 Hướng dẫn có hình: [PDF từng bước](huong-dan/Huong_dan_tung_buoc.pdf) · [Video](huong-dan/Video_huong_dan.mp4).
 
@@ -72,7 +92,7 @@ Hướng dẫn có hình: [PDF từng bước](huong-dan/Huong_dan_tung_buoc.pdf
 
 | Plugin | Skill | Dùng để |
 |---|---|---|
-| `dong-bo-bai-day` | dong-bo-bai-day | Làm trọn module tuần, mọi môn |
+| `dong-bo-bai-day` | dong-bo-bai-day | Làm trọn một tuần, một chương hoặc cả khóa, mọi môn |
 | `soan-giang` | web-bai-hoc-tuong-tac | Website bài học theo chặng, có chứng chỉ |
 | | slide-ml-hoc-sinh-trung-tam | Slide lấy học sinh làm trung tâm |
 | | notebook-thu-thach-cap-doi | Notebook Colab cho hai bạn một máy |
@@ -86,6 +106,8 @@ Kho này không chép lại skill của người khác. Thầy cô cài từ ngu
 
 | Skill | Dùng để | Nguồn | Giấy phép |
 |---|---|---|---|
+| explainer-video | Video hoạt hình, 3D, bản đồ, 133 kiểu | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | MIT |
+| find-skills | Tìm thêm skill theo việc cần làm | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT |
 | ppt-master | Slide PowerPoint thiết kế riêng, có thuyết minh | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | MIT |
 | frontend-slides | Slide dạng trang web | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | MIT |
 | ui-ux-pro-max | Giao diện, màu, phông | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT |
@@ -95,6 +117,10 @@ Kho này không chép lại skill của người khác. Thầy cô cài từ ngu
 | education-agent-skills | Thiết kế bài học, rubric, hỏi nhanh | [GarethManning/education-agent-skills](https://github.com/GarethManning/education-agent-skills) | Xem trong kho gốc |
 | academic-research-skills | Nghiên cứu, viết bài báo | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | Xem trong kho gốc |
 | drawio-skill | Vẽ sơ đồ | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | Xem trong kho gốc |
+
+## Dùng Codex hoặc Antigravity
+
+Chưa chạy thử trọn quy trình với hai công cụ này. Bộ cài đặt được skill vào đúng thư mục của từng công cụ, phần trình duyệt dùng [ego lite](https://lite.ego.app). Xem mục cuối trong [CAI_DAT.md](CAI_DAT.md) và thử ở khóa Canvas nháp trước.
 
 ## Trước khi dùng trên lớp
 

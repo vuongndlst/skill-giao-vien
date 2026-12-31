@@ -2,6 +2,11 @@
 """Video bài giảng có lời đọc, phụ đề và hình minh họa, dựng từ mục "video" trong bai_day.json.
 
     python dung_video.py bai_day.json ra.mp4
+    python dung_video.py --loi bai_day.json video_rieng    chỉ tạo lời đọc (loi.wav) và mốc thời gian (moc.json)
+
+Hình mặc định là bảng và người que. Muốn dùng hình của skill khác (bản đồ, 3D, giải phẫu...): chạy --loi, làm phim theo moc.json,
+rồi khai "phim": "video_rieng/phim.mp4" trong bai_day.json. Bộ dựng ghép phim đó với đúng giọng đọc và phụ đề của bài.
+Xem references/video-theo-mon.md.
 
 Lời đọc lấy theo thứ tự:
   1. File thầy cô tự thu: thư mục loi_doc/ cạnh bai_day.json (01.mp3, 02.mp3... theo thứ tự cảnh; nhận wav, m4a)
@@ -244,22 +249,83 @@ def lay_loi(ds, goc, tam):
 def cau(t): return [x.strip() for x in re.split(r"(?<=[.!?])\s+", t.strip()) if x.strip()]
 
 
-def dung(b, ra, goc="."):
+def mo_dau(b):
     if not b.get("video"): raise SystemExit("bai_day.json chưa có mục 'video'.")
     if b.get("giong") and not os.environ.get("GIONG_VIENEU"): doc_loi.GIONG = b["giong"]
-    loi = [c["loi"] for c in b["video"]]; b = {**b, "video": [{**c, "loi": doc_loi.bo_the(c["loi"])} for c in b["video"]]}
-    chay = lambda *a: subprocess.run([ff(), "-v", "error", "-y", *a], check=True)
+    return [c["loi"] for c in b["video"]], {**b, "video": [{**c, "loi": doc_loi.bo_the(c["loi"])} for c in b["video"]]}
+
+
+def chay(*a): subprocess.run([ff(), "-v", "error", "-y", *a], check=True)
+
+
+def am_thanh(b, loi, goc, t):
+    """Đọc lời từng cảnh. Trả về: file tiếng từng cảnh (đã kèm khoảng nghỉ), nguồn giọng, độ dài lời, khoảng nghỉ, độ dài từng câu."""
+    n = len(loi); ams, nguon, tung = lay_loi(loi, goc, t); tieng = [os.path.join(t, f"{i}.wav") for i in range(n)]; nghis = [1.0 + c.get("dung_lai", 0) for c in b["video"]]
+    with ThreadPoolExecutor(6) as ex:
+        dais = list(ex.map(lambda i: dai(ams[i]) if ams[i] else len(b["video"][i]["loi"].split()) / 2.6, range(n)))
+        list(ex.map(lambda i: chay(*(["-i", ams[i]] if ams[i] else ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono"]), "-af", "apad", "-t", f"{dais[i] + nghis[i]:.3f}", "-ar", "48000", "-ac", "1", tieng[i]), range(n)))
+    gcs = []
+    for i in range(n):
+        cs = cau(b["video"][i]["loi"]); tong = sum(map(len, cs))
+        gcs.append([x * dais[i] / sum(tung[i]) for x in tung[i]] if tung else [dais[i] * len(l) / tong for l in cs])
+    return tieng, nguon, dais, nghis, gcs
+
+
+def noi_tieng(tieng, t):
+    lt = os.path.join(t, "t.txt"); open(lt, "w", encoding="utf-8").write("".join("file '" + p.replace("\\", "/") + "'\n" for p in tieng)); return ["-f", "concat", "-safe", "0", "-i", lt]
+
+
+def moc(b, dais, nghis, gcs):
+    """Mốc giây của từng cảnh và từng câu, để làm hình khớp lời."""
+    r, luc = [], 0.0
+    for c, dl, ng, gc in zip(b["video"], dais, nghis, gcs):
+        x, cs = luc, []
+        for l, g in zip(cau(c["loi"]), gc): cs.append({"tu": round(x, 3), "den": round(x + g, 3), "chu": l}); x += g
+        r.append({"tu": round(luc, 3), "den": round(luc + dl + ng, 3), "tieu_de": c["tieu_de"], "cau": cs}); luc += dl + ng
+    return {"dai": round(luc, 3), "canh": r}
+
+
+def ghi_phu_de(g, m):
     gio = lambda s, p=",": f"{int(s // 3600):02d}:{int(s % 3600 // 60):02d}:{int(s % 60):02d}{p}{int(s % 1 * 1000):03d}"
-    from PIL import Image, ImageDraw
-    cue, luc, n = [], 0.0, len(b["video"]); V = (1710, 960)
+    cue = [(c["tu"], c["den"], c["chu"]) for x in m["canh"] for c in x["cau"]]
+    open(g + ".srt", "w", encoding="utf-8").write("\n".join(f"{k}\n{gio(x)} --> {gio(y)}\n{l}\n" for k, (x, y, l) in enumerate(cue, 1)))
+    open(g + ".vtt", "w", encoding="utf-8").write("WEBVTT\n\n" + "\n".join(f"{gio(x, '.')} --> {gio(y, '.')}\n{l}\n" for x, y, l in cue))
+
+
+def chi_loi(b, tm, goc="."):
+    """Tạo loi.wav và moc.json để skill khác làm hình theo."""
+    loi, b = mo_dau(b); os.makedirs(tm, exist_ok=True)
     with tempfile.TemporaryDirectory() as t:
-        anh, viec = [], []; ams, nguon, tung = lay_loi(loi, goc, t); tieng = [os.path.join(t, f"{i}.wav") for i in range(n)]; nghis = [1.0 + c.get("dung_lai", 0) for c in b["video"]]
-        with ThreadPoolExecutor(6) as ex:
-            dais = list(ex.map(lambda i: dai(ams[i]) if ams[i] else len(b["video"][i]["loi"].split()) / 2.6, range(n)))
-            list(ex.map(lambda i: chay(*(["-i", ams[i]] if ams[i] else ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono"]), "-af", "apad", "-t", f"{dais[i] + nghis[i]:.3f}", "-ar", "48000", "-ac", "1", tieng[i]), range(n)))
+        tieng, nguon, dais, nghis, gcs = am_thanh(b, loi, goc, t); m = moc(b, dais, nghis, gcs)
+        chay(*noi_tieng(tieng, t), "-c", "copy", os.path.join(tm, "loi.wav"))
+    json.dump(m, open(os.path.join(tm, "moc.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for x in ("Mali-Medium.ttf", "Mali-Bold.ttf"): shutil.copy(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "fonts", x), tm)
+    return m["dai"], nguon
+
+
+def ghep_phim(b, loi, phim, ra, goc):
+    """Ghép hình làm bằng skill khác với giọng đọc của bài. Nhạc nền của phim, nếu có, được hạ nhỏ."""
+    if not os.path.exists(phim): raise SystemExit(f"Không thấy phim '{phim}' khai trong bai_day.json.")
+    tt = subprocess.run([ff(), "-hide_banner", "-i", phim], capture_output=True, text=True, encoding="utf-8", errors="ignore").stderr
+    with tempfile.TemporaryDirectory() as t:
+        tieng, nguon, dais, nghis, gcs = am_thanh(b, loi, goc, t); m = moc(b, dais, nghis, gcs); lech = dai(phim) - m["dai"]
+        if abs(lech) > 1: raise SystemExit(f"Phim dài {dai(phim):.1f} giây nhưng lời dài {m['dai']:.1f} giây. Lời đã đổi sau khi làm phim: chạy lại --loi rồi dựng lại phim theo moc.json mới.")
+        am = "[1:a]loudnorm=I=-16:TP=-1.5[v];[0:a]volume=0.35[n];[v][n]amix=inputs=2:duration=first:normalize=0[a]" if "Audio:" in tt else "[1:a]loudnorm=I=-16:TP=-1.5[a]"
+        chay("-i", phim, *noi_tieng(tieng, t), "-filter_complex", "[0:v]scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,tpad=stop_mode=clone:stop_duration=1[h];" + am,
+             "-map", "[h]", "-map", "[a]", "-t", f"{m['dai']:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-ar", "48000", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", ra)
+    g = os.path.splitext(ra)[0]; ghi_phu_de(g, m); chay("-ss", str(b.get("phim_bia", 2)), "-i", ra, "-frames:v", "1", g + ".png"); return dai(ra), nguon
+
+
+def dung(b, ra, goc="."):
+    loi, b = mo_dau(b)
+    if b.get("phim"): return ghep_phim(b, loi, os.path.join(goc, b["phim"]), ra, goc)
+    from PIL import Image, ImageDraw
+    n = len(b["video"]); V = (1710, 960)
+    with tempfile.TemporaryDirectory() as t:
+        anh = []; tieng, nguon, dais, nghis, gcs = am_thanh(b, loi, goc, t); m = moc(b, dais, nghis, gcs); luc = m["dai"]
         def canh(i):
             """Vẽ mọi khung của một cảnh: phần tử hiện dần theo câu nói, nhân vật cử động khi nói."""
-            c = b["video"][i]; cs = cau(c["loi"]); pt = phan_tu(c, goc, i == 0) if i else [0] * max(1, len(c.get("y", []))); tong = sum(map(len, cs)); gc = [x * dais[i] / sum(tung[i]) for x in tung[i]] if tung else [dais[i] * len(l) / tong for l in cs]; r, dang = [], c.get("nhan_vat") or ("vay" if i == 0 else "vui" if i == n - 1 else ["chi", "nghi"][c.get("thu") is not None]); so = 0; cu = None; k = 0
+            c = b["video"][i]; cs = cau(c["loi"]); pt = phan_tu(c, goc, i == 0) if i else [0] * max(1, len(c.get("y", []))); gc = gcs[i]; r, dang = [], c.get("nhan_vat") or ("vay" if i == 0 else "vui" if i == n - 1 else ["chi", "nghi"][c.get("thu") is not None]); so = 0; cu = None; k = 0
             def luu(im, x):
                 nonlocal so; p = os.path.join(t, f"k{i:02d}_{so:04d}.jpg"); so += 1; im.save(p, quality=92); r.append((p, x))
             for j, l in enumerate(cs):
@@ -272,19 +338,14 @@ def dung(b, ra, goc="."):
                     x = nen.copy(); nguoi(ImageDraw.Draw(x), *V, dang, k % 2 == 0, [0, 1, 0, -1][k % 4]); b_ = con if con < .4 else .2; luu(x, b_); con -= b_; k += 1
             x = cu.copy(); nguoi(ImageDraw.Draw(x), *V, dang, False, 0)
             if c.get("dung_lai"): d = ImageDraw.Draw(x); d.rounded_rectangle((1560, 180, 1860, 330), 20, fill="#fef3c7", outline="#d97706", width=5); d.text((1710, 255), "Tạm dừng,\nthử làm nhé", font=but(36, True), fill="#92400e", anchor="mm", align="center")
-            luu(x, nghis[i]); return r, cs, dais[i], gc
+            luu(x, nghis[i]); return r
         with ThreadPoolExecutor(min(8, os.cpu_count() or 4)) as ex: kq = list(ex.map(canh, range(n)))
-        for i, (r, cs, s, gc) in enumerate(kq):
-            anh += r; x = luc
-            for l, dl in zip(cs, gc): cue.append((x, x + dl, l)); x += dl
-            luc += s + nghis[i]
-        q = lambda p: p.replace("\\", "/"); la, lt = os.path.join(t, "a.txt"), os.path.join(t, "t.txt")
-        open(la, "w", encoding="utf-8").write("".join(f"file '{q(p)}'\nduration {x:.3f}\n" for p, x in anh) + f"file '{q(anh[-1][0])}'\n"); open(lt, "w", encoding="utf-8").write("".join(f"file '{q(p)}'\n" for p in tieng))
-        chay("-f", "concat", "-safe", "0", "-i", la, "-f", "concat", "-safe", "0", "-i", lt, "-t", f"{luc:.3f}", "-r", "25", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "48000", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", ra)
+        for r in kq: anh += r
+        q = lambda p: p.replace("\\", "/"); la = os.path.join(t, "a.txt")
+        open(la, "w", encoding="utf-8").write("".join(f"file '{q(p)}'\nduration {x:.3f}\n" for p, x in anh) + f"file '{q(anh[-1][0])}'\n")
+        chay("-f", "concat", "-safe", "0", "-i", la, *noi_tieng(tieng, t), "-t", f"{luc:.3f}", "-r", "25", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "48000", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", ra)
         im = nen_canh(b, b["video"][0], 0, n, [], 99, goc); nguoi(ImageDraw.Draw(im), *V, "vay", False, 0); im.save(os.path.splitext(ra)[0] + ".png")
-    g = os.path.splitext(ra)[0]
-    open(g + ".srt", "w", encoding="utf-8").write("\n".join(f"{k}\n{gio(x)} --> {gio(y)}\n{l}\n" for k, (x, y, l) in enumerate(cue, 1)))
-    open(g + ".vtt", "w", encoding="utf-8").write("WEBVTT\n\n" + "\n".join(f"{gio(x, '.')} --> {gio(y, '.')}\n{l}\n" for x, y, l in cue))
+    ghi_phu_de(os.path.splitext(ra)[0], m)
     return dai(ra), nguon
 
 
@@ -295,5 +356,6 @@ def do_tieng(f):
 
 
 if __name__ == "__main__":
-    sys.stdout.reconfigure(encoding="utf-8"); s, n = dung(json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2], os.path.dirname(os.path.abspath(sys.argv[1])))
+    sys.stdout.reconfigure(encoding="utf-8"); a = [x for x in sys.argv[1:] if x != "--loi"]; goc = os.path.dirname(os.path.abspath(a[0]))
+    s, n = (chi_loi if "--loi" in sys.argv else dung)(json.load(open(a[0], encoding="utf-8")), a[1], goc)
     print(f"{s:.0f} giây, lời đọc: {n}")

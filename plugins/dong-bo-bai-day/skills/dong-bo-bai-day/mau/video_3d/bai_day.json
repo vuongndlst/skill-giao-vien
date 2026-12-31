@@ -1,0 +1,26 @@
+{
+ "ma": "QH7",
+ "mon": "Khoa học tự nhiên",
+ "lop": "7",
+ "ten": "Trích đoạn: quang hợp",
+ "phim": "phim.mp4",
+ "phim_bia": 14,
+ "video": [
+  {
+   "tieu_de": "Cây lấy thức ăn từ đâu?",
+   "loi": "Một hạt mầm nhỏ có thể lớn thành cây to. Phần thân và lá mới ấy làm từ đâu? Nhiều người nghĩ cây ăn đất. Ta cùng tìm bằng chứng nhé."
+  },
+  {
+   "tieu_de": "Cái gì đi vào lá?",
+   "loi": "Rễ hút nước từ đất, thân đưa nước lên lá. Lá lấy khí carbon dioxide từ không khí. Đó là hai nguyên liệu. Lá còn cần ánh sáng."
+  },
+  {
+   "tieu_de": "Cái gì được tạo ra?",
+   "loi": "Từ hai nguyên liệu đó, lá tạo ra glucose và thải khí oxygen. Một phần glucose được chuyển thành tinh bột để dự trữ. Quá trình này gọi là quang hợp."
+  },
+  {
+   "tieu_de": "Ánh sáng làm gì?",
+   "loi": "Lá có màu xanh nhờ diệp lục. Diệp lục hấp thụ ánh sáng. Năng lượng ánh sáng được tích trữ trong glucose. Khi bạn ăn cơm, bạn đang dùng năng lượng đó."
+  }
+ ]
+}

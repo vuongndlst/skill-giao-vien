@@ -12,6 +12,7 @@ Làm một lần cho mỗi máy, khoảng 3 GB trống, 15 đến 30 phút tùy 
 | Extension Claude in Chrome | Đọc khóa học, nhập Canvas, đăng YouTube | Có, nếu không dùng mã Canvas |
 | Tài khoản GitHub, Git, GitHub CLI | Đăng website | Có, nếu muốn có web |
 | Tài khoản YouTube | Đăng video | Tùy chọn |
+| Node.js 18 trở lên | explainer-video (hoạt hình, 3D, bản đồ) và find-skills | Tùy chọn, cài khi cần: `winget install -e --id OpenJS.NodeJS.LTS` |
 
 Claude kiểm tra bằng `kiem_tra_may.py`. Trên Windows, thiếu công cụ thì xin phép giáo viên rồi cài bằng `winget`:
 

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Quang hợp</title>
+<!-- Cảnh mẫu cho bộ dựng explainer-video (doorlessai, MIT). Lời và mốc giây lấy từ moc.json do dung_video.py --loi tạo ra. -->
+<style>@font-face{font-family:Mali;font-weight:500;src:url(Mali-Medium.ttf)}@font-face{font-family:Mali;font-weight:700;src:url(Mali-Bold.ttf)}</style></head><body>
+<script type="module">
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { clamp, lerp, smoothstep, createRng } from "/core/runtime/motion.js";
+const moc = await (await fetch("./moc.json")).json();
+await Promise.all(["500 40px Mali", "700 40px Mali"].map((f) => document.fonts.load(f, "Quang hợp ắệữ")));
+const st = new ExplainerStage({ id: "quang-hop", title: "Quang hợp", duration: moc.dai, fps: 30, bg: "#0d2b45" });
+const c = st.ctx, W = st.W, H = st.H, TAU = Math.PI * 2, { sin, cos } = Math;
+const vao = (t, a, d = 0.6) => smoothstep(0, 1, clamp((t - a) / d, 0, 1));
+const cau = (i, j) => moc.canh[i].cau[Math.min(j, moc.canh[i].cau.length - 1)].tu;
+const to = (f) => { c.fillStyle = f; c.fill(); }, net = (s, w) => { c.strokeStyle = s; c.lineWidth = w; c.lineCap = c.lineJoin = "round"; c.stroke(); };
+const tron = (x, y, r, f) => { c.beginPath(); c.arc(x, y, r, 0, TAU); to(f); };
+const mo = (a, ve) => { if (a <= 0.01) return; c.save(); c.globalAlpha *= clamp(a, 0, 1); ve(); c.restore(); };
+const dat = (x, y, s, g, ve) => { c.save(); c.translate(x, y); c.rotate(g); c.scale(s, s); ve(); c.restore(); };
+function chu(s, x, y, size, mau, a = 1, nen = null) {
+  mo(a, () => {
+    if (nen) { c.font = `700 ${size}px Mali`; const w = c.measureText(s).width; c.beginPath(); c.roundRect(x - w / 2 - 26, y - size * 0.95, w + 52, size * 1.42, size * 0.7); to(nen); }
+    st.drawText(s, x, y, { size, weight: 700, family: "Mali", color: mau, align: "center" });
+  });
+}
+function troi(sang) {
+  const g = c.createLinearGradient(0, 0, 0, H), m = (a, b) => `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], sang)))})`;
+  g.addColorStop(0, m([20, 45, 80], [66, 176, 214])); g.addColorStop(0.8, m([50, 95, 125], [199, 238, 222])); c.fillStyle = g; c.fillRect(0, 0, W, H);
+}
+function mat_troi(x, y, r, t) {
+  for (let i = 3; i > 0; i--) tron(x, y, r * (1 + i * 0.42) + sin(t * 1.4 + i) * 5, "rgba(255,224,120,.16)");
+  tron(x, y, r, "#ffd34e"); tron(x - r * 0.25, y - r * 0.25, r * 0.62, "#ffe48c");
+}
+function doi(y, m, bien, pha) { c.beginPath(); c.moveTo(-20, H + 20); for (let x = -20; x <= W + 20; x += 20) c.lineTo(x, y + sin(x * 0.0032 + pha) * bien); c.lineTo(W + 20, H + 20); to(m); }
+function la(d, r, m = ["#1f9d55", "#54d07b"]) { // lá dài d, cuống ở gốc toạ độ
+  c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(d * 0.22, -r, d * 0.72, -r, d, 0); c.bezierCurveTo(d * 0.72, r, d * 0.22, r, 0, 0); to(m[0]);
+  c.save(); c.clip(); c.beginPath(); c.moveTo(0, 0); c.bezierCurveTo(d * 0.22, -r, d * 0.72, -r, d, 0); c.closePath(); to(m[1]); c.restore();
+  c.beginPath(); c.moveTo(0, 0); c.lineTo(d * 0.95, 0); net("#d8f7c8", Math.max(2, r * 0.045));
+  for (let i = 1; i < 7; i++) for (const k of [-1, 1]) { const x = d * i * 0.13; c.beginPath(); c.moveTo(x, 0); c.quadraticCurveTo(x + d * 0.06, k * r * 0.3, x + d * 0.12, k * r * 0.62 * sin((i / 7) * Math.PI)); net("rgba(216,247,200,.65)", Math.max(1.2, r * 0.022)); }
+}
+function cay(x, y, g, t) { // cây lớn dần theo g
+  const cao = 90 + 430 * g, rng = createRng(7);
+  c.beginPath(); c.moveTo(x - 6 - 24 * g, y); c.quadraticCurveTo(x - 10 * g, y - cao * 0.5, x - 3, y - cao); c.lineTo(x + 3, y - cao); c.quadraticCurveTo(x + 12 * g, y - cao * 0.5, x + 6 + 24 * g, y); to("#8a5a3b");
+  for (let i = 0; i < 26; i++) { const a = rng() * TAU, b = rng(), h = 0.45 + rng() * 0.6, co = smoothstep(0, 1, clamp(g * 1.5 - i * 0.02, 0, 1)); dat(x + cos(a) * 215 * g * b, y - cao * h, co * (0.5 + 0.5 * g), a * 0.5 + sin(t * 1.3 + i) * 0.06, () => la(150, 46, i % 2 ? ["#1f9d55", "#54d07b"] : ["#17804a", "#3cbf6c"])); }
+}
+const giot = (x, y, r) => { c.beginPath(); c.moveTo(x, y - r * 1.6); c.bezierCurveTo(x + r * 1.3, y - r * 0.2, x + r, y + r, x, y + r); c.bezierCurveTo(x - r, y + r, x - r * 1.3, y - r * 0.2, x, y - r * 1.6); to("#3aa7ff"); tron(x - r * 0.3, y + r * 0.1, r * 0.25, "#d5edff"); };
+const co2 = (x, y, r, g) => dat(x, y, 1, g, () => { tron(-r * 1.35, 0, r * 0.85, "#f2695c"); tron(r * 1.35, 0, r * 0.85, "#f2695c"); tron(0, 0, r, "#44536a"); });
+const o2 = (x, y, r, g) => dat(x, y, 1, g, () => { tron(-r * 0.72, 0, r, "#f2695c"); tron(r * 0.72, 0, r, "#ff8d80"); });
+function duong(x, y, r, sang = 0) { if (sang > 0) tron(x, y, r * 1.9, `rgba(255,224,110,${0.45 * sang})`); c.beginPath(); for (let i = 0; i < 6; i++) c.lineTo(x + cos(i * TAU / 6) * r, y + sin(i * TAU / 6) * r); c.closePath(); to("#ffb52e"); net("#fff1c9", r * 0.16); }
+const dien = (p, ds) => { const n = ds.length - 1, i = Math.min(n - 1, Math.floor(p * n)), f = p * n - i; return [lerp(ds[i][0], ds[i + 1][0], f), lerp(ds[i][1], ds[i + 1][1], f)]; };
+const phan = (t, i, n, v) => (((t * v + i / n) % 1) + 1) % 1;
+const tia = (x0, y0, ds, a, t) => mo(a, () => ds.forEach(([x, y], i) => { c.save(); c.setLineDash([34, 26]); c.lineDashOffset = -t * 130 - i * 20; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x, y); net("#ffe27a", 12); c.restore(); }));
+
+function canh0(t) {
+  const m = moc.canh[0], g = smoothstep(0, 1, (t - m.tu) / (m.den - m.tu) * 1.15); troi(1); mat_troi(1560, 210, 92, t);
+  doi(690, "#8fd694", 46, 1.2); doi(770, "#5cbf73", 34, 3.1); c.fillStyle = "#7a4a2e"; c.fillRect(0, 850, W, 230); c.fillStyle = "#3c9a55"; c.fillRect(0, 838, W, 24);
+  const r = createRng(3); for (let i = 0; i < 46; i++) tron(r() * W, 885 + r() * 190, 4 + r() * 11, i % 2 ? "#64391f" : "#96613f");
+  cay(960, 846, g, t); chu("Cây lấy thức ăn từ đâu?", 620, 170, 78, "#0d2b45", vao(t, m.tu + 0.3)); chu("Từ đất?", 960, 985, 60, "#fff", vao(t, cau(0, 2)), "#c2410c");
+}
+function than_la(t) { // cây cận cảnh: rễ, thân, một lá lớn
+  c.fillStyle = "#7a4a2e"; c.fillRect(-900, 800, W + 1800, 900); c.fillStyle = "#3c9a55"; c.fillRect(-900, 786, W + 1800, 26);
+  for (const [a, b] of [[-190, 190], [-80, 240], [90, 230], [210, 170]]) { c.beginPath(); c.moveTo(560, 800); c.quadraticCurveTo(560 + a * 0.3, 800 + b * 0.7, 560 + a, 800 + b); net("#e2bd8d", 17); }
+  c.beginPath(); c.moveTo(560, 806); c.bezierCurveTo(575, 660, 560, 560, 640, 500); net("#2f9e57", 42);
+  dat(560, 640, 1, 2.75 + sin(t) * 0.02, () => la(330, 92)); dat(636, 502, 1, -0.05 + sin(t * 0.9) * 0.012, () => la(860, 235));
+}
+function canh1(t) {
+  const m = moc.canh[1]; troi(1); mat_troi(1690, 130, 84, t); tia(1640, 190, [[1010, 380], [1190, 390], [1360, 420]], vao(t, cau(1, 3)), t); than_la(t);
+  mo(vao(t, m.tu + 0.2), () => { for (let i = 0; i < 11; i++) giot(...dien(phan(t, i, 11, 0.16), [[[400, 480, 640, 760][i % 4], 1000], [560, 830], [566, 640], [650, 500], [1020, 490]]), 15); });
+  mo(vao(t, cau(1, 1)), () => { for (let i = 0; i < 9; i++) { const p = phan(t, i, 9, 0.13); mo(1 - vao(p, 0.86, 0.14), () => co2(...dien(p, [[1840, 640 + i * 38], [1500, 700 + (i % 3) * 30], [1140 + (i % 4) * 60, 560]]), 17, t + i)); } });
+  chu("Nước", 270, 930, 56, "#0d2b45", vao(t, cau(1, 0) + 0.4), "#bfe3ff"); chu("Carbon dioxide", 1560, 905, 56, "#fff", vao(t, cau(1, 1) + 0.3), "#44536a"); chu("Ánh sáng", 1390, 190, 56, "#5b3b00", vao(t, cau(1, 3) + 0.2), "#ffe27a");
+  chu("Hai nguyên liệu", 430, 170, 70, "#0d2b45", vao(t, cau(1, 2)));
+}
+function canh2(t) {
+  const m = moc.canh[2], z = lerp(1, 1.22, vao(t, m.tu, 1.6)); troi(1); mat_troi(1690, 130, 84, t); tia(1640, 190, [[1010, 380], [1190, 390], [1360, 420]], 1, t);
+  dat(960 - 1040 * z + 0, 540 - 520 * z, z, 0, () => than_la(t));
+  for (let i = 0; i < 10; i++) { const a = vao(t, m.tu + 0.4 + i * 0.22), x = 690 + (i % 5) * 122, y = 440 + Math.floor(i / 5) * 96, n = vao(t, cau(2, 1) + i * 0.08, 0.9); mo(a, () => duong(lerp(x, 560 + i * 78, n), lerp(y, 505, n), 31)); }
+  mo(vao(t, m.tu + 1.6), () => { for (let i = 0; i < 9; i++) { const p = phan(t, i, 9, 0.17); mo(1 - vao(p, 0.8, 0.2), () => o2(...dien(p, [[1100 + (i % 3) * 90, 590], [1400, 720 + (i % 4) * 26], [1880, 640 + i * 30]]), 17, t + i)); } });
+  chu("Glucose", 760, 320, 60, "#5b3b00", vao(t, m.tu + 0.6) * (1 - vao(t, cau(2, 1))), "#ffd98a"); chu("Tinh bột: glucose nối lại để dự trữ", 760, 320, 50, "#5b3b00", vao(t, cau(2, 1) + 0.5), "#ffd98a");
+  chu("Oxygen", 1640, 880, 60, "#fff", vao(t, m.tu + 1.9), "#d9483b"); chu("Quang hợp", 420, 170, 84, "#0d2b45", vao(t, cau(2, 2)));
+}
+function canh3(t) {
+  const cs = moc.canh[3].cau.length, cuoi = cau(3, cs - 1), an = vao(t, cuoi, 0.7);
+  const g = c.createRadialGradient(960, 520, 80, 960, 540, 1150); g.addColorStop(0, "#1c7a55"); g.addColorStop(1, "#0b3b2c"); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const r = createRng(5); for (let i = 0; i < 14; i++) dat(r() * W, r() * H, 0.6 + r() * 0.5, r() * 3 + sin(t * 0.4 + i) * 0.1, () => mo(0.35, () => { c.beginPath(); c.ellipse(0, 0, 120, 62, 0, 0, TAU); to("#37b36d"); }));
+  dat(960, 560, 1 + sin(t * 1.1) * 0.008, -0.05, () => { c.beginPath(); c.ellipse(0, 0, 620, 300, 0, 0, TAU); to("#2fae63"); net("#a6ecb0", 18); c.beginPath(); c.ellipse(0, 0, 560, 244, 0, 0, TAU); to("#59cf80");
+    [[-390, 20], [-210, -70], [-190, 90], [0, 10], [200, -80], [190, 95], [385, 10]].forEach(([x, y], k) => { for (let j = 0; j < 5; j++) { const s = 0.5 + 0.5 * sin(t * 3 - k - j * 0.5); c.beginPath(); c.ellipse(x, y + 44 - j * 22, 74, 17, 0, 0, TAU); to(j % 2 ? "#117a41" : "#0f6b39"); mo(vao(t, cau(3, 1)) * s * 0.75, () => { c.beginPath(); c.ellipse(x, y + 44 - j * 22, 74, 17, 0, 0, TAU); to("#ffe27a"); }); } }); });
+  tia(1800, 40, [[840, 420], [1010, 400], [1190, 440]], vao(t, cau(3, 1)) * (1 - an * 0.6), t);
+  [[700, 640], [960, 720], [1230, 640]].forEach(([x, y], i) => mo(vao(t, cau(3, 2) + i * 0.3) * (1 - an), () => duong(x, y, 44, 0.6 + 0.4 * sin(t * 4 + i))));
+  chu("Lục lạp chứa diệp lục", 960, 190, 66, "#0b3b2c", vao(t, moc.canh[3].tu + 0.3) * (1 - vao(t, cau(3, 2))), "#c9f7cf"); chu("Năng lượng nằm trong glucose", 960, 190, 62, "#5b3b00", vao(t, cau(3, 2)) * (1 - an), "#ffd98a");
+  mo(an, () => { c.fillStyle = "rgba(6,35,26,.66)"; c.fillRect(0, 0, W, H); const x = 960, y = 620; tron(x, y - 30, 205, "#fffdf4"); for (let i = 0; i < 40; i++) { const a = r() * 3.1 + 3.15, q = 60 + r() * 135; dat(x + cos(a) * q, y - 30 + sin(a) * q, 1, a * 3, () => { c.beginPath(); c.ellipse(0, 0, 17, 7, 0, 0, TAU); to("#efe6c8"); }); }
+    c.beginPath(); c.moveTo(x - 270, y - 20); c.bezierCurveTo(x - 240, y + 210, x + 240, y + 210, x + 270, y - 20); c.closePath(); to("#e4572e"); c.beginPath(); c.roundRect(x - 100, y + 140, 200, 40, 16); to("#b93f1c"); for (let i = 0; i < 4; i++) duong(x - 180 + i * 120, y - 330 + sin(t * 2 + i) * 14, 36, 0.7); chu("Bát cơm cũng chứa năng lượng ánh sáng", 960, 180, 60, "#5b3b00", 1, "#ffd98a"); });
+}
+const CANH = [canh0, canh1, canh2, canh3];
+st.start((t) => {
+  let i = moc.canh.findIndex((x) => t < x.den); if (i < 0) i = CANH.length - 1; CANH[i](t);
+  const m = moc.canh[i], v = i ? 1 - vao(t, m.tu, 0.35) : 0; mo(v, () => { c.fillStyle = "#fff"; c.fillRect(0, 0, W, H); });
+});
+</script></body></html>

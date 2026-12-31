@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.321
+Biết quãng đường, máy đoán được tiền taxi.
+
+00:00:02.321 --> 00:00:03.731
+Nhưng máy dựa vào đâu?
+
+00:00:03.731 --> 00:00:06.790
+Trong hai phút, bạn sẽ thấy máy chọn một đường thẳng như thế nào.
+
+00:00:07.790 --> 00:00:11.141
+Tiền taxi là một con số, nên đây là bài toán hồi quy.
+
+00:00:11.141 --> 00:00:13.540
+Quãng đường dùng để dự đoán, gọi là x.
+
+00:00:13.540 --> 00:00:15.969
+Tiền taxi là thứ cần dự đoán, gọi là y.
+
+00:00:16.969 --> 00:00:19.052
+Mô hình đơn giản nhất là một đường thẳng.
+
+00:00:19.052 --> 00:00:20.708
+y bằng a nhân x cộng b.
+
+00:00:20.708 --> 00:00:23.776
+Số a cho biết x tăng một thì y đổi bao nhiêu.
+
+00:00:23.776 --> 00:00:26.079
+Số b là giá trị của y khi x bằng không.
+
+00:00:27.079 --> 00:00:31.788
+Ví dụ, tiền bằng mười lăm nhân số ki lô mét, cộng mười hai, tính bằng nghìn đồng.
+
+00:00:31.788 --> 00:00:33.836
+Đi bốn ki lô mét thì hết bao nhiêu?
+
+00:00:33.836 --> 00:00:35.329
+Bạn dừng video và tính thử.
+
+00:00:40.329 --> 00:00:42.145
+Mười lăm nhân bốn bằng sáu mươi.
+
+00:00:42.145 --> 00:00:43.672
+Cộng mười hai được bảy mươi hai.
+
+00:00:43.672 --> 00:00:45.569
+Vậy chuyến xe khoảng bảy mươi hai nghìn đồng.
+
+00:00:46.570 --> 00:00:49.233
+Đây là bốn căn nhà, mỗi chấm là một căn.
+
+00:00:49.233 --> 00:00:51.489
+Không đường thẳng nào đi qua hết bốn chấm.
+
+00:00:51.489 --> 00:00:54.780
+Khoảng cách từ chấm tới đường gọi là độ lệch, là các vạch đỏ.
+
+00:00:55.780 --> 00:00:58.282
+Muốn biết đường nào tốt, ta gộp các độ lệch lại.
+
+00:00:58.282 --> 00:01:00.612
+Hãy bình phương từng độ lệch rồi cộng.
+
+00:01:00.612 --> 00:01:04.289
+Đừng cộng thẳng, vì cộng ba và trừ ba bằng không, dù cả hai lần đều sai.
+
+00:01:05.290 --> 00:01:07.163
+An chọn đường có tổng bằng hai.
+
+00:01:07.163 --> 00:01:10.216
+Bình chọn đường có tổng bằng không phẩy năm, nên khớp hơn.
+
+00:01:10.216 --> 00:01:12.639
+Máy tìm được đường có tổng chỉ không phẩy hai.
+
+00:01:12.639 --> 00:01:14.050
+Không đường nào nhỏ hơn được nữa.
+
+00:01:15.050 --> 00:01:17.091
+Huấn luyện mô hình chính là việc này.
+
+00:01:17.091 --> 00:01:20.390
+Máy tìm a và b sao cho tổng bình phương độ lệch nhỏ nhất.
+
+00:01:21.390 --> 00:01:24.326
+Làm lại đúng đề đã ôn thì điểm cao chưa nói lên điều gì.
+
+00:01:24.326 --> 00:01:25.189
+Mô hình cũng vậy.
+
+00:01:25.189 --> 00:01:28.690
+Ta để riêng hai mươi phần trăm dữ liệu, gọi là tập Test, để đánh giá.
+
+00:01:29.690 --> 00:01:32.685
+Ba chuyến taxi lệch trừ năm, không và mười nghìn đồng.
+
+00:01:32.685 --> 00:01:34.799
+Bỏ dấu âm, cộng lại được mười lăm.
+
+00:01:34.799 --> 00:01:37.190
+Chia cho ba, trung bình mỗi chuyến lệch năm nghìn đồng.
+
+00:01:38.190 --> 00:01:39.129
+Bạn nhớ ba điều.
+
+00:01:39.129 --> 00:01:40.715
+Mô hình là một đường thẳng.
+
+00:01:40.715 --> 00:01:43.445
+Đường khớp nhất có tổng bình phương độ lệch nhỏ nhất.
+
+00:01:43.445 --> 00:01:45.553
+Và luôn đánh giá trên dữ liệu chưa thấy.
+
+00:01:45.553 --> 00:01:47.840
+Giờ bạn mở website, tự kéo đường thẳng nhé.

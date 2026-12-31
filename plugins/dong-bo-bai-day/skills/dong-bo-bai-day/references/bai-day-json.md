@@ -94,6 +94,8 @@ Quy tắc viết `loi` để đọc đúng tiếng Anh:
 
 Thẻ `<en>` tự bị bỏ khỏi phụ đề. Soát bằng `doc_loi.py --xem bai_day.json`: đọc cột phiên âm, từ nào bị báo thì thêm thẻ. Đổi giọng: thêm `"giong": "Tên giọng"` ở ngoài cùng `bai_day.json`; mặc định là Hải Đăng.
 
+Dùng hình của skill khác thay người que: thêm `"phim": "video_rieng/phim.mp4"` ở ngoài cùng. Mỗi cảnh chỉ cần `tieu_de`, `loi` (và `dung_lai` ở cảnh cho học sinh tự làm). Xem [video-theo-mon.md](video-theo-mon.md).
+
 ## `quiz`: `{nhom, hoi, dung, sai: [3], giai, ma}`
 
 `nhom`: `NB` nhận biết, `TH` thông hiểu, `VD` vận dụng. Câu điền số dùng `so` (và `sai_so` nếu cho lệch) thay cho `dung`, `sai`. Mỗi lần làm, Canvas rút 4 câu NB, 4 câu TH, 2 câu VD.

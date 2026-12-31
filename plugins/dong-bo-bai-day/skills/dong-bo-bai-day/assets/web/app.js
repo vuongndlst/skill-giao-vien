@@ -524,7 +524,7 @@
       A.nh.textContent = sv(a, A.d); B.nh.textContent = sv(b, B.d);
       while (svg.firstChild) svg.removeChild(svg.firstChild);
       net(36, 10, 36, 210, "#475569", 1); net(36, 210, 330, 210, "#475569", 1);
-      chu(183, 236, k.nhan_x); chu(4, 12, k.nhan_y, "start");
+      chu(183, 236, k.nhan_x); chu(44, 14, k.nhan_y, "start");
       (k.vach_x || []).forEach(function (v) { chu(px(v), 222, so(v, 0)); });
       (k.vach_y || []).forEach(function (v) { chu(32, py(v) + 3, so(v, 0), "end"); });
       var sse = 0, sai = 0, le = Infinity, tren = [0, 0];
