@@ -1,0 +1,19 @@
+{
+  "name": "skill-giao-vien",
+  "description": "Skill Claude cho giáo viên",
+  "owner": {
+    "name": "Nguyễn Đình Vương, LSTS"
+  },
+  "plugins": [
+    {
+      "name": "dong-bo-bai-day",
+      "source": "./plugins/dong-bo-bai-day",
+      "description": "Từ tài liệu và link tới trọn module tuần trên Canvas: giáo án, slide, phiếu, rubric, video có lời, web, quiz."
+    },
+    {
+      "name": "soan-giang",
+      "source": "./plugins/soan-giang",
+      "description": "Bộ skill soạn giảng: web bài học, slide, notebook cặp đôi, thực hành nhóm, văn phong học liệu, soạn cả khóa."
+    }
+  ]
+}

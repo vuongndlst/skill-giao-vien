@@ -1,0 +1,2898 @@
+{
+ "ma": "T22",
+ "mon": "Tin học",
+ "lop": "10",
+ "ten": "Hồi quy tuyến tính đơn biến",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Chỉ biết một thông tin, làm sao máy dự đoán được một con số?",
+ "san_pham": "Cuối tuần này, bạn có một mô hình dự đoán tiền taxi do chính mình huấn luyện.",
+ "muc_tieu": {
+  "K": [
+   "Nhận ra bài toán Regression: dự đoán một con số từ dữ liệu đã có.",
+   "Phân biệt đặc trưng (feature, x) và nhãn (target, y).",
+   "Nêu công thức hồi quy đơn biến: y = a·x + b.",
+   "Nêu ý nghĩa của MAE: trung bình mỗi lần dự đoán lệch bao nhiêu."
+  ],
+  "U": {
+   "generalization": "Huấn luyện mô hình là tìm các hệ số để dự đoán lệch với thực tế ít nhất; vì vậy, muốn tin một mô hình thì phải đo sai số của nó trên dữ liệu nó chưa thấy.",
+   "khai_niem": [
+    {
+     "ten": "Tối ưu (Optimization)",
+     "cau_hoi": "Vì sao mô hình chọn đường này mà không chọn đường khác?"
+    },
+    {
+     "ten": "Sai số (Error)",
+     "cau_hoi": "Có độ lệch rồi, vì sao mô hình còn bình phương?"
+    },
+    {
+     "ten": "Độ tin cậy (Reliability)",
+     "cau_hoi": "Vì sao phải đánh giá mô hình trên dữ liệu nó chưa thấy?"
+    }
+   ]
+  },
+  "D": [
+   "Tính và so sánh tổng bình phương độ lệch của hai đường thẳng với 4 điểm dữ liệu.",
+   "Tính MAE từ vài lần dự đoán.",
+   "Dùng Google Colab huấn luyện mô hình dự đoán tiền taxi từ quãng đường, rồi đọc hệ số a, b và MAE.",
+   "Dùng mô hình dự đoán tiền cho hai chuyến taxi và giải thích kết quả bằng lời của mình."
+  ]
+ },
+ "chang": [
+  {
+   "ten": "Hồi quy và đường thẳng",
+   "phut": 25,
+   "y_chinh": "Biết x, dự đoán y bằng một đường thẳng",
+   "hinh_thuc": "App và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Ghi vào vở công thức y = a·x + b và một ví dụ của riêng bạn. Rồi bấm Next để sang phần nhóm.",
+   "hoat_dong": [
+    {
+     "loai": "web",
+     "ten": "App dự đoán giá nhà",
+     "mo_ta": "Bạn dự đoán, mô hình dự đoán, xem ai lệch ít hơn.",
+     "ma": [
+      "K1",
+      "K2"
+     ],
+     "link": "https://ndvuongsp-lsts-g10-house-price-demo.static.hf.space",
+     "buoc": [
+      "Thẻ 1: đoán giá nhà của 5 khu dân cư.",
+      "So tổng độ lệch của bạn với mô hình.",
+      "Thẻ 2: chỉnh a và b, ghi lại tổng độ lệch² nhỏ nhất bạn tìm được."
+     ]
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Máy chọn đường thẳng nào?",
+     "mo_ta": "Tới chỗ Tạm dừng, bạn dừng lại tự tính rồi mới xem tiếp.",
+     "ma": [
+      "K3",
+      "U1",
+      "U2"
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Đi 4 km hết bao nhiêu?",
+     "tieu_de": "Tìm quy tắc tính tiền taxi từ ba chuyến xe",
+     "mo_ta": "Đoán quy tắc từ dữ liệu.",
+     "ma": [
+      "K2",
+      "K3"
+     ],
+     "phut": 8,
+     "nhom": "Nhóm 2 bạn",
+     "tinh_huong": "Bạn có hóa đơn của ba chuyến taxi, nhưng không biết hãng xe tính tiền thế nào. Nhóm bạn cần dự đoán tiền của chuyến 4 km. Số liệu là số ví dụ.",
+     "cho_san": {
+      "cot": [
+       "Quãng đường (km)",
+       "Tiền (nghìn đồng)"
+      ],
+      "dong": [
+       [
+        "1",
+        "27"
+       ],
+       [
+        "2",
+        "42"
+       ],
+       [
+        "3",
+        "57"
+       ]
+      ]
+     },
+     "buoc": [
+      "Cho biết x là gì, y là gì.",
+      "Tìm xem thêm 1 km thì tiền tăng bao nhiêu. Số đó là a.",
+      "Tìm b, rồi viết công thức y = a·x + b.",
+      "Dự đoán tiền của chuyến 4 km."
+     ],
+     "phan_viec": "Một bạn tính, một bạn thử lại công thức với cả ba chuyến.",
+     "ket_qua": "Có một công thức đúng với cả ba chuyến, và một con số cho chuyến 4 km.",
+     "goi_y": [
+      "27 lên 42 là tăng bao nhiêu?",
+      "Có a rồi, thử với chuyến 1 km: a × 1 cộng thêm bao nhiêu thì được 27?"
+     ],
+     "mau_cau": [
+      "x là ..., y là ... . Công thức của nhóm: y = ... × x + ... . Chuyến 4 km khoảng ... nghìn đồng."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Bước",
+        "Cách làm",
+        "Kết quả"
+       ],
+       "dong": [
+        [
+         "Tìm a",
+         "42 − 27 = 15 và 57 − 42 = 15",
+         "a = 15"
+        ],
+        [
+         "Tìm b",
+         "15 × 1 + b = 27",
+         "b = 12"
+        ],
+        [
+         "Thử lại",
+         "15 × 2 + 12 = 42 và 15 × 3 + 12 = 57",
+         "Đúng cả ba chuyến"
+        ],
+        [
+         "Chuyến 4 km",
+         "15 × 4 + 12",
+         "72 nghìn đồng"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Ba chuyến này nằm đúng trên một đường thẳng nên tìm được a, b chính xác. Dữ liệu thật hiếm khi đẹp như vậy.",
+       "b = 12 là tiền dự đoán khi chưa đi km nào. Nhiều hãng gọi là giá mở cửa."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Đường khớp nhất",
+   "phut": 25,
+   "y_chinh": "Tổng độ lệch² nhỏ nhất là đường khớp nhất",
+   "hinh_thuc": "Phiếu và web",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "So kết quả với slide Kết quả phần A trước khi làm phần nâng cao.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập: An hay Bình?",
+     "mo_ta": "Tính tay theo nhóm 2 bạn, gập laptop lại.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Bạn 1 tính bảng của An, bạn 2 tính bảng của Bình.",
+      "So hai ô Tổng, kết luận đường nào khớp hơn.",
+      "Xong sớm thì làm câu nâng cao."
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Hồi quy đơn biến",
+     "mo_ta": "Học 4 chặng, tự kéo đường thẳng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K3",
+      "U1",
+      "U2",
+      "D1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3: kéo a và b tới khi tổng bằng 0,2.",
+      "Chặng 4 làm sau khi học MAE."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Đánh giá mô hình",
+   "phut": 30,
+   "y_chinh": "Mô hình lệch bao nhiêu trên dữ liệu chưa thấy?",
+   "hinh_thuc": "Nhóm và Colab",
+   "kien_thuc": [
+    4
+   ],
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Tìm hai lỗi trong bảng MAE",
+     "tieu_de": "Sửa bảng tính MAE của mô hình taxi",
+     "mo_ta": "Đọc bảng, tìm lỗi, tính lại.",
+     "ma": [
+      "K4",
+      "D2",
+      "U3"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 2–3 bạn",
+     "tinh_huong": "Một bạn tính MAE cho mô hình tiền = 15 × số km + 12 (nghìn đồng, số ví dụ) và ra 2,75. Trong bảng có 2 lỗi.",
+     "cho_san": {
+      "cot": [
+       "Quãng đường",
+       "Tiền thật",
+       "Dự đoán",
+       "Độ lệch bạn ấy ghi"
+      ],
+      "dong": [
+       [
+        "2 km",
+        "40",
+        "42",
+        "−2"
+       ],
+       [
+        "3 km",
+        "60",
+        "57",
+        "3"
+       ],
+       [
+        "5 km",
+        "85",
+        "87",
+        "2"
+       ],
+       [
+        "6 km",
+        "110",
+        "102",
+        "8"
+       ],
+       [
+        "MAE",
+        "",
+        "",
+        "(−2 + 3 + 2 + 8) : 4 = 2,75"
+       ]
+      ]
+     },
+     "buoc": [
+      "Tính lại từng độ lệch, tìm dòng ghi sai.",
+      "Tìm lỗi trong phép tính MAE.",
+      "Tính lại MAE đúng.",
+      "Trả lời: mô hình này dự đoán chuyến nào kém nhất? Bạn có tin nó cho chuyến 30 km không?"
+     ],
+     "phan_viec": "Mỗi bạn kiểm hai dòng, sau đó đổi cho nhau.",
+     "ket_qua": "Chỉ ra đúng 2 lỗi, có MAE mới và một câu nói mức tin cậy.",
+     "goi_y": [
+      "Độ lệch = tiền thật − dự đoán. Thử lại dòng 5 km.",
+      "Trước khi cộng, phải làm gì với số âm?"
+     ],
+     "mau_cau": [
+      "Lỗi 1 ở ..., lỗi 2 ở ... . MAE đúng là ... nghìn đồng. Nhóm mình ... tin mô hình cho chuyến 30 km, vì ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Lỗi",
+        "Vì sao sai",
+        "Sửa lại"
+       ],
+       "dong": [
+        [
+         "Dòng 5 km ghi 2",
+         "85 − 87 = −2",
+         "−2"
+        ],
+        [
+         "Cộng cả số âm",
+         "MAE phải bỏ dấu âm trước khi cộng",
+         "2 + 3 + 2 + 8 = 15"
+        ],
+        [
+         "Kết quả",
+         "15 : 4",
+         "MAE = 3,75 nghìn đồng"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Sai dấu ở dòng 5 km không làm đổi MAE, vì MAE bỏ dấu âm. Nhưng dấu cho biết mô hình dự đoán cao hay thấp hơn thực tế.",
+       "Chuyến 6 km lệch nhiều nhất: 8 nghìn đồng.",
+       "Chuyến 30 km dài hơn mọi chuyến trong bảng, nên chưa có cơ sở để tin."
+      ]
+     }
+    },
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Dự đoán tiền taxi",
+     "mo_ta": "Huấn luyện mô hình của riêng bạn trên Colab.",
+     "ma": [
+      "K4",
+      "U3",
+      "D3",
+      "D4"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 4 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K3",
+      "K4",
+      "U1"
+     ],
+     "nang_cao": "Làm lại bài kiểm tra cuối tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz tuần 22",
+     "mo_ta": "10 câu rút từ 15 câu, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "K4",
+      "U1",
+      "U2",
+      "U3",
+      "D1",
+      "D2",
+      "D4"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên công thức.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "K4",
+      "U1",
+      "U2",
+      "U3"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động",
+   "phut": 10,
+   "gv": "Mở app, hỏi: khu này giá nhà khoảng bao nhiêu? Ghi vài con số lên bảng.",
+   "hs": "Đoán giá 5 khu, so tổng độ lệch với mô hình.",
+   "ma": [
+    "K1",
+    "K2"
+   ]
+  },
+  {
+   "ten": "Công thức và nhóm 1",
+   "phut": 15,
+   "gv": "Giảng y = a·x + b bằng ví dụ nhà 3 phòng. Chưa cho công thức taxi.",
+   "hs": "Làm nhóm 1: tìm a, b từ ba hóa đơn taxi.",
+   "ma": [
+    "K3",
+    "K2"
+   ]
+  },
+  {
+   "ten": "Độ lệch, đường khớp nhất",
+   "phut": 25,
+   "gv": "Hỏi: cộng thẳng độ lệch ra 0 thì mô hình đúng hết chưa? Phát phiếu, đi quanh lớp ghi lỗi hay gặp.",
+   "hs": "Xem video, làm phiếu theo cặp, đối chiếu. Nhóm xong sớm tìm a, b mới.",
+   "ma": [
+    "U1",
+    "U2",
+    "D1"
+   ]
+  },
+  {
+   "ten": "MAE và tập Test",
+   "phut": 12,
+   "gv": "So với việc thi lại đúng đề đã ôn. Cho nhóm 2 bắt lỗi bảng MAE.",
+   "hs": "Tìm hai lỗi, tính lại MAE, nói mức tin cậy.",
+   "ma": [
+    "K4",
+    "U3",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Colab và chốt bài",
+   "phut": 18,
+   "gv": "Làm mẫu ô đầu, chỉ chỗ tra trong sổ tay. Cuối giờ mời học sinh nói lại Generalization.",
+   "hs": "Chạy các ô đầu, ghi a, b, MAE. Kể lại một ý cho bạn bên cạnh.",
+   "ma": [
+    "D3",
+    "D4",
+    "U1",
+    "U3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Hồi quy là gì?",
+   "ten_ngan": "Hồi quy",
+   "ma": [
+    "K1",
+    "K2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Nhận ra bài toán hồi quy, chỉ đúng cột x và cột y",
+   "khoi_dong": "Nhìn một căn nhà, bạn dựa vào đâu để đoán giá?",
+   "dan": [
+    "Người đoán bằng kinh nghiệm. Máy cần một quy tắc tính ra con số. Quy tắc đó lấy từ dữ liệu đã có."
+   ],
+   "dinh_nghia": [
+    {
+     "ten": "Hồi quy (Regression)",
+     "html": "Bài toán dự đoán <b>một con số</b> từ dữ liệu đã có."
+    },
+    {
+     "ten": "Đặc trưng và nhãn",
+     "html": "Đặc trưng (feature, <b>x</b>) là cột dùng để dự đoán. Nhãn (target, <b>y</b>) là cột cần dự đoán."
+    }
+   ],
+   "y": [
+    "Hồi quy dự đoán một con số.",
+    "Đặc trưng x dùng để dự đoán. Nhãn y là thứ cần dự đoán.",
+    "Đơn biến nghĩa là chỉ dùng một đặc trưng."
+   ],
+   "nhan_manh": "Biết x, dự đoán y",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Quãng đường (x)",
+     "Mô hình",
+     "Tiền taxi (y)"
+    ],
+    "mo_ta": "Quãng đường đi vào mô hình, mô hình cho ra tiền taxi."
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: chỉ ra x và y",
+    "de": "Với mỗi câu hỏi, tìm cột cần dự đoán trước, rồi tìm cột dùng để dự đoán.",
+    "cot": [
+     "Câu hỏi",
+     "Đặc trưng x",
+     "Nhãn y"
+    ],
+    "dong": [
+     [
+      "Đi 4 km hết bao nhiêu tiền taxi?",
+      "Quãng đường",
+      "Tiền taxi"
+     ],
+     [
+      "Trời 32 độ thì bán được mấy cây kem?",
+      "Nhiệt độ",
+      "Số cây kem"
+     ],
+     [
+      "Học 5 giờ một tuần thì được mấy điểm?",
+      "Số giờ học",
+      "Điểm"
+     ]
+    ],
+    "ket_luan": "Hỏi “cần dự đoán cột nào?” trước. Cột đó là y."
+   },
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Có phải hồi quy không?",
+     "huong_dan": "Đọc tình huống, bấm nhóm phù hợp.",
+     "nhom": [
+      "Hồi quy",
+      "Không phải hồi quy"
+     ],
+     "goi_y": "Kết quả cần dự đoán là một con số hay một cái tên?",
+     "muc": [
+      {
+       "cau": "Dự đoán số khách đến rạp phim ngày mai.",
+       "nhom": "Hồi quy",
+       "vi_sao": "Số khách là một con số."
+      },
+      {
+       "cau": "Xếp email vào nhóm rác hoặc không rác.",
+       "nhom": "Không phải hồi quy",
+       "vi_sao": "Kết quả là tên nhóm."
+      },
+      {
+       "cau": "Dự đoán giá một chiếc xe máy cũ.",
+       "nhom": "Hồi quy",
+       "vi_sao": "Giá là một con số."
+      },
+      {
+       "cau": "Nhận ra ảnh là chó hay mèo.",
+       "nhom": "Không phải hồi quy",
+       "vi_sao": "Chó, mèo là tên nhóm."
+      }
+     ]
+    }
+   ],
+   "loi_hay_gap": [
+    "Nhầm x với y. Hãy tìm cột cần dự đoán trước.",
+    "Thấy nhóm được đánh số 0, 1 thì tưởng là hồi quy. Ở đó 0 và 1 chỉ là tên nhóm."
+   ],
+   "tom_tat": "Hồi quy dự đoán một con số. x dùng để dự đoán, y là thứ cần dự đoán.",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Bài toán nào là hồi quy?",
+     "dung": "Dự đoán tiền điện tháng sau",
+     "sai": [
+      "Nhận ra chữ viết tay",
+      "Lọc bình luận xấu",
+      "Gom khách thành nhóm"
+     ],
+     "giai": "Tiền điện là một con số.",
+     "goi_y": "Tìm bài toán có kết quả là một con số."
+    },
+    {
+     "k": "mc",
+     "hoi": "Dự đoán cân nặng từ chiều cao. Cột nào là nhãn y?",
+     "dung": "Cân nặng",
+     "sai": [
+      "Chiều cao",
+      "Tên học sinh",
+      "Số thứ tự"
+     ],
+     "giai": "Cân nặng là thứ cần dự đoán.",
+     "goi_y": "Câu hỏi muốn biết điều gì?"
+    }
+   ]
+  },
+  {
+   "ten": "Mô hình là một đường thẳng",
+   "ten_ngan": "Đường thẳng",
+   "ma": [
+    "K3"
+   ],
+   "phut": 8,
+   "muc_tieu": "Dùng y = a·x + b để tính giá trị dự đoán",
+   "khoi_dong": "Nhà 3 phòng giá 4 tỉ. Nhà 4 phòng giá 5 tỉ. Nhà 5 phòng thì sao?",
+   "dinh_nghia": [
+    {
+     "ten": "Hệ số góc a",
+     "html": "x tăng 1 đơn vị thì giá trị dự đoán đổi <b>a</b> đơn vị."
+    },
+    {
+     "ten": "Hệ số tự do b",
+     "html": "Giá trị dự đoán khi <b>x = 0</b>."
+    }
+   ],
+   "y": [
+    "Mô hình hồi quy đơn biến là công thức y = a·x + b.",
+    "a cho biết đường thẳng dốc bao nhiêu.",
+    "b là giá trị dự đoán khi x bằng 0."
+   ],
+   "nhan_manh": "y = a·x + b",
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ giải mẫu",
+    "de": "Giá = 1 × số phòng + 1 (tỉ đồng, số ví dụ). Dự đoán giá nhà 3 phòng.",
+    "cot": [
+     "Bước",
+     "Làm gì",
+     "Kết quả"
+    ],
+    "dong": [
+     [
+      "1",
+      "Tìm a và b trong công thức",
+      "a = 1, b = 1"
+     ],
+     [
+      "2",
+      "Thay x = 3",
+      "1 × 3 + 1"
+     ],
+     [
+      "3",
+      "Tính",
+      "4 tỉ đồng"
+     ]
+    ],
+    "nhan_manh": [
+     2
+    ],
+    "ket_luan": "Có a và b, chỉ cần thay x là dự đoán được."
+   },
+   "thu": [
+    {
+     "loai": "tung_buoc",
+     "ten": "Dự đoán tiền taxi từng bước",
+     "huong_dan": "Chọn quãng đường, bấm Bước tiếp. Công thức: tiền = 15 × số km + 12 (nghìn đồng, số ví dụ).",
+     "nhan_chon": "Quãng đường",
+     "cot": [
+      "Bước",
+      "Phép tính",
+      "Kết quả"
+     ],
+     "lua_chon": [
+      {
+       "nhan": "2 km",
+       "dong": [
+        [
+         "Thay x",
+         "15 × 2 + 12",
+         ""
+        ],
+        [
+         "Nhân trước",
+         "15 × 2",
+         "30"
+        ],
+        [
+         "Cộng b",
+         "30 + 12",
+         "42 nghìn đồng"
+        ]
+       ]
+      },
+      {
+       "nhan": "4 km",
+       "dong": [
+        [
+         "Thay x",
+         "15 × 4 + 12",
+         ""
+        ],
+        [
+         "Nhân trước",
+         "15 × 4",
+         "60"
+        ],
+        [
+         "Cộng b",
+         "60 + 12",
+         "72 nghìn đồng"
+        ]
+       ]
+      },
+      {
+       "nhan": "10 km",
+       "dong": [
+        [
+         "Thay x",
+         "15 × 10 + 12",
+         ""
+        ],
+        [
+         "Nhân trước",
+         "15 × 10",
+         "150"
+        ],
+        [
+         "Cộng b",
+         "150 + 12",
+         "162 nghìn đồng"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "loi_hay_gap": [
+    "Cộng trước rồi mới nhân. Phải nhân a với x trước.",
+    "Quên đơn vị. Kết quả 72 ở đây là 72 nghìn đồng."
+   ],
+   "tom_tat": "Nhân a với x, rồi cộng b.",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Giá = 1 × số phòng + 1. Nhà 5 phòng được dự đoán bao nhiêu tỉ?",
+     "dung": "6",
+     "sai": [
+      "5",
+      "7",
+      "10"
+     ],
+     "giai": "1 × 5 + 1 = 6.",
+     "goi_y": "Thay x bằng 5, nhân trước rồi cộng."
+    },
+    {
+     "k": "mc",
+     "hoi": "Tiền = 15 × số km + 12. Đi thêm 1 km thì tiền dự đoán tăng bao nhiêu nghìn?",
+     "dung": "15",
+     "sai": [
+      "12",
+      "27",
+      "3"
+     ],
+     "giai": "a = 15 là phần tăng thêm cho mỗi km.",
+     "goi_y": "Nhìn số đứng trước số km."
+    }
+   ]
+  },
+  {
+   "ten": "Đường thẳng nào khớp nhất?",
+   "ten_ngan": "Khớp nhất",
+   "ma": [
+    "U1",
+    "U2",
+    "D1"
+   ],
+   "phut": 10,
+   "muc_tieu": "Tính tổng bình phương độ lệch để so sánh hai đường thẳng",
+   "khoi_dong": "Có vô số đường thẳng đi qua đám điểm. Máy chọn đường nào?",
+   "dinh_nghia": [
+    {
+     "ten": "Độ lệch",
+     "html": "Độ lệch = giá trị thật − giá trị dự đoán."
+    },
+    {
+     "ten": "Đường khớp nhất",
+     "html": "Đường có <b>tổng bình phương độ lệch nhỏ nhất</b>."
+    }
+   ],
+   "y": [
+    "Đo độ lệch ở từng điểm.",
+    "Bình phương từng độ lệch, rồi cộng lại.",
+    "Huấn luyện mô hình là tìm a và b để tổng này nhỏ nhất."
+   ],
+   "nhan_manh": "Tổng độ lệch² càng nhỏ, đường càng khớp",
+   "hinh": {
+    "loai": "do_thi",
+    "diem": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "duong": [
+     [
+      1,
+      1
+     ]
+    ],
+    "truc": [
+     "Số phòng",
+     "Giá (tỉ đồng)"
+    ],
+    "mo_ta": "Bốn điểm dữ liệu và đường y = x + 1. Vạch đỏ là độ lệch ở điểm thứ ba và thứ tư."
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ giải mẫu",
+    "de": "An chọn giá = 1 × số phòng + 1. Tính tổng độ lệch².",
+    "cot": [
+     "Số phòng",
+     "Giá thật",
+     "Dự đoán",
+     "Độ lệch",
+     "Độ lệch²"
+    ],
+    "dong": [
+     [
+      "1",
+      "2",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "2",
+      "3",
+      "3",
+      "0",
+      "0"
+     ],
+     [
+      "3",
+      "5",
+      "4",
+      "1",
+      "1"
+     ],
+     [
+      "4",
+      "6",
+      "5",
+      "1",
+      "1"
+     ],
+     [
+      "Tổng",
+      "",
+      "",
+      "",
+      "2"
+     ]
+    ],
+    "nhan_manh": [
+     4
+    ],
+    "ket_luan": "Tổng của An là 2. Đường nào có tổng nhỏ hơn 2 thì khớp hơn."
+   },
+   "thu": [
+    {
+     "loai": "duong_thang",
+     "ten": "Tìm a và b tốt nhất",
+     "huong_dan": "Kéo a và b. Làm cho tổng bình phương độ lệch nhỏ nhất có thể.",
+     "diem": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "a": [
+      0,
+      3,
+      0.5
+     ],
+     "b": [
+      -1,
+      3,
+      1
+     ],
+     "buoc": 0.1,
+     "truc": [
+      "Số phòng",
+      "Giá (tỉ đồng)"
+     ]
+    }
+   ],
+   "loi_hay_gap": [
+    "Cộng thẳng các độ lệch. Lệch +2 và −2 cộng lại bằng 0, dù cả hai lần đều sai.",
+    "Chọn đường đi qua nhiều điểm nhất. Đường khớp nhất có thể không đi qua điểm nào."
+   ],
+   "tom_tat": "Tính độ lệch, bình phương, cộng lại. Tổng nhỏ nhất là đường khớp nhất.",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Một đường thẳng có độ lệch 1, −2 và 2. Tổng độ lệch² bằng bao nhiêu?",
+     "dung": "9",
+     "sai": [
+      "1",
+      "5",
+      "3"
+     ],
+     "giai": "1 + 4 + 4 = 9.",
+     "goi_y": "Bình phương từng số trước khi cộng. Bình phương của số âm là số dương."
+    },
+    {
+     "k": "mc",
+     "hoi": "Đường của An có tổng 2, đường của Bình có tổng 0,5. Kết luận nào đúng?",
+     "dung": "Đường của Bình khớp hơn",
+     "sai": [
+      "Đường của An khớp hơn",
+      "Hai đường khớp như nhau",
+      "Chưa đủ thông tin để so"
+     ],
+     "giai": "0,5 nhỏ hơn 2.",
+     "goi_y": "Tổng nhỏ hay tổng lớn thì tốt?"
+    },
+    {
+     "k": "sx",
+     "hoi": "Sắp xếp các bước so sánh hai đường thẳng.",
+     "buoc": [
+      "Tính giá trị dự đoán",
+      "Tính độ lệch từng điểm",
+      "Bình phương từng độ lệch",
+      "Cộng lại rồi so sánh"
+     ],
+     "giai": "Có dự đoán mới tính được độ lệch, có độ lệch mới bình phương.",
+     "goi_y": "Muốn có độ lệch thì phải biết điều gì trước?"
+    }
+   ]
+  },
+  {
+   "ten": "Mô hình đáng tin tới đâu?",
+   "ten_ngan": "MAE và Test",
+   "ma": [
+    "K4",
+    "U3",
+    "D2"
+   ],
+   "phut": 8,
+   "muc_tieu": "Tính MAE và giải thích vì sao phải đo trên tập Test",
+   "khoi_dong": "Làm lại đúng đề đã ôn thì được 10 điểm. Điểm đó nói gì về bạn?",
+   "dinh_nghia": [
+    {
+     "ten": "MAE (sai số tuyệt đối trung bình)",
+     "html": "Trung bình mỗi lần dự đoán <b>lệch bao nhiêu</b>. Bỏ dấu âm, cộng lại, chia cho số lần."
+    },
+    {
+     "ten": "Train và Test",
+     "html": "Train là dữ liệu để mô hình học. Test là dữ liệu mô hình <b>chưa thấy</b>, dùng để đánh giá."
+    }
+   ],
+   "y": [
+    "MAE cho biết trung bình mỗi lần dự đoán lệch bao nhiêu.",
+    "MAE có cùng đơn vị với nhãn y.",
+    "Đo MAE trên tập Test, vì mô hình chưa thấy dữ liệu đó."
+   ],
+   "nhan_manh": "Huấn luyện trên Train, đánh giá trên Test",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Dữ liệu",
+     "Train 80%: huấn luyện",
+     "Test 20%: đánh giá"
+    ],
+    "mo_ta": "Dữ liệu chia thành Train để huấn luyện và Test để đánh giá."
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ giải mẫu",
+    "de": "Ba chuyến taxi lệch −5, 0 và 10 nghìn đồng. Tính MAE.",
+    "cot": [
+     "Bước",
+     "Làm gì",
+     "Kết quả"
+    ],
+    "dong": [
+     [
+      "1",
+      "Bỏ dấu âm",
+      "5, 0, 10"
+     ],
+     [
+      "2",
+      "Cộng lại",
+      "15"
+     ],
+     [
+      "3",
+      "Chia cho 3 lần",
+      "5 nghìn đồng"
+     ]
+    ],
+    "nhan_manh": [
+     2
+    ],
+    "ket_luan": "Trung bình mỗi chuyến, mô hình lệch 5 nghìn đồng."
+   },
+   "loi_hay_gap": [
+    "Quên bỏ dấu âm trước khi cộng.",
+    "Đo MAE trên Train rồi kết luận mô hình tốt."
+   ],
+   "tom_tat": "MAE là trung bình của các lần lệch, đo trên tập Test.",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Bốn lần dự đoán lệch 4, 8, 0 và 6. MAE bằng bao nhiêu?",
+     "dung": "4,5",
+     "sai": [
+      "18",
+      "6",
+      "4"
+     ],
+     "giai": "(4 + 8 + 0 + 6) : 4 = 4,5.",
+     "goi_y": "Lần lệch 0 vẫn tính là một lần."
+    },
+    {
+     "k": "mc",
+     "hoi": "Vì sao đánh giá mô hình trên tập Test?",
+     "dung": "Mô hình chưa thấy tập Test",
+     "sai": [
+      "Tập Test có nhiều dòng hơn",
+      "Tập Test dễ dự đoán hơn",
+      "Tập Test chạy nhanh hơn"
+     ],
+     "giai": "Dữ liệu mới cho biết mô hình làm việc thật ra sao.",
+     "goi_y": "Nghĩ tới việc thi lại đúng đề đã ôn."
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "phan": "Phần A. Đường thẳng nào khớp hơn?",
+   "cau": "Bạn 1: An dự đoán giá = 1 × số phòng + 1. Điền bảng, rồi tính tổng độ lệch².",
+   "ma": [
+    "D1"
+   ],
+   "dong": 0,
+   "bang": {
+    "dau": [
+     "Căn nhà",
+     "Giá thật (tỉ)",
+     "Dự đoán",
+     "Độ lệch",
+     "Độ lệch²"
+    ],
+    "hang": [
+     [
+      "1 phòng (mẫu)",
+      "2",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "2 phòng",
+      "3",
+      "",
+      "",
+      ""
+     ],
+     [
+      "3 phòng",
+      "5",
+      "",
+      "",
+      ""
+     ],
+     [
+      "4 phòng",
+      "6",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Tổng",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "lam_mau": [
+     0
+    ],
+    "dap_an": [
+     [
+      "1 phòng (mẫu)",
+      "2",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "2 phòng",
+      "3",
+      "3",
+      "0",
+      "0"
+     ],
+     [
+      "3 phòng",
+      "5",
+      "4",
+      "1",
+      "1"
+     ],
+     [
+      "4 phòng",
+      "6",
+      "5",
+      "1",
+      "1"
+     ],
+     [
+      "Tổng",
+      "",
+      "",
+      "",
+      "2"
+     ]
+    ]
+   },
+   "dap_an": "Tổng độ lệch² của An là 2."
+  },
+  {
+   "cau": "Bạn 2: Bình dự đoán giá = 1,5 × số phòng + 0. Điền bảng, rồi tính tổng độ lệch².",
+   "ma": [
+    "D1"
+   ],
+   "dong": 0,
+   "bang": {
+    "dau": [
+     "Căn nhà",
+     "Giá thật (tỉ)",
+     "Dự đoán",
+     "Độ lệch",
+     "Độ lệch²"
+    ],
+    "hang": [
+     [
+      "1 phòng (mẫu)",
+      "2",
+      "1,5",
+      "0,5",
+      "0,25"
+     ],
+     [
+      "2 phòng",
+      "3",
+      "",
+      "",
+      ""
+     ],
+     [
+      "3 phòng",
+      "5",
+      "",
+      "",
+      ""
+     ],
+     [
+      "4 phòng",
+      "6",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Tổng",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "lam_mau": [
+     0
+    ],
+    "dap_an": [
+     [
+      "1 phòng (mẫu)",
+      "2",
+      "1,5",
+      "0,5",
+      "0,25"
+     ],
+     [
+      "2 phòng",
+      "3",
+      "3",
+      "0",
+      "0"
+     ],
+     [
+      "3 phòng",
+      "5",
+      "4,5",
+      "0,5",
+      "0,25"
+     ],
+     [
+      "4 phòng",
+      "6",
+      "6",
+      "0",
+      "0"
+     ],
+     [
+      "Tổng",
+      "",
+      "",
+      "",
+      "0,5"
+     ]
+    ]
+   },
+   "dap_an": "Tổng độ lệch² của Bình là 0,5."
+  },
+  {
+   "cau": "So sánh hai ô Tổng. Đường thẳng của An hay của Bình khớp hơn? Vì sao?",
+   "ma": [
+    "D1",
+    "U1"
+   ],
+   "dong": 2,
+   "dap_an": "Đường của Bình khớp hơn, vì 0,5 nhỏ hơn 2."
+  },
+  {
+   "phan": "Phần B. Hiểu độ lệch và MAE",
+   "cau": "Hai lần dự đoán lệch +3 và −3. Cộng lại được bao nhiêu? Điều đó có nghĩa là mô hình không sai không? Vì sao?",
+   "ma": [
+    "U2"
+   ],
+   "dong": 2,
+   "dap_an": "Cộng lại bằng 0, nhưng cả hai lần đều sai 3 đơn vị. Vì vậy phải bình phương hoặc bỏ dấu âm trước khi cộng."
+  },
+  {
+   "cau": "Bốn chuyến taxi dự đoán lệch 4, −8, 0 và 6 nghìn đồng. Tính MAE.",
+   "ma": [
+    "D2"
+   ],
+   "dong": 2,
+   "goi_y": "Bỏ dấu âm trước. Lần lệch 0 vẫn tính là một lần.",
+   "dap_an": "(4 + 8 + 0 + 6) : 4 = 4,5 nghìn đồng."
+  },
+  {
+   "phan": "Phần nâng cao. Tìm a và b mới",
+   "cau": "Nhóm tự chọn một cặp a, b sao cho tổng độ lệch² nhỏ hơn 0,5. Cặp của nhóm bạn không cần giống nhóm khác.",
+   "ma": [
+    "D1",
+    "U1"
+   ],
+   "nang_cao": true,
+   "dong": 2,
+   "buoc": [
+    "Lần 1: chọn a, b, tính tổng.",
+    "Lần 2: chỉ đổi một hệ số, tính lại.",
+    "Ghi lại: nhóm đổi a hay b? Vì sao?"
+   ],
+   "bang": {
+    "dau": [
+     "Lần thử",
+     "a",
+     "b",
+     "Tổng độ lệch²"
+    ],
+    "hang": [
+     [
+      "An",
+      "1",
+      "1",
+      "2"
+     ],
+     [
+      "Bình",
+      "1,5",
+      "0",
+      "0,5"
+     ],
+     [
+      "Lần 1",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Lần 2",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "An",
+      "1",
+      "1",
+      "2"
+     ],
+     [
+      "Bình",
+      "1,5",
+      "0",
+      "0,5"
+     ],
+     [
+      "Lần 1 (ví dụ)",
+      "1,5",
+      "0,2",
+      "0,26"
+     ],
+     [
+      "Lần 2 (ví dụ)",
+      "1,4",
+      "0,5",
+      "0,2"
+     ]
+    ]
+   },
+   "dap_an": "Có nhiều cặp đạt yêu cầu. Tổng nhỏ nhất có thể là 0,2, tại a = 1,4 và b = 0,5."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Dự đoán tiền taxi",
+  "phu": "Làm cá nhân, trên Google Colab",
+  "diem": 10,
+  "nhiem_vu": [
+   "Mở notebook, đếm số dòng, xem quãng đường và tiền xe nhỏ nhất, lớn nhất.",
+   "Bỏ các chuyến ghi 0 dặm. Ghi lại còn bao nhiêu chuyến.",
+   "Chia Train 80%, Test 20%. Huấn luyện mô hình, ghi a, b và MAE trên tập Test.",
+   "Dự đoán tiền cho chuyến 3 dặm và chuyến 10 dặm.",
+   "Viết 3 câu: a cho biết gì, mô hình lệch bao nhiêu, bạn tin nó tới đâu."
+  ],
+  "cach_nop": [
+   "Trong Colab bấm Share, chọn Anyone with the link, chép link.",
+   "Điền phiếu báo cáo: link, bảng số, hình biểu đồ, phần viết.",
+   "Bấm Start Assignment, tải file Word hoặc PDF lên, rồi bấm Submit."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Notebook mở được, code chạy được",
+    "ma": [
+     "D3"
+    ],
+    "diem": 2,
+    "muc": [
+     {
+      "diem": 2,
+      "mo_ta": "Notebook mở được, chạy từ đầu đến cuối không báo lỗi."
+     },
+     {
+      "diem": 1,
+      "mo_ta": "Mở được nhưng có ô báo lỗi, chưa ảnh hưởng kết quả."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không mở được hoặc không ra mô hình."
+     }
+    ]
+   },
+   {
+    "ten": "Ghi đúng a, b, MAE và hai giá trị dự đoán",
+    "ma": [
+     "D3",
+     "D4"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Ghi đủ a, b, MAE và hai giá trị dự đoán, khớp với notebook."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Thiếu hoặc sai một đến hai số."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không có số liệu hoặc số không khớp với notebook."
+     }
+    ]
+   },
+   {
+    "ten": "Giải thích đúng, có số liệu từ bài của mình",
+    "ma": [
+     "K4",
+     "U3",
+     "D4"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Nói đúng ý nghĩa của a và MAE, dẫn số của bài mình, nêu rõ mức tin cậy."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Nói đúng một phần, hoặc chưa dẫn số liệu."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Chỉ chép công thức, chưa giải thích."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "tinh_huong": "Bạn có dữ liệu 6.433 chuyến taxi thật. Quãng đường tính bằng dặm (1 dặm khoảng 1,6 km), tiền tính bằng USD. Hãy tạo một mô hình dự đoán tiền xe từ quãng đường.",
+  "vi_du": {
+   "cot": [
+    "Phần",
+    "Bài ghi đủ (số ví dụ, không phải đáp án)"
+   ],
+   "dong": [
+    [
+     "Kết quả",
+     "a = ..., b = ..., MAE = ... USD"
+    ],
+    [
+     "Giải thích",
+     "Thêm 1 dặm, tiền dự đoán tăng khoảng ... USD. Trung bình mỗi chuyến lệch ... USD."
+    ],
+    [
+     "Mức tin cậy",
+     "Tôi tin mô hình cho chuyến ... vì ..."
+    ]
+   ]
+  },
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Làm đủ 5 yêu cầu ở trên."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Thêm biểu đồ phân tán có đường hồi quy, chỉ ra 1 chuyến lệch nhiều nhất."
+   },
+   {
+    "ten": "Thử thách",
+    "viec": "So MAE trước và sau khi bỏ các chuyến 0 dặm. Giải thích vì sao đổi hoặc không đổi."
+   }
+  ],
+  "goi_y": [
+   "Sổ tay có đủ các bước với ví dụ quán kem. Đổi tên cột là dùng được.",
+   "Tiền xe trung bình khoảng 13 USD. So MAE với số này để biết lệch nhiều hay ít.",
+   "Được nhờ AI giải thích lỗi. Phần viết 3 câu bạn tự viết."
+  ],
+  "tu_kiem": [
+   "Chạy lại từ đầu: Runtime > Restart and run all, không báo lỗi.",
+   "Số trong báo cáo khớp với số trong notebook.",
+   "MAE tính trên tập Test, không phải Train.",
+   "Mở thử link notebook ở cửa sổ ẩn danh."
+  ]
+ },
+ "quiz": [
+  {
+   "nhom": "NB",
+   "hoi": "Bài toán nào là hồi quy (Regression)?",
+   "dung": "Dự đoán số khách đến rạp phim ngày mai",
+   "sai": [
+    "Xếp email vào nhóm rác hoặc không rác",
+    "Nhận ra ảnh là chó hay mèo",
+    "Gom khách hàng thành các nhóm"
+   ],
+   "giai": "Số khách là một con số.",
+   "ma": [
+    "K1"
+   ]
+  },
+  {
+   "nhom": "NB",
+   "hoi": "Dự đoán điểm thi từ số giờ tự học. Số giờ tự học là gì?",
+   "dung": "Đặc trưng x",
+   "sai": [
+    "Nhãn y",
+    "Hệ số a",
+    "Tập Test"
+   ],
+   "giai": "Cột dùng để dự đoán là đặc trưng.",
+   "ma": [
+    "K2"
+   ]
+  },
+  {
+   "nhom": "TH",
+   "hoi": "Trong y = 15x + 12, số 15 cho biết điều gì?",
+   "dung": "x tăng 1 thì dự đoán tăng 15",
+   "sai": [
+    "Giá trị dự đoán khi x = 0",
+    "Trung bình mỗi lần lệch 15",
+    "Có 15 điểm dữ liệu"
+   ],
+   "giai": "15 là hệ số a, tức độ dốc.",
+   "ma": [
+    "K3"
+   ]
+  },
+  {
+   "nhom": "TH",
+   "hoi": "MAE của mô hình taxi là 5 nghìn đồng. Hiểu thế nào là đúng?",
+   "dung": "Trung bình mỗi chuyến lệch 5 nghìn đồng",
+   "sai": [
+    "Chuyến nào cũng lệch đúng 5 nghìn đồng",
+    "Mô hình dự đoán đúng 5 chuyến",
+    "Mỗi km giá 5 nghìn đồng"
+   ],
+   "giai": "MAE là số trung bình. Từng chuyến có thể lệch nhiều hay ít hơn.",
+   "ma": [
+    "K4"
+   ]
+  },
+  {
+   "nhom": "TH",
+   "hoi": "Hai đường thẳng có tổng bình phương độ lệch là 8 và 3. Mô hình chọn đường nào?",
+   "dung": "Đường có tổng bằng 3",
+   "sai": [
+    "Đường có tổng bằng 8",
+    "Đường dốc hơn",
+    "Đường đi qua gốc tọa độ"
+   ],
+   "giai": "Mô hình tìm tổng nhỏ nhất.",
+   "ma": [
+    "U1"
+   ]
+  },
+  {
+   "nhom": "TH",
+   "hoi": "Vì sao bình phương độ lệch trước khi cộng?",
+   "dung": "Để lệch âm và dương không bù trừ nhau",
+   "sai": [
+    "Để tổng luôn bằng 0",
+    "Để đường thẳng dốc hơn",
+    "Để giảm số điểm dữ liệu"
+   ],
+   "giai": "Bình phương thì số nào cũng không âm.",
+   "ma": [
+    "U2"
+   ]
+  },
+  {
+   "nhom": "VD",
+   "hoi": "Mô hình lệch rất ít trên dữ liệu đã học, lệch nhiều trên tập Test. Nên kết luận gì?",
+   "dung": "Chưa nên tin khi dùng với dữ liệu mới",
+   "sai": [
+    "Mô hình tốt, vì đã học kỹ dữ liệu",
+    "Tập Test bị sai, nên bỏ đi",
+    "Cần tính MAE trên dữ liệu đã học"
+   ],
+   "giai": "Tập Test cho biết mô hình làm việc với dữ liệu mới ra sao.",
+   "ma": [
+    "U3"
+   ]
+  },
+  {
+   "nhom": "NB",
+   "hoi": "Trong y = a·x + b, hệ số b là gì?",
+   "dung": "Giá trị dự đoán khi x = 0",
+   "sai": [
+    "Độ dốc của đường thẳng",
+    "Số điểm dữ liệu",
+    "Sai số trung bình"
+   ],
+   "giai": "Thay x = 0 thì y = b.",
+   "ma": [
+    "K3"
+   ]
+  },
+  {
+   "nhom": "NB",
+   "hoi": "MAE đo điều gì?",
+   "dung": "Trung bình mỗi lần lệch bao nhiêu",
+   "sai": [
+    "Có bao nhiêu mẫu dự đoán đúng",
+    "Đường thẳng dốc bao nhiêu",
+    "Tập Test có bao nhiêu dòng"
+   ],
+   "giai": "MAE là trung bình của các độ lệch đã bỏ dấu âm.",
+   "ma": [
+    "K4"
+   ]
+  },
+  {
+   "nhom": "NB",
+   "hoi": "Hồi quy đơn biến dùng mấy đặc trưng?",
+   "dung": "Một",
+   "sai": [
+    "Hai",
+    "Ba",
+    "Không dùng"
+   ],
+   "giai": "Đơn biến là một đặc trưng.",
+   "ma": [
+    "K1"
+   ]
+  },
+  {
+   "nhom": "TH",
+   "hoi": "Mô hình giá xe cũ theo tuổi xe có a là số âm. Điều đó nghĩa là gì?",
+   "dung": "Xe càng cũ, giá dự đoán càng thấp",
+   "sai": [
+    "Xe càng cũ, giá dự đoán càng cao",
+    "Tuổi xe không ảnh hưởng tới giá",
+    "Mô hình chắc chắn bị sai"
+   ],
+   "giai": "a âm thì x tăng, giá trị dự đoán giảm.",
+   "ma": [
+    "K3",
+    "U1"
+   ]
+  },
+  {
+   "nhom": "VD",
+   "hoi": "Điểm = 0,8 × số giờ học + 2. Một bạn học 5 giờ thì mô hình dự đoán bao nhiêu điểm?",
+   "so": 6,
+   "giai": "0,8 × 5 + 2 = 6.",
+   "ma": [
+    "D4"
+   ]
+  },
+  {
+   "nhom": "VD",
+   "hoi": "Ba lần dự đoán lệch −3, 1 và 2 triệu đồng. MAE bằng bao nhiêu triệu đồng?",
+   "so": 2,
+   "giai": "(3 + 1 + 2) : 3 = 2.",
+   "ma": [
+    "D2"
+   ]
+  },
+  {
+   "nhom": "VD",
+   "hoi": "Ba độ lệch là 1, −2 và 2. Tổng bình phương độ lệch bằng bao nhiêu?",
+   "so": 9,
+   "giai": "1 + 4 + 4 = 9.",
+   "ma": [
+    "D1"
+   ]
+  },
+  {
+   "nhom": "VD",
+   "hoi": "Bốn ngày lệch 1, 2, 0 và 3 độ C. MAE bằng bao nhiêu độ?",
+   "so": 1.5,
+   "giai": "(1 + 2 + 0 + 3) : 4 = 1,5.",
+   "ma": [
+    "D2"
+   ]
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Máy chọn đường thẳng nào?",
+   "y": [
+    "Hồi quy đơn biến · Tin học 10"
+   ],
+   "loi": "Biết quãng đường, máy đoán được tiền taxi. Nhưng máy dựa vào đâu? Trong hai phút, bạn sẽ thấy máy chọn một đường thẳng như thế nào."
+  },
+  {
+   "tieu_de": "Dự đoán một con số",
+   "nhan": "Regression",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Quãng đường (x)",
+     "Mô hình",
+     "Tiền taxi (y)"
+    ]
+   },
+   "y": [
+    "x: dùng để dự đoán",
+    "y: con số cần dự đoán"
+   ],
+   "loi": "Tiền taxi là một con số, nên đây là bài toán hồi quy. Quãng đường dùng để dự đoán, gọi là x. Tiền taxi là thứ cần dự đoán, gọi là y."
+  },
+  {
+   "tieu_de": "Mô hình là một công thức",
+   "cong_thuc": "y = a·x + b",
+   "the": [
+    {
+     "ten": "a",
+     "noi": "x tăng 1 thì y đổi bao nhiêu"
+    },
+    {
+     "ten": "b",
+     "noi": "y bằng bao nhiêu khi x = 0"
+    }
+   ],
+   "loi": "Mô hình đơn giản nhất là một đường thẳng. y bằng a nhân x cộng b. Số a cho biết x tăng một thì y đổi bao nhiêu. Số b là giá trị của y khi x bằng không."
+  },
+  {
+   "tieu_de": "Thử tính một chuyến",
+   "cong_thuc": "tiền = 15 × số km + 12",
+   "thu": "Đi 4 km hết bao nhiêu nghìn đồng?",
+   "dung_lai": 4,
+   "loi": "Ví dụ, tiền bằng mười lăm nhân số ki lô mét, cộng mười hai, tính bằng nghìn đồng. Đi bốn ki lô mét thì hết bao nhiêu? Bạn dừng video và tính thử."
+  },
+  {
+   "tieu_de": "Đáp số",
+   "buoc": [
+    "Nhân trước: 15 × 4 = 60",
+    "Cộng b: 60 + 12 = 72",
+    "Kết quả: 72 nghìn đồng"
+   ],
+   "nhan_vat": "vui",
+   "loi": "Mười lăm nhân bốn bằng sáu mươi. Cộng mười hai được bảy mươi hai. Vậy chuyến xe khoảng bảy mươi hai nghìn đồng."
+  },
+  {
+   "tieu_de": "Dữ liệu thật thì sao?",
+   "hinh": {
+    "loai": "do_thi",
+    "diem": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "duong": [
+     [
+      1,
+      1
+     ]
+    ],
+    "truc": [
+     "Số phòng",
+     "Giá (tỉ đồng)"
+    ]
+   },
+   "y": [
+    "Độ lệch = giá thật − giá dự đoán.",
+    "Vạch đỏ là độ lệch."
+   ],
+   "loi": "Đây là bốn căn nhà, mỗi chấm là một căn. Không đường thẳng nào đi qua hết bốn chấm. Khoảng cách từ chấm tới đường gọi là độ lệch, là các vạch đỏ."
+  },
+  {
+   "tieu_de": "Cộng thẳng độ lệch được không?",
+   "so_sanh": [
+    {
+     "ten": "Nên làm",
+     "y": [
+      "Bình phương từng độ lệch",
+      "Rồi mới cộng lại"
+     ]
+    },
+    {
+     "ten": "Đừng cộng thẳng",
+     "y": [
+      "+3 và −3 cộng lại bằng 0",
+      "Nhưng cả hai lần đều sai"
+     ]
+    }
+   ],
+   "nhan_vat": "nghi",
+   "loi": "Muốn biết đường nào tốt, ta gộp các độ lệch lại. Hãy bình phương từng độ lệch rồi cộng. Đừng cộng thẳng, vì cộng ba và trừ ba bằng không, dù cả hai lần đều sai."
+  },
+  {
+   "tieu_de": "Đường của An và của Bình",
+   "bang": {
+    "cot": [
+     "Đường thẳng",
+     "a",
+     "b",
+     "Tổng độ lệch²"
+    ],
+    "dong": [
+     [
+      "An",
+      "1",
+      "1",
+      "2"
+     ],
+     [
+      "Bình",
+      "1,5",
+      "0",
+      "0,5"
+     ],
+     [
+      "Mô hình",
+      "1,4",
+      "0,5",
+      "0,2"
+     ]
+    ]
+   },
+   "loi": "An chọn đường có tổng bằng hai. Bình chọn đường có tổng bằng không phẩy năm, nên khớp hơn. Máy tìm được đường có tổng chỉ không phẩy hai. Không đường nào nhỏ hơn được nữa."
+  },
+  {
+   "tieu_de": "Đó là đường khớp nhất",
+   "hinh": {
+    "loai": "do_thi",
+    "diem": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "duong": [
+     [
+      1.4,
+      0.5
+     ]
+    ],
+    "truc": [
+     "Số phòng",
+     "Giá (tỉ đồng)"
+    ]
+   },
+   "y": [
+    "Huấn luyện: tìm a và b.",
+    "Mục tiêu: tổng độ lệch² nhỏ nhất."
+   ],
+   "loi": "Huấn luyện mô hình chính là việc này. Máy tìm a và b sao cho tổng bình phương độ lệch nhỏ nhất."
+  },
+  {
+   "tieu_de": "Có nên tin mô hình?",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Dữ liệu",
+     "Train 80%: học",
+     "Test 20%: đánh giá"
+    ]
+   },
+   "y": [
+    "Đo trên dữ liệu mô hình chưa thấy."
+   ],
+   "loi": "Làm lại đúng đề đã ôn thì điểm cao chưa nói lên điều gì. Mô hình cũng vậy. Ta để riêng hai mươi phần trăm dữ liệu, gọi là tập Test, để đánh giá."
+  },
+  {
+   "tieu_de": "MAE: trung bình lệch bao nhiêu",
+   "buoc": [
+    "Bỏ dấu âm: 5, 0, 10",
+    "Cộng lại: 15",
+    "Chia cho 3: MAE = 5 nghìn đồng"
+   ],
+   "loi": "Ba chuyến taxi lệch trừ năm, không và mười nghìn đồng. Bỏ dấu âm, cộng lại được mười lăm. Chia cho ba, trung bình mỗi chuyến lệch năm nghìn đồng."
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "buoc": [
+    "Mô hình là y = a·x + b",
+    "Tổng độ lệch² nhỏ nhất là khớp nhất",
+    "Đánh giá trên dữ liệu chưa thấy"
+   ],
+   "nhan_vat": "vui",
+   "loi": "Bạn nhớ ba điều. Mô hình là một đường thẳng. Đường khớp nhất có tổng bình phương độ lệch nhỏ nhất. Và luôn đánh giá trên dữ liệu chưa thấy. Giờ bạn mở website, tự kéo đường thẳng nhé."
+  }
+ ],
+ "nhan": "Tuần 22",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Machine Learning lớp 10",
+ "ds_lop": [
+  "10A1",
+  "10A2",
+  "10A3",
+  "10A4",
+  "10A5",
+  "10A6",
+  "10A7",
+  "10A8"
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/app_du_doan.png",
+   "mo_ta": "Biểu đồ giá nhà theo thu nhập trong app dự đoán"
+  },
+  "the": [
+   {
+    "ten": "Dự đoán giá nhà",
+    "noi": "Dữ liệu nhà ở California"
+   },
+   {
+    "ten": "Dự đoán tiền taxi",
+    "noi": "Mô hình của riêng bạn"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Phiếu học tập in mỗi nhóm 2 bạn một tờ. Máy tính cầm tay.",
+  "Mở sẵn app dự đoán giá nhà và website của bài.",
+  "Kiểm tra notebook mẫu chạy được trên Colab.",
+  "Đọc đáp án phiếu và ba câu tự kiểm tra trong slide."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng dòng làm mẫu trong phiếu, chỉ tính bảng của An trước. Tra sổ tay khi viết code."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A của phiếu, bài Colab mức Cơ bản."
+  },
+  {
+   "nhom": "Xong sớm",
+   "cach": "Phần nâng cao của phiếu: tìm a, b có tổng nhỏ hơn 0,5. Bài Colab mức Thử thách."
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Chữ 'đơn biến' cho biết điều gì về mô hình?",
+   "dung": "Chỉ dùng một đặc trưng",
+   "sai": [
+    "Chỉ có một dòng dữ liệu",
+    "Chỉ dự đoán một lần",
+    "Chỉ có một hệ số"
+   ],
+   "giai": "Đơn biến là một đặc trưng x. Mô hình vẫn có a và b."
+  },
+  {
+   "k": "mc",
+   "hoi": "Quán kem dự đoán số cây kem từ nhiệt độ. Nhiệt độ là gì?",
+   "dung": "Đặc trưng x",
+   "sai": [
+    "Nhãn y",
+    "Hệ số b",
+    "Tập Test"
+   ],
+   "giai": "Nhiệt độ dùng để dự đoán."
+  },
+  {
+   "k": "mc",
+   "hoi": "y = 20x + 100. Khi x = 5 thì y bằng bao nhiêu?",
+   "dung": "200",
+   "sai": [
+    "120",
+    "125",
+    "600"
+   ],
+   "giai": "20 × 5 + 100 = 200."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hệ số a là số âm. Khi x tăng, giá trị dự đoán ra sao?",
+   "dung": "Giảm dần",
+   "sai": [
+    "Tăng dần",
+    "Không đổi",
+    "Luôn bằng 0"
+   ],
+   "giai": "a âm thì đường thẳng đi xuống."
+  },
+  {
+   "k": "mc",
+   "hoi": "Giá thật 5 tỉ, dự đoán 7 tỉ. Độ lệch bằng bao nhiêu?",
+   "dung": "−2",
+   "sai": [
+    "2",
+    "12",
+    "4"
+   ],
+   "giai": "5 − 7 = −2. Số âm cho biết dự đoán cao hơn thực tế."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vì sao bình phương độ lệch trước khi cộng?",
+   "dung": "Để lệch âm, dương không bù nhau",
+   "sai": [
+    "Để tổng luôn bằng 0",
+    "Để đường thẳng dốc hơn",
+    "Để bớt phép tính"
+   ],
+   "giai": "Bình phương thì số nào cũng không âm."
+  },
+  {
+   "k": "mc",
+   "hoi": "Mô hình A có MAE 120, mô hình B có MAE 80 trên cùng tập Test. Chọn mô hình nào?",
+   "dung": "Mô hình B",
+   "sai": [
+    "Mô hình A",
+    "Hai mô hình như nhau",
+    "Không so sánh được"
+   ],
+   "giai": "MAE nhỏ hơn thì trung bình lệch ít hơn."
+  },
+  {
+   "k": "mc",
+   "hoi": "Có 1.000 dòng, chia Train 80%, Test 20%. Tập Test có mấy dòng?",
+   "dung": "200",
+   "sai": [
+    "800",
+    "20",
+    "100"
+   ],
+   "giai": "20% của 1.000 là 200."
+  },
+  {
+   "k": "mc",
+   "hoi": "Huấn luyện mô hình hồi quy là làm gì?",
+   "dung": "Tìm a và b có tổng lệch² nhỏ nhất",
+   "sai": [
+    "Vẽ thật nhiều đường thẳng",
+    "Xóa các điểm nằm xa đường",
+    "Chép lại dữ liệu trong bảng"
+   ],
+   "giai": "Máy tìm a và b để đường khớp dữ liệu nhất."
+  },
+  {
+   "k": "mc",
+   "hoi": "Dữ liệu có dạng đường cong chữ U. Dùng đường thẳng thì sao?",
+   "dung": "Lệch nhiều ở một số chỗ",
+   "sai": [
+    "Khớp mọi điểm",
+    "MAE bằng 0",
+    "Không cần tập Test"
+   ],
+   "giai": "Đường thẳng không uốn theo dữ liệu được."
+  },
+  {
+   "k": "ma",
+   "hoi": "Hai bài toán nào cho ra một con số?",
+   "dung": [
+    "Dự đoán doanh thu",
+    "Dự đoán nhiệt độ"
+   ],
+   "sai": [
+    "Nhận mặt người",
+    "Lọc thư rác"
+   ],
+   "giai": "Doanh thu và nhiệt độ là con số."
+  },
+  {
+   "k": "ma",
+   "hoi": "Câu nào đúng về MAE?",
+   "dung": [
+    "Càng nhỏ càng tốt",
+    "Cùng đơn vị với y"
+   ],
+   "sai": [
+    "Luôn bằng 0",
+    "Là độ dốc đường thẳng"
+   ],
+   "giai": "MAE là trung bình độ lệch, tính bằng đơn vị của y."
+  },
+  {
+   "k": "ma",
+   "hoi": "Trong y = 15x + 12, câu nào đúng?",
+   "dung": [
+    "a = 15",
+    "b = 12"
+   ],
+   "sai": [
+    "a = 12",
+    "b = 15"
+   ],
+   "giai": "a đứng trước x, b đứng một mình."
+  },
+  {
+   "k": "ma",
+   "hoi": "Việc nào làm trên tập Train?",
+   "dung": [
+    "Tìm hệ số a",
+    "Tìm hệ số b"
+   ],
+   "sai": [
+    "Báo cáo MAE cuối cùng",
+    "Thử với dữ liệu chưa thấy"
+   ],
+   "giai": "Train dùng để tìm a và b. Đánh giá thì dùng Test."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước làm một mô hình hồi quy.",
+   "buoc": [
+    "Xem và làm sạch dữ liệu",
+    "Chia Train và Test",
+    "Huấn luyện trên Train",
+    "Tính MAE trên Test"
+   ],
+   "giai": "Chia dữ liệu trước khi huấn luyện, đánh giá sau cùng."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước tính MAE.",
+   "buoc": [
+    "Tính từng độ lệch",
+    "Bỏ dấu âm",
+    "Cộng lại",
+    "Chia cho số lần dự đoán"
+   ],
+   "giai": "Bỏ dấu âm trước khi cộng."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền từ còn thiếu.",
+   "mau": "Cột dùng để dự đoán gọi là {0}. Cột cần dự đoán gọi là {1}.",
+   "o": [
+    [
+     "đặc trưng",
+     "nhãn",
+     "hệ số"
+    ],
+    [
+     "nhãn",
+     "đặc trưng",
+     "sai số"
+    ]
+   ],
+   "giai": "Đặc trưng là x, nhãn là y."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền từ còn thiếu.",
+   "mau": "Mô hình học trên tập {0} và được đánh giá trên tập {1}.",
+   "o": [
+    [
+     "Train",
+     "Test",
+     "MAE"
+    ],
+    [
+     "Test",
+     "Train",
+     "MAE"
+    ]
+   ],
+   "giai": "Đánh giá trên dữ liệu mô hình chưa thấy."
+  },
+  {
+   "k": "ds",
+   "hoi": "Đường khớp nhất luôn đi qua mọi điểm dữ liệu.",
+   "dung": false,
+   "giai": "Đường khớp nhất có tổng độ lệch² nhỏ nhất, có thể không đi qua điểm nào."
+  },
+  {
+   "k": "ds",
+   "hoi": "MAE tính trên tập Train thường đẹp hơn thực tế.",
+   "dung": true,
+   "giai": "Mô hình đã thấy dữ liệu Train khi học."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Bạn đoán giá nhà bằng cách nào?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/app_du_doan.png",
+    "mo_ta": "Biểu đồ giá nhà theo thu nhập khu dân cư"
+   },
+   "hoi": "Chỉ biết thu nhập của khu dân cư, bạn đoán giá nhà bao nhiêu?",
+   "the": [
+    {
+     "ten": "Mô hình hôm nay",
+     "noi": "Chỉ dùng một thông tin: thu nhập của khu dân cư.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Một thông tin có đủ để dự đoán giá nhà không?",
+   "ghi_chu": "Mở app, cho cả lớp đoán hai lượt. Ghi vài con số lên bảng, chưa nhận xét đúng sai."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Hồi quy hay không phải hồi quy?",
+   "hai": [
+    {
+     "ten": "Hồi quy: ra một con số",
+     "noi": [
+      "• Số khách đến rạp phim ngày mai",
+      "• Giá một chiếc xe máy cũ",
+      "• Tiền điện tháng sau"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Không phải: ra tên nhóm",
+     "noi": [
+      "• Email rác hay không rác",
+      "• Ảnh chó hay mèo",
+      "• Khách thuộc nhóm nào"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Hỏi: kết quả cần dự đoán có phải là một con số không?",
+   "ghi_chu": "Che cột phải, cho học sinh nêu thêm ví dụ."
+  },
+  {
+   "kieu": "cong_thuc",
+   "nhan": "Khái niệm",
+   "tieu_de": "Mô hình là công thức y = a·x + b",
+   "o": [
+    {
+     "ky": "y",
+     "ten": "Giá dự đoán",
+     "phu": "Nhãn"
+    },
+    {
+     "ky": "a",
+     "ten": "Hệ số góc",
+     "phu": "Độ dốc của đường thẳng"
+    },
+    {
+     "ky": "x",
+     "ten": "Số phòng",
+     "phu": "Đặc trưng"
+    },
+    {
+     "ky": "b",
+     "ten": "Hệ số tự do",
+     "phu": "Giá dự đoán khi x = 0"
+    }
+   ],
+   "dau": [
+    "=",
+    "·",
+    "+"
+   ],
+   "the": [
+    {
+     "ten": "Ví dụ: a = 1, b = 1",
+     "noi": [
+      "Giá = 1 × số phòng + 1",
+      "Nhà 3 phòng: 1 × 3 + 1 = 4 tỉ đồng"
+     ]
+    },
+    {
+     "ten": "Bạn tính thử",
+     "noi": "Cùng công thức đó, nhà 5 phòng được dự đoán bao nhiêu tỉ đồng?"
+    }
+   ],
+   "chot": "Có a và b, thay x vào công thức là dự đoán được giá",
+   "ghi_chu": "Đáp án: 1 × 5 + 1 = 6 tỉ đồng. Số liệu là số ví dụ."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Hệ số a cho biết điều gì?",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Độ lệch: mô hình sai bao nhiêu?",
+   "hinh": {
+    "loai": "do_thi",
+    "diem": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "duong": [
+     [
+      1,
+      1
+     ]
+    ],
+    "truc": [
+     "Số phòng",
+     "Giá (tỉ đồng)"
+    ],
+    "mo_ta": "Bốn điểm dữ liệu, đường y = x + 1, vạch đỏ là độ lệch"
+   },
+   "the": [
+    {
+     "ten": "Độ lệch",
+     "noi": "= giá thật − giá dự đoán",
+     "mau": "do"
+    },
+    {
+     "ten": "Độ lệch âm",
+     "noi": "Dự đoán cao hơn thực tế",
+     "mau": "xanh"
+    },
+    {
+     "ten": "Độ lệch dương",
+     "noi": "Dự đoán thấp hơn thực tế",
+     "mau": "teal"
+    }
+   ],
+   "chot": "Vạch đỏ càng dài, dự đoán càng sai",
+   "ghi_chu": "Mời học sinh đọc độ lệch tại nhà 3 phòng: 5 − 4 = 1."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Khái niệm",
+   "tieu_de": "Vì sao phải bình phương?",
+   "cot": [
+    "Số phòng",
+    "Độ lệch",
+    "Phép tính",
+    "Độ lệch²"
+   ],
+   "dong": [
+    [
+     "1",
+     "−2",
+     "(−2) × (−2)",
+     "4"
+    ],
+    [
+     "2",
+     "−1",
+     "(−1) × (−1)",
+     "1"
+    ],
+    [
+     "3",
+     "1",
+     "1 × 1",
+     "1"
+    ],
+    [
+     "4",
+     "2",
+     "2 × 2",
+     "4"
+    ],
+    [
+     "Tổng",
+     "0",
+     "4 + 1 + 1 + 4",
+     "10"
+    ]
+   ],
+   "nhan_manh": [
+    4
+   ],
+   "the": [
+    {
+     "ten": "Cộng thẳng thì sao?",
+     "noi": "−2 − 1 + 1 + 2 = 0. Trông như mô hình đúng hết."
+    },
+    {
+     "ten": "Bình phương rồi cộng",
+     "noi": [
+      "Không còn số âm, không bù trừ nhau.",
+      "Lệch lớn bị tính nặng hơn."
+     ]
+    }
+   ],
+   "chot": "Bình phương để các lần lệch không bù trừ nhau",
+   "ghi_chu": "Hỏi trước: tổng bằng 0 thì mô hình có đúng hoàn toàn không?"
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Thực hành app",
+   "tieu_de": "App: tự tìm a và b",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/app_tim_a_b.png",
+    "mo_ta": "Thẻ tìm hệ số a, b trong app"
+   },
+   "buoc": [
+    {
+     "ten": "Mở app trên Canvas",
+     "phu": "Trang Chặng 1"
+    },
+    {
+     "ten": "Thẻ 1: đoán giá nhà",
+     "phu": "Bạn lệch ít hơn hay mô hình lệch ít hơn?"
+    },
+    {
+     "ten": "Thẻ 2: chỉnh a và b",
+     "phu": "Làm cho tổng độ lệch² nhỏ nhất"
+    }
+   ],
+   "chot": "Huấn luyện mô hình là tìm a và b có tổng độ lệch² nhỏ nhất",
+   "ghi_chu": "8 phút. Nhóm nào có tổng nhỏ nhất đọc a và b cho cả lớp."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Máy chọn đường thẳng nào?",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới chỗ Tạm dừng thì tự tính"
+    },
+    {
+     "ten": "Ghi lại một ý bạn mới biết"
+    }
+   ],
+   "chot": "Có vô số đường thẳng, mô hình chọn đường nào?",
+   "ghi_chu": "Dừng video ở cảnh Đến lượt bạn, cho lớp tính 30 giây."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Đường của An hay của Bình khớp hơn?",
+   "hinh": {
+    "loai": "do_thi",
+    "diem": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "duong": [
+     [
+      1,
+      1
+     ],
+     [
+      1.5,
+      0
+     ]
+    ],
+    "truc": [
+     "Số phòng",
+     "Giá (tỉ đồng)"
+    ],
+    "lech": false,
+    "mo_ta": "Hai đường thẳng của An và Bình cùng bốn điểm dữ liệu"
+   },
+   "buoc": [
+    {
+     "ten": "Bạn 1: tính bảng của An",
+     "phu": "Giá = 1 × số phòng + 1"
+    },
+    {
+     "ten": "Bạn 2: tính bảng của Bình",
+     "phu": "Giá = 1,5 × số phòng + 0"
+    },
+    {
+     "ten": "Cả nhóm: so hai ô Tổng"
+    }
+   ],
+   "chot": "Tổng độ lệch² càng nhỏ, đường thẳng càng khớp",
+   "ghi_chu": "12 phút. Dòng tô xám trong phiếu đã làm mẫu."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Kết quả phần A",
+   "hai": [
+    {
+     "ten": "An: a = 1, b = 1",
+     "cot": [
+      "Phòng",
+      "Thật",
+      "Dự đoán",
+      "Lệch²"
+     ],
+     "dong": [
+      [
+       "1",
+       "2",
+       "2",
+       "0"
+      ],
+      [
+       "2",
+       "3",
+       "3",
+       "0"
+      ],
+      [
+       "3",
+       "5",
+       "4",
+       "1"
+      ],
+      [
+       "4",
+       "6",
+       "5",
+       "1"
+      ],
+      [
+       "Tổng",
+       "",
+       "",
+       "2"
+      ]
+     ],
+     "nhan_manh": [
+      4
+     ]
+    },
+    {
+     "ten": "Bình: a = 1,5, b = 0",
+     "cot": [
+      "Phòng",
+      "Thật",
+      "Dự đoán",
+      "Lệch²"
+     ],
+     "dong": [
+      [
+       "1",
+       "2",
+       "1,5",
+       "0,25"
+      ],
+      [
+       "2",
+       "3",
+       "3",
+       "0"
+      ],
+      [
+       "3",
+       "5",
+       "4,5",
+       "0,25"
+      ],
+      [
+       "4",
+       "6",
+       "6",
+       "0"
+      ],
+      [
+       "Tổng",
+       "",
+       "",
+       "0,5"
+      ]
+     ],
+     "nhan_manh": [
+      4
+     ]
+    }
+   ],
+   "chot": "0,5 < 2: đường thẳng của Bình khớp hơn",
+   "ghi_chu": "Hỏi: có đường nào tốt hơn đường của Bình không?"
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Nâng cao",
+   "tieu_de": "Có đường nào khớp hơn nữa không?",
+   "cot": [
+    "Đường thẳng",
+    "a",
+    "b",
+    "Tổng độ lệch²"
+   ],
+   "dong": [
+    [
+     "An",
+     "1",
+     "1",
+     "2"
+    ],
+    [
+     "Bình",
+     "1,5",
+     "0",
+     "0,5"
+    ],
+    [
+     "Một nhóm",
+     "1,5",
+     "0,2",
+     "0,26"
+    ],
+    [
+     "Mô hình",
+     "1,4",
+     "0,5",
+     "0,2"
+    ]
+   ],
+   "nhan_manh": [
+    3
+   ],
+   "buoc": [
+    {
+     "ten": "Nhóm tự chọn a và b"
+    },
+    {
+     "ten": "Tính tổng, chỉnh một hệ số"
+    },
+    {
+     "ten": "So với kết quả của mô hình"
+    }
+   ],
+   "chot": "Mô hình tìm được cặp a, b có tổng nhỏ nhất: 0,2",
+   "ghi_chu": "Che dòng Mô hình tới khi các nhóm nộp kết quả."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Mô hình chọn đường nào?",
+   "cau": 5
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Khái niệm",
+   "tieu_de": "MAE: trung bình lệch bao nhiêu?",
+   "cot": [
+    "Số phòng",
+    "Thật",
+    "Dự đoán",
+    "Độ lệch",
+    "Bỏ dấu âm"
+   ],
+   "dong": [
+    [
+     "1",
+     "2",
+     "4",
+     "−2",
+     "2"
+    ],
+    [
+     "2",
+     "3",
+     "4",
+     "−1",
+     "1"
+    ],
+    [
+     "3",
+     "5",
+     "4",
+     "1",
+     "1"
+    ],
+    [
+     "4",
+     "6",
+     "4",
+     "2",
+     "2"
+    ]
+   ],
+   "buoc": [
+    {
+     "ten": "Tính độ lệch"
+    },
+    {
+     "ten": "Bỏ dấu âm"
+    },
+    {
+     "ten": "Tính trung bình",
+     "phu": "(2 + 1 + 1 + 2) : 4 = 1,5 tỉ đồng"
+    }
+   ],
+   "chot": "Trung bình mỗi căn nhà, dự đoán lệch 1,5 tỉ đồng",
+   "ghi_chu": "Mô hình ở đây luôn dự đoán 4 tỉ, chỉ để tính cho nhanh."
+  },
+  {
+   "kieu": "so_lon",
+   "nhan": "Kết luận",
+   "tieu_de": "Đánh giá mô hình trên tập Test",
+   "so": "MAE ≈ 63.000 USD",
+   "y": "Mô hình giá nhà California. Giá nhà trung bình là 207.000 USD.",
+   "the": [
+    {
+     "ten": "Train 80%",
+     "noi": "Dùng để huấn luyện mô hình."
+    },
+    {
+     "ten": "Test 20%",
+     "noi": "Dùng để đánh giá. Mô hình chưa thấy phần này."
+    },
+    {
+     "ten": "Nhận xét",
+     "noi": "Độ lệch còn lớn. Một thông tin là chưa đủ."
+    }
+   ],
+   "chot": "Huấn luyện trên Train, đánh giá trên Test",
+   "ghi_chu": "Bộ dữ liệu có 20.640 khu dân cư, số liệu năm 1990."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Có nên tin mô hình này?",
+   "cau": 7
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Thực hành",
+   "tieu_de": "Bài của bạn: dự đoán tiền taxi",
+   "buoc": [
+    {
+     "ten": "Xem dữ liệu",
+     "phu": "6.433 chuyến taxi. Tìm và bỏ 51 chuyến ghi 0 dặm."
+    },
+    {
+     "ten": "Chia Train và Test",
+     "phu": "80% để huấn luyện, 20% để đánh giá"
+    },
+    {
+     "ten": "Huấn luyện mô hình",
+     "phu": "Ghi a, b và MAE trên tập Test"
+    },
+    {
+     "ten": "Dự đoán hai chuyến",
+     "phu": "Chuyến 3 dặm và chuyến 10 dặm"
+    }
+   ],
+   "the": [
+    {
+     "ten": "Hệ số a",
+     "noi": "Thêm 1 dặm, tiền xe tăng bao nhiêu?"
+    },
+    {
+     "ten": "Hệ số b",
+     "noi": "Tiền xe dự đoán khi quãng đường bằng 0"
+    }
+   ],
+   "chot": "Mở sổ tay khi bí, ghi kết quả vào phiếu báo cáo",
+   "ghi_chu": "Làm mẫu ô đầu tiên. Ai lỗi thư viện thì dùng notebook mẫu."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Huấn luyện mô hình là tìm a và b trong y = a·x + b",
+    "Cặp a, b tốt nhất có tổng độ lệch² nhỏ nhất",
+    "MAE cho biết trung bình lệch bao nhiêu, đo trên tập Test"
+   ],
+   "the": [
+    {
+     "ten": "Chia sẻ cuối giờ",
+     "noi": "Kể lại một ý bằng lời của bạn cho bạn bên cạnh."
+    },
+    {
+     "ten": "Về nhà",
+     "noi": "Bài Colab, chứng chỉ web, quiz tuần 22."
+    }
+   ],
+   "ghi_chu": "Mời hai bạn nói lại Generalization bằng lời của mình."
+  }
+ ],
+ "bao_cao": [
+  {
+   "ten": "Link notebook",
+   "huong_dan": "Trong Colab bấm Share, chọn Anyone with the link, dán link vào đây. Mở thử ở cửa sổ ẩn danh.",
+   "cau": [
+    "Link:"
+   ],
+   "dong": 1
+  },
+  {
+   "ten": "Nhìn dữ liệu trước",
+   "huong_dan": "Điền trước khi bỏ dòng nào.",
+   "bang": {
+    "cot": [
+     "Câu hỏi",
+     "Quãng đường (dặm)",
+     "Tiền xe (USD)"
+    ],
+    "dong": [
+     [
+      "Nhỏ nhất",
+      "",
+      ""
+     ],
+     [
+      "Lớn nhất",
+      "",
+      ""
+     ],
+     [
+      "Trung bình",
+      "",
+      ""
+     ]
+    ]
+   },
+   "cau": [
+    "Dòng nào lạ? Bạn xử lý ra sao, còn lại bao nhiêu dòng?"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Kết quả mô hình",
+   "bang": {
+    "cot": [
+     "a",
+     "b",
+     "MAE trên Test",
+     "Dự đoán 3 dặm",
+     "Dự đoán 10 dặm"
+    ],
+    "dong": [
+     [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   "cau": [
+    "Dán hình biểu đồ phân tán có đường hồi quy:"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Điều bạn hiểu được",
+   "cau": [
+    "Hệ số a của bạn cho biết điều gì về tiền taxi? Viết bằng lời của bạn.",
+    "MAE của bạn là bao nhiêu? So với tiền xe trung bình khoảng 13 USD, như vậy là nhiều hay ít? Vì sao?",
+    "Bạn muốn cho mô hình biết thêm thông tin nào để dự đoán tốt hơn?"
+   ],
+   "dong": 3
+  }
+ ],
+ "so_tay": {
+  "ten": "Dự đoán số cây kem bán được",
+  "gioi_thieu": "Một quán kem ghi lại nhiệt độ và số cây kem bán được trong 8 ngày (số ví dụ). Ta đi trọn các bước. Tới bài taxi, bạn làm y như vậy với cột quãng đường và cột tiền xe.",
+  "phan": [
+   {
+    "ten": "Nạp dữ liệu và nhìn trước",
+    "y": [
+     "Luôn nhìn dữ liệu trước khi huấn luyện. Tìm dòng trống, dòng vô lý."
+    ],
+    "code": "import pandas as pd\n\nbang = pd.DataFrame({\n    'nhiet_do': [24, 26, 28, 30, 32, 34, 25, 33],\n    'so_kem':   [31, 39, 52, 58, 71, 79, 38, 72],\n})\nprint(len(bang), bang['nhiet_do'].min(), bang['nhiet_do'].max())",
+    "ket_qua": "8 24 34. Có 8 ngày, nhiệt độ từ 24 tới 34 độ.",
+    "cua_ban": "Đọc file taxi bằng pd.read_csv, xem min, max của hai cột."
+   },
+   {
+    "ten": "Bỏ dòng vô lý",
+    "y": [
+     "Quán kem không có dòng lạ. Nếu có ngày ghi 0 độ, ta bỏ bằng một điều kiện."
+    ],
+    "code": "bang = bang[bang['nhiet_do'] > 0]\nprint(len(bang))",
+    "ket_qua": "8. Không mất dòng nào.",
+    "cua_ban": "Bỏ các chuyến ghi 0 dặm, rồi đếm lại."
+   },
+   {
+    "ten": "Chia Train và Test",
+    "y": [
+     "Để dễ theo dõi, ví dụ lấy 6 ngày đầu để học, 2 ngày cuối để đánh giá. Bài taxi nhiều dòng nên chia ngẫu nhiên."
+    ],
+    "code": "train, test = bang.iloc[:6], bang.iloc[6:]\n\n# Bài taxi dùng cách này:\n# from sklearn.model_selection import train_test_split\n# train, test = train_test_split(bang, test_size=0.2, random_state=42)",
+    "ket_qua": "6 dòng Train, 2 dòng Test."
+   },
+   {
+    "ten": "Huấn luyện, đọc a và b",
+    "y": [
+     "Cột x phải viết trong hai dấu ngoặc vuông."
+    ],
+    "code": "from sklearn.linear_model import LinearRegression\n\nmo_hinh = LinearRegression()\nmo_hinh.fit(train[['nhiet_do']], train['so_kem'])\nprint(round(mo_hinh.coef_[0], 2), round(mo_hinh.intercept_, 2))",
+    "ket_qua": "a = 4,89 và b = −86,69. Trời nóng thêm 1 độ, quán bán thêm khoảng 5 cây.",
+    "cua_ban": "Đổi 'nhiet_do' thành cột quãng đường, 'so_kem' thành cột tiền xe."
+   },
+   {
+    "ten": "Tính MAE trên Test",
+    "y": [
+     "Hai ngày Test mô hình chưa thấy khi học."
+    ],
+    "code": "from sklearn.metrics import mean_absolute_error\n\ndu_doan = mo_hinh.predict(test[['nhiet_do']])\nprint(round(mean_absolute_error(test['so_kem'], du_doan), 2))",
+    "ket_qua": "MAE = 2,54. Trung bình mỗi ngày, mô hình lệch khoảng 2,54 cây kem."
+   },
+   {
+    "ten": "Dự đoán và giải thích",
+    "y": [
+     "Trời 29 độ thì bán được khoảng bao nhiêu cây?"
+    ],
+    "code": "moi = pd.DataFrame({'nhiet_do': [29]})\nprint(round(mo_hinh.predict(moi)[0], 1))",
+    "ket_qua": "Khoảng 55,0 cây. Nhiệt độ 29 nằm trong khoảng dữ liệu đã học (24 tới 34) nên dự đoán này đáng tin hơn so với 45 độ.",
+    "cua_ban": "Dự đoán cho 3 dặm và 10 dặm, rồi viết 3 câu giải thích."
+   }
+  ]
+ }
+}

@@ -1,0 +1,2122 @@
+{
+ "ma": "QH7",
+ "mon": "Khoa học tự nhiên",
+ "lop": "7",
+ "ten": "Quang hợp ở thực vật",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Cây không ăn như chúng ta, vậy chất hữu cơ trong cây từ đâu mà có?",
+ "san_pham": "Cuối bài, bạn giải thích được một thí nghiệm chứng minh lá cần ánh sáng để tạo tinh bột.",
+ "muc_tieu": {
+  "K": [
+   "Nêu nguyên liệu của quang hợp: nước và carbon dioxide.",
+   "Nêu sản phẩm của quang hợp: glucose và oxygen.",
+   "Nêu vai trò của ánh sáng và chất diệp lục trong lục lạp."
+  ],
+  "U": {
+   "generalization": "Quang hợp biến năng lượng ánh sáng thành năng lượng hóa học trong chất hữu cơ; vì vậy, khi thiếu một điều kiện như ánh sáng, việc tạo chất hữu cơ của cây sẽ thay đổi theo.",
+   "khai_niem": [
+    {
+     "ten": "Chuyển hóa (Transformation)",
+     "cau_hoi": "Năng lượng ánh sáng đi đâu khi lá quang hợp?"
+    },
+    {
+     "ten": "Bằng chứng (Evidence)",
+     "cau_hoi": "Nhìn màu của iodine trên lá, ta kết luận được điều gì?"
+    }
+   ]
+  },
+  "D": [
+   "Sắp xếp đúng các bước thí nghiệm phát hiện tinh bột trong lá.",
+   "Giải thích kết quả thí nghiệm bằng vai trò của ánh sáng."
+  ]
+ },
+ "chang": [
+  {
+   "ten": "Cây lấy gì, tạo ra gì?",
+   "phut": 25,
+   "y_chinh": "Lá tự tạo chất hữu cơ nhờ ánh sáng",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại phương trình chữ vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Cây để trong tối thì sao?",
+     "tieu_de": "Dự đoán số phận của hai chậu cây",
+     "mo_ta": "Đoán trước khi học, chưa cần đúng.",
+     "ma": [
+      "K3",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Hai chậu cây giống nhau, tưới nước như nhau. Một chậu để ngoài sáng, một chậu để trong tủ tối. Sau hai tuần, hai cây ra sao?",
+     "buoc": [
+      "Mỗi bạn tự đoán, ghi một lý do.",
+      "So với nhau, chọn một dự đoán của nhóm.",
+      "Viết: nếu nhóm đoán đúng thì sẽ nhìn thấy dấu hiệu gì ở lá?"
+     ],
+     "phan_viec": "Một bạn đọc tình huống, một bạn ghi, một bạn hỏi: vì sao bạn nghĩ vậy?",
+     "ket_qua": "Một dự đoán, một lý do, và một dấu hiệu nhìn thấy được.",
+     "goi_y": [
+      "Hai chậu khác nhau đúng một điều. Đó là gì?",
+      "Cây trong tối vẫn còn chất dự trữ, nên thay đổi từ từ."
+     ],
+     "mau_cau": [
+      "Nhóm mình nghĩ cây trong tối sẽ ..., vì ... . Dấu hiệu nhìn thấy là ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Chậu cây",
+        "Dấu hiệu thường gặp",
+        "Vì sao"
+       ],
+       "dong": [
+        [
+         "Ngoài sáng",
+         "Lá xanh, ra lá mới",
+         "Có ánh sáng để quang hợp"
+        ],
+        [
+         "Trong tối",
+         "Lá nhạt màu, cây yếu dần",
+         "Không quang hợp, dùng dần chất dự trữ"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Cây trong tối vẫn có nước và không khí. Thiếu đúng một điều kiện là ánh sáng.",
+       "Cây không chết ngay, vì còn chất dự trữ."
+      ],
+      "so_lai": [
+       "Lý do của nhóm bạn có nhắc tới ánh sáng chưa?",
+       "Dấu hiệu của nhóm bạn có nhìn thấy được không?"
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Cây lấy thức ăn từ đâu?",
+     "mo_ta": "Tới chỗ Tạm dừng, đoán rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Quang hợp",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "D1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau khi xem thí nghiệm."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Bằng chứng từ chiếc lá",
+   "phut": 30,
+   "y_chinh": "Màu của iodine nói lên điều gì?",
+   "hinh_thuc": "Thí nghiệm và phiếu",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Kiểm tra câu giải thích của nhóm có đủ ba ý: ánh sáng, quang hợp, tinh bột.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu thí nghiệm",
+     "mo_ta": "Dự đoán, quan sát, rồi giải thích theo nhóm 3 bạn.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Dự đoán trước khi xem kết quả.",
+      "Điền bảng phần A, trả lời phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Kết luận nào chưa chắc?",
+     "tieu_de": "Bắt lỗi thí nghiệm của bạn khác",
+     "mo_ta": "Đọc một thí nghiệm có lỗi và sửa lại.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Một bạn muốn chứng minh lá cần ánh sáng. Bạn ấy làm như bảng dưới và kết luận: lá không cần ánh sáng. Trong cách làm có 2 lỗi.",
+     "cho_san": {
+      "cot": [
+       "Bước",
+       "Bạn ấy làm gì"
+      ],
+      "dong": [
+       [
+        "1",
+        "Lấy cây đang để ngoài nắng, bịt giấy đen một phần lá ngay"
+       ],
+       [
+        "2",
+        "Để cây ra sáng 10 phút"
+       ],
+       [
+        "3",
+        "Tẩy màu xanh, nhỏ iodine"
+       ],
+       [
+        "4",
+        "Cả lá đều xanh đen"
+       ]
+      ]
+     },
+     "buoc": [
+      "Tìm bước bị thiếu trước bước 1.",
+      "Tìm bước có thời gian chưa hợp lý.",
+      "Giải thích vì sao cả lá đều xanh đen.",
+      "Viết lại cách làm đúng."
+     ],
+     "phan_viec": "Mỗi bạn kiểm một bước, sau đó cả nhóm viết lại cách làm.",
+     "ket_qua": "Chỉ ra 2 lỗi, giải thích kết quả, có cách làm mới.",
+     "goi_y": [
+      "Trước khi bịt giấy, trong lá đã có tinh bột chưa?",
+      "10 phút có đủ để thấy khác biệt không?"
+     ],
+     "mau_cau": [
+      "Lỗi 1 là ... . Lỗi 2 là ... . Cả lá xanh đen vì ... . Nhóm mình sửa lại: ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Lỗi",
+        "Vì sao",
+        "Sửa lại"
+       ],
+       "dong": [
+        [
+         "Không để cây trong tối trước",
+         "Tinh bột cũ còn trong cả lá",
+         "Để cây trong tối khoảng hai ngày"
+        ],
+        [
+         "Chiếu sáng chỉ 10 phút",
+         "Chưa đủ thời gian để thấy khác biệt",
+         "Đưa ra sáng vài giờ"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Kết quả không sai, nhưng kết luận sai. Màu xanh đen cho biết có tinh bột, chưa cho biết tinh bột có từ lúc nào.",
+       "Một thí nghiệm tốt phải loại được cách giải thích khác."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Giải thích bằng lời của bạn",
+   "phut": 25,
+   "y_chinh": "Kết quả, bằng chứng, lý do",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Giải thích thí nghiệm",
+     "mo_ta": "Viết cho một bạn vắng học hôm nay.",
+     "ma": [
+      "U1",
+      "U2",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz tuần 22",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Cho xem hai chậu cây. Hỏi: phần lá mới của cây làm từ đâu?",
+   "hs": "Viết nhanh 1 phút, dự đoán theo nhóm 3, đăng lên Canvas.",
+   "ma": [
+    "K3",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu quang hợp",
+   "phut": 18,
+   "gv": "Cho ghép thẻ vào và ra. Chiếu video, dừng ở chỗ Tạm dừng. Hỏi về biểu đồ bọt khí.",
+   "hs": "Ghép thẻ, xem video, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "K3",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Thí nghiệm chiếc lá",
+   "phut": 25,
+   "gv": "Yêu cầu dự đoán trước. Tự làm bước đun cồn hoặc chiếu hình. Giao nhóm 2.",
+   "hs": "Làm phiếu theo ba vai, bắt lỗi thí nghiệm, sửa cách làm.",
+   "ma": [
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Viết giải thích",
+   "phut": 17,
+   "gv": "Phân tích mẫu hạt đậu theo Kết quả, Bằng chứng, Lý do. Đọc nhanh bài, góp ý một điểm mỗi bạn.",
+   "hs": "Viết nháp bài cá nhân, đổi bài cho bạn kiểm theo ba phần.",
+   "ma": [
+    "U1",
+    "U2",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Trả lại tờ giấy đầu bài. Mời hai bạn nói lại Generalization.",
+   "hs": "Sửa câu đầu bài, trả lời hỏi nhanh.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Cây lấy gì, tạo ra gì?",
+   "ten_ngan": "Lấy gì, tạo gì",
+   "ma": [
+    "K1",
+    "K2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Kể đúng nguyên liệu và sản phẩm của quang hợp",
+   "khoi_dong": "Cây cao thêm mỗi năm. Phần thân, lá mới ấy làm từ đâu?",
+   "dan": [
+    "Nhiều người nghĩ cây ăn đất. Thật ra phần lớn chất trong cây được tạo từ nước và carbon dioxide."
+   ],
+   "dinh_nghia": [
+    {
+     "ten": "Quang hợp",
+     "html": "Quá trình lá dùng <b>năng lượng ánh sáng</b> để tạo chất hữu cơ từ nước và carbon dioxide."
+    },
+    {
+     "ten": "Glucose",
+     "html": "Chất hữu cơ lá tạo ra. Một phần được chuyển thành <b>tinh bột</b> để dự trữ."
+    }
+   ],
+   "y": [
+    "Rễ hút nước. Lá lấy carbon dioxide từ không khí.",
+    "Lá tạo ra glucose và thải oxygen.",
+    "Đất cho cây nước và chất khoáng, không cho cây glucose."
+   ],
+   "nhan_manh": "Nước + Carbon dioxide → Glucose + Oxygen",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/la_lay_gi.png",
+    "mo_ta": "Lá nhận ánh sáng, carbon dioxide, nước; tạo ra glucose và oxygen"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: xếp chất vào đúng cột",
+    "de": "Mỗi chất đi vào lá hay được lá tạo ra?",
+    "cot": [
+     "Chất",
+     "Vào lá hay ra khỏi quá trình?",
+     "Vai trò"
+    ],
+    "dong": [
+     [
+      "Nước",
+      "Vào, do rễ hút lên",
+      "Nguyên liệu"
+     ],
+     [
+      "Carbon dioxide",
+      "Vào, từ không khí",
+      "Nguyên liệu"
+     ],
+     [
+      "Glucose",
+      "Được tạo ra",
+      "Sản phẩm"
+     ],
+     [
+      "Oxygen",
+      "Thải ra không khí",
+      "Sản phẩm"
+     ]
+    ],
+    "ket_luan": "Hai chất vào, hai chất ra."
+   },
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Nguyên liệu hay sản phẩm?",
+     "huong_dan": "Bấm nhóm phù hợp cho từng chất.",
+     "nhom": [
+      "Nguyên liệu",
+      "Sản phẩm"
+     ],
+     "goi_y": "Nhìn mũi tên: đi vào lá hay đi ra?",
+     "muc": [
+      {
+       "cau": "Nước do rễ hút lên",
+       "nhom": "Nguyên liệu",
+       "vi_sao": "Nước đi vào lá để tham gia quang hợp."
+      },
+      {
+       "cau": "Oxygen",
+       "nhom": "Sản phẩm",
+       "vi_sao": "Oxygen được thải ra."
+      },
+      {
+       "cau": "Carbon dioxide trong không khí",
+       "nhom": "Nguyên liệu",
+       "vi_sao": "Lá lấy khí này vào."
+      },
+      {
+       "cau": "Glucose",
+       "nhom": "Sản phẩm",
+       "vi_sao": "Glucose là chất hữu cơ lá tạo ra."
+      }
+     ]
+    }
+   ],
+   "loi_hay_gap": [
+    "Nói cây ăn đất. Đất cho nước và chất khoáng, còn glucose do lá tự tạo.",
+    "Đổi chỗ hai khí. Quang hợp lấy carbon dioxide và thải oxygen."
+   ],
+   "tom_tat": "Lá dùng nước và carbon dioxide để tạo glucose, thải oxygen.",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Khí nào là nguyên liệu của quang hợp?",
+     "dung": "Carbon dioxide",
+     "sai": [
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+     ],
+     "giai": "Lá lấy carbon dioxide từ không khí.",
+     "goi_y": "Nhìn bên trái mũi tên trong phương trình."
+    },
+    {
+     "k": "mc",
+     "hoi": "Chất hữu cơ nào lá tạo ra khi quang hợp?",
+     "dung": "Glucose",
+     "sai": [
+      "Nước",
+      "Chất khoáng",
+      "Carbon dioxide"
+     ],
+     "giai": "Glucose là sản phẩm của quang hợp.",
+     "goi_y": "Chất này được chuyển thành tinh bột để dự trữ."
+    }
+   ]
+  },
+  {
+   "ten": "Ánh sáng và diệp lục làm gì?",
+   "ten_ngan": "Ánh sáng",
+   "ma": [
+    "K3",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Giải thích vai trò của ánh sáng và diệp lục",
+   "khoi_dong": "Cây để trong phòng tối vài tuần sẽ ra sao?",
+   "dinh_nghia": [
+    {
+     "ten": "Diệp lục",
+     "html": "Chất màu xanh trong <b>lục lạp</b>, có khả năng hấp thụ ánh sáng."
+    },
+    {
+     "ten": "Chuyển hóa năng lượng",
+     "html": "Năng lượng ánh sáng trở thành <b>năng lượng hóa học</b> tích trữ trong chất hữu cơ."
+    }
+   ],
+   "y": [
+    "Diệp lục hấp thụ năng lượng ánh sáng.",
+    "Năng lượng đó được tích trữ trong glucose.",
+    "Thiếu ánh sáng, lá tạo được ít chất hữu cơ hơn."
+   ],
+   "nhan_manh": "Năng lượng ánh sáng → Năng lượng hóa học",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ánh sáng",
+     "Diệp lục trong lục lạp",
+     "Năng lượng trong glucose"
+    ],
+    "mo_ta": "Diệp lục hấp thụ ánh sáng, năng lượng được tích trữ trong glucose."
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: đọc bảng bọt khí",
+    "de": "Cây thủy sinh thải oxygen thành bọt khí. Đặt đèn càng xa thì ánh sáng tới cây càng yếu (số ví dụ).",
+    "cot": [
+     "Khoảng cách tới đèn",
+     "Số bọt khí trong 1 phút"
+    ],
+    "dong": [
+     [
+      "10 cm",
+      "45"
+     ],
+     [
+      "20 cm",
+      "30"
+     ],
+     [
+      "30 cm",
+      "18"
+     ],
+     [
+      "40 cm",
+      "10"
+     ]
+    ],
+    "ket_luan": "Đèn càng xa, bọt khí càng ít. Trong thí nghiệm này, ánh sáng yếu thì quang hợp chậm lại."
+   },
+   "thu": [
+    {
+     "loai": "tung_buoc",
+     "ten": "Theo dấu năng lượng",
+     "huong_dan": "Chọn điều kiện, bấm Bước tiếp để xem chuyện gì xảy ra.",
+     "nhan_chon": "Cây ở đâu?",
+     "cot": [
+      "Bước",
+      "Chuyện gì xảy ra",
+      "Kết quả"
+     ],
+     "lua_chon": [
+      {
+       "nhan": "Ngoài sáng",
+       "dong": [
+        [
+         "Ánh sáng tới lá",
+         "Có",
+         "Diệp lục hấp thụ ánh sáng"
+        ],
+        [
+         "Quang hợp",
+         "Diễn ra",
+         "Tạo glucose, thải oxygen"
+        ],
+        [
+         "Dự trữ",
+         "Glucose thành tinh bột",
+         "Lá có tinh bột"
+        ]
+       ]
+      },
+      {
+       "nhan": "Trong tối",
+       "dong": [
+        [
+         "Ánh sáng tới lá",
+         "Không có",
+         "Diệp lục không có ánh sáng để hấp thụ"
+        ],
+        [
+         "Quang hợp",
+         "Không diễn ra",
+         "Không tạo thêm glucose"
+        ],
+        [
+         "Dự trữ",
+         "Cây dùng dần chất đã có",
+         "Tinh bột trong lá giảm"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "loi_hay_gap": [
+    "Nói ánh sáng là nguyên liệu. Ánh sáng là năng lượng, không phải một chất.",
+    "Nghĩ rằng cây trong tối chết ngay. Cây vẫn dùng chất dự trữ một thời gian."
+   ],
+   "tom_tat": "Diệp lục hấp thụ ánh sáng, năng lượng được tích trữ trong glucose.",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Chất nào trong lá hấp thụ ánh sáng?",
+     "dung": "Diệp lục",
+     "sai": [
+      "Tinh bột",
+      "Iodine",
+      "Glucose"
+     ],
+     "giai": "Diệp lục nằm trong lục lạp.",
+     "goi_y": "Chất này làm lá có màu xanh."
+    },
+    {
+     "k": "mc",
+     "hoi": "Năng lượng ánh sáng đi đâu khi lá quang hợp?",
+     "dung": "Tích trữ trong chất hữu cơ",
+     "sai": [
+      "Biến mất trong lá",
+      "Thấm xuống đất",
+      "Biến thành nước"
+     ],
+     "giai": "Năng lượng ánh sáng trở thành năng lượng hóa học trong glucose.",
+     "goi_y": "Năng lượng không tự mất đi."
+    }
+   ]
+  },
+  {
+   "ten": "Bằng chứng từ chiếc lá",
+   "ten_ngan": "Bằng chứng",
+   "ma": [
+    "U2",
+    "D1",
+    "D2"
+   ],
+   "phut": 9,
+   "muc_tieu": "Sắp xếp thí nghiệm và giải thích màu của iodine",
+   "khoi_dong": "Tinh bột trong lá không nhìn thấy được. Làm sao biết lá có tinh bột?",
+   "dinh_nghia": [
+    {
+     "ten": "Phép thử iodine",
+     "html": "Iodine gặp <b>tinh bột</b> thì chuyển sang màu xanh đen."
+    },
+    {
+     "ten": "Phần đối chứng",
+     "html": "Phần lá không bị bịt. So với nó ta mới biết giấy đen gây ra điều gì."
+    }
+   ],
+   "y": [
+    "Phần lá được chiếu sáng có màu xanh đen.",
+    "Phần bị bịt kín không có màu xanh đen.",
+    "Hai phần cùng một lá, chỉ khác nhau ở ánh sáng."
+   ],
+   "nhan_manh": "Có ánh sáng, lá mới tạo tinh bột",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/la_thi_nghiem.png",
+    "mo_ta": "Ba bước thí nghiệm: bịt giấy đen, tẩy màu xanh, nhỏ iodine"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: từ kết quả tới kết luận",
+    "de": "Đọc từng phần lá, nối kết quả với lý do.",
+    "cot": [
+     "Phần lá",
+     "Ánh sáng",
+     "Màu sau khi nhỏ iodine",
+     "Kết luận"
+    ],
+    "dong": [
+     [
+      "Không bị bịt",
+      "Có",
+      "Xanh đen",
+      "Có tinh bột"
+     ],
+     [
+      "Bị bịt giấy đen",
+      "Không",
+      "Không xanh đen",
+      "Không có tinh bột mới"
+     ]
+    ],
+    "ket_luan": "Hai phần chỉ khác ánh sáng, nên ánh sáng là nguyên nhân."
+   },
+   "loi_hay_gap": [
+    "Nói iodine tạo ra tinh bột. Iodine chỉ giúp ta nhìn thấy tinh bột.",
+    "Quên để cây trong tối trước. Khi đó tinh bột cũ còn trong lá, kết quả không rõ."
+   ],
+   "tom_tat": "Màu xanh đen là bằng chứng có tinh bột. Phần lá thiếu ánh sáng không có màu đó.",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Phần lá bị bịt không đổi sang xanh đen. Điều đó cho biết gì?",
+     "dung": "Phần đó không có tinh bột",
+     "sai": [
+      "Phần đó có nhiều oxygen",
+      "Phần đó có nhiều nước",
+      "Phần đó đã hỏng"
+     ],
+     "giai": "Iodine chỉ chuyển xanh đen khi gặp tinh bột.",
+     "goi_y": "Iodine dùng để phát hiện chất gì?"
+    },
+    {
+     "k": "sx",
+     "hoi": "Sắp xếp các bước của thí nghiệm.",
+     "buoc": [
+      "Để cây trong tối khoảng hai ngày",
+      "Bịt một phần lá bằng giấy đen",
+      "Đưa cây ra ánh sáng vài giờ",
+      "Ngắt lá, bỏ giấy đen, tẩy màu xanh",
+      "Rửa lá rồi nhỏ iodine"
+     ],
+     "giai": "Để trong tối trước cho lá dùng hết tinh bột cũ, nhỏ iodine sau cùng.",
+     "goi_y": "Muốn biết tinh bột mới tạo thì phải làm gì với tinh bột cũ?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Vì sao để cây trong tối trước khi thí nghiệm?",
+     "dung": "Để lá dùng hết tinh bột có sẵn",
+     "sai": [
+      "Để lá có màu đậm hơn",
+      "Để cây nghỉ ngơi",
+      "Để iodine dễ thấm"
+     ],
+     "giai": "Khi đó tinh bột tìm thấy là do lá mới tạo.",
+     "goi_y": "Trước thí nghiệm trong lá đã có sẵn chất gì?"
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "phan": "Phần A. Dự đoán và quan sát",
+   "cau": "Đánh số thứ tự các bước của thí nghiệm. Bước đầu đã làm mẫu.",
+   "ma": [
+    "D1"
+   ],
+   "dong": 0,
+   "bang": {
+    "dau": [
+     "Bước",
+     "Thứ tự"
+    ],
+    "hang": [
+     [
+      "Để cây trong tối khoảng hai ngày (mẫu)",
+      "1"
+     ],
+     [
+      "Nhỏ iodine lên lá",
+      "   "
+     ],
+     [
+      "Đưa cây ra sáng vài giờ",
+      " "
+     ],
+     [
+      "Bịt một phần lá bằng giấy đen",
+      " "
+     ],
+     [
+      "Ngắt lá, tẩy màu xanh bằng cồn",
+      " "
+     ]
+    ],
+    "lam_mau": [
+     0
+    ],
+    "dap_an": [
+     [
+      "Để cây trong tối khoảng hai ngày (mẫu)",
+      "1"
+     ],
+     [
+      "Nhỏ iodine lên lá",
+      "5"
+     ],
+     [
+      "Đưa cây ra sáng vài giờ",
+      "3"
+     ],
+     [
+      "Bịt một phần lá bằng giấy đen",
+      "2"
+     ],
+     [
+      "Ngắt lá, tẩy màu xanh bằng cồn",
+      "4"
+     ]
+    ]
+   },
+   "dap_an": "Thứ tự: tối, bịt lá, ra sáng, tẩy màu, nhỏ iodine."
+  },
+  {
+   "cau": "Điền cột dự đoán trước, xem kết quả rồi điền hai cột cuối.",
+   "ma": [
+    "D1",
+    "U2"
+   ],
+   "dong": 0,
+   "bang": {
+    "dau": [
+     "Phần lá",
+     "Có ánh sáng không?",
+     "Em đoán màu gì?",
+     "Màu quan sát được",
+     "Có tinh bột không?"
+    ],
+    "hang": [
+     [
+      "Không bị bịt",
+      "Có",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Bị bịt giấy đen",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Không bị bịt",
+      "Có",
+      "(tùy học sinh)",
+      "Xanh đen",
+      "Có"
+     ],
+     [
+      "Bị bịt giấy đen",
+      "Không",
+      "(tùy học sinh)",
+      "Không xanh đen",
+      "Không"
+     ]
+    ]
+   },
+   "dap_an": "Cột dự đoán không chấm đúng sai, chỉ xem học sinh có ghi trước khi xem kết quả."
+  },
+  {
+   "phan": "Phần B. Giải thích",
+   "cau": "Vì sao phần lá bị bịt không có màu xanh đen? Dùng đủ ba từ: ánh sáng, quang hợp, tinh bột.",
+   "ma": [
+    "D2",
+    "U1"
+   ],
+   "dong": 3,
+   "dap_an": "Phần bị bịt không nhận được ánh sáng nên không quang hợp, vì vậy không tạo tinh bột mới và iodine không chuyển xanh đen."
+  },
+  {
+   "cau": "Vì sao phải để cây trong tối trước khi làm thí nghiệm?",
+   "ma": [
+    "D2"
+   ],
+   "dong": 2,
+   "goi_y": "Trước thí nghiệm, trong lá đã có sẵn chất gì?",
+   "dap_an": "Để lá dùng hết tinh bột có sẵn. Tinh bột tìm thấy sau đó là do lá mới tạo khi có ánh sáng."
+  },
+  {
+   "phan": "Phần nâng cao. Thiết kế thí nghiệm mới",
+   "cau": "Làm sao kiểm tra xem lá có cần carbon dioxide không? Điền bảng thiết kế của nhóm bạn.",
+   "ma": [
+    "D2",
+    "U2"
+   ],
+   "nang_cao": true,
+   "dong": 2,
+   "buoc": [
+    "Chọn đúng một điều kiện để thay đổi.",
+    "Giữ mọi điều kiện khác giống nhau.",
+    "Viết trước: nếu lá cần carbon dioxide thì sẽ thấy gì?"
+   ],
+   "bang": {
+    "dau": [
+     "",
+     "Cây 1",
+     "Cây 2"
+    ],
+    "hang": [
+     [
+      "Carbon dioxide",
+      "",
+      ""
+     ],
+     [
+      "Ánh sáng, nước",
+      "",
+      ""
+     ],
+     [
+      "Dự đoán khi nhỏ iodine",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Carbon dioxide",
+      "Có như bình thường",
+      "Loại bỏ bằng nước vôi trong, trong chuông kín"
+     ],
+     [
+      "Ánh sáng, nước",
+      "Như nhau",
+      "Như nhau"
+     ],
+     [
+      "Dự đoán khi nhỏ iodine",
+      "Xanh đen",
+      "Không xanh đen"
+     ]
+    ]
+   },
+   "dap_an": "Chấp nhận cách khác nếu chỉ thay đổi một điều kiện. Cả hai cây đều phải để trong tối trước."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Giải thích thí nghiệm cho bạn vắng học",
+  "phu": "Làm cá nhân, viết nửa trang hoặc ghi âm 1 phút",
+  "diem": 10,
+  "nhiem_vu": [
+   "Kể lại thí nghiệm trong 3 đến 4 câu.",
+   "Nêu kết quả: phần nào xanh đen, phần nào không.",
+   "Giải thích, dùng đủ ba từ: ánh sáng, quang hợp, tinh bột.",
+   "Dự đoán: nếu bịt kín cả lá thì kết quả ra sao? Vì sao?"
+  ],
+  "cach_nop": [
+   "Viết vào phiếu báo cáo, hoặc ghi âm thành file MP3.",
+   "Bấm Start Assignment, tải file lên.",
+   "Bấm Submit, rồi mở lại xem file đúng chưa."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Nêu đúng kết quả và ý nghĩa của màu iodine",
+    "ma": [
+     "U2"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Nêu đúng phần nào đổi màu và màu đó cho biết điều gì."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Nêu đúng kết quả nhưng chưa nói ý nghĩa của màu."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Nêu sai kết quả hoặc bỏ trống."
+     }
+    ]
+   },
+   {
+    "ten": "Giải thích được vai trò của ánh sáng",
+    "ma": [
+     "U1",
+     "D2"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Nối được ba ý: ánh sáng, quang hợp, tinh bột."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Có nhắc ánh sáng nhưng chưa nối tới tinh bột."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Chưa nhắc vai trò của ánh sáng."
+     }
+    ]
+   },
+   {
+    "ten": "Dự đoán hợp lý, có lý do",
+    "ma": [
+     "D2"
+    ],
+    "diem": 2,
+    "muc": [
+     {
+      "diem": 2,
+      "mo_ta": "Dự đoán hợp lý và có lý do."
+     },
+     {
+      "diem": 1,
+      "mo_ta": "Có dự đoán nhưng thiếu lý do."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Chưa có dự đoán."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "tinh_huong": "Một bạn trong lớp vắng hôm nay. Bạn ấy vẫn nghĩ cây ăn đất để lớn. Hãy dùng thí nghiệm chiếc lá để giải thích cho bạn ấy.",
+  "vi_du": {
+   "cot": [
+    "Phần",
+    "Bài mẫu với hạt đậu (không phải bài của bạn)"
+   ],
+   "dong": [
+    [
+     "Kết quả",
+     "Hạt trên bông ướt nảy mầm, hạt trên bông khô thì không."
+    ],
+    [
+     "Bằng chứng",
+     "9/10 hạt ướt nảy mầm, 0/10 hạt khô (số ví dụ)."
+    ],
+    [
+     "Lý do",
+     "Hai đĩa chỉ khác nhau ở nước. Hạt cần nước để nảy mầm."
+    ]
+   ]
+  },
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Làm đủ 4 yêu cầu, có thể dùng mẫu câu trong sổ tay."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Thêm hình vẽ chiếc lá có chú thích hai phần."
+   },
+   {
+    "ten": "Thử thách",
+    "viec": "Thêm một thí nghiệm bạn tự nghĩ ra để kiểm tra vai trò của carbon dioxide."
+   }
+  ],
+  "goi_y": [
+   "Bắt đầu bằng câu: Hai phần lá chỉ khác nhau ở ...",
+   "Đừng dừng ở chỗ 'vì có giấy đen'. Giấy đen làm lá mất điều gì?",
+   "Có thể vẽ trước rồi viết sau."
+  ],
+  "tu_kiem": [
+   "Có đủ ba từ: ánh sáng, quang hợp, tinh bột.",
+   "Có nói màu xanh đen cho biết điều gì.",
+   "Câu dự đoán có chữ 'vì'.",
+   "Đọc to một lần, câu nào dài thì tách đôi."
+  ]
+ },
+ "quiz": [
+  {
+   "nhom": "NB",
+   "hoi": "Khí nào đi vào lá để làm nguyên liệu cho quang hợp?",
+   "dung": "Carbon dioxide",
+   "sai": [
+    "Oxygen",
+    "Nitrogen",
+    "Hydrogen"
+   ],
+   "giai": "Lá lấy carbon dioxide từ không khí.",
+   "ma": [
+    "K1"
+   ]
+  },
+  {
+   "nhom": "NB",
+   "hoi": "Sản phẩm của quang hợp gồm những chất nào?",
+   "dung": "Glucose và oxygen",
+   "sai": [
+    "Nước và oxygen",
+    "Glucose và nước",
+    "Carbon dioxide và nước"
+   ],
+   "giai": "Nước và carbon dioxide là nguyên liệu.",
+   "ma": [
+    "K2"
+   ]
+  },
+  {
+   "nhom": "NB",
+   "hoi": "Chất nào hấp thụ ánh sáng trong lá?",
+   "dung": "Diệp lục",
+   "sai": [
+    "Tinh bột",
+    "Glucose",
+    "Iodine"
+   ],
+   "giai": "Diệp lục nằm trong lục lạp.",
+   "ma": [
+    "K3"
+   ]
+  },
+  {
+   "nhom": "NB",
+   "hoi": "Cây lấy nước cho quang hợp chủ yếu nhờ bộ phận nào?",
+   "dung": "Rễ",
+   "sai": [
+    "Hoa",
+    "Quả",
+    "Hạt"
+   ],
+   "giai": "Rễ hút nước, thân dẫn lên lá.",
+   "ma": [
+    "K1"
+   ]
+  },
+  {
+   "nhom": "NB",
+   "hoi": "Iodine gặp tinh bột thì có màu gì?",
+   "dung": "Xanh đen",
+   "sai": [
+    "Đỏ",
+    "Trắng",
+    "Vàng nhạt"
+   ],
+   "giai": "Đó là phép thử tinh bột.",
+   "ma": [
+    "U2"
+   ]
+  },
+  {
+   "nhom": "TH",
+   "hoi": "Vì sao để cây trong tối trước khi thí nghiệm?",
+   "dung": "Để lá dùng hết tinh bột có sẵn",
+   "sai": [
+    "Để lá tạo thêm tinh bột",
+    "Để diệp lục biến mất",
+    "Để cây hút nhiều nước"
+   ],
+   "giai": "Nhờ vậy, tinh bột tìm thấy là do lá mới tạo.",
+   "ma": [
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "nhom": "TH",
+   "hoi": "Năng lượng ánh sáng được chuyển thành dạng nào?",
+   "dung": "Năng lượng hóa học trong chất hữu cơ",
+   "sai": [
+    "Năng lượng âm thanh trong lá",
+    "Năng lượng điện trong rễ",
+    "Không chuyển thành dạng nào"
+   ],
+   "giai": "Năng lượng tích trữ trong glucose.",
+   "ma": [
+    "U1"
+   ]
+  },
+  {
+   "nhom": "TH",
+   "hoi": "Vì sao không gọi ánh sáng là nguyên liệu của quang hợp?",
+   "dung": "Vì ánh sáng là năng lượng, không phải chất",
+   "sai": [
+    "Vì cây không cần ánh sáng",
+    "Vì ánh sáng do lá tạo ra",
+    "Vì ánh sáng có trong đất"
+   ],
+   "giai": "Nguyên liệu là các chất: nước và carbon dioxide.",
+   "ma": [
+    "K3",
+    "U1"
+   ]
+  },
+  {
+   "nhom": "TH",
+   "hoi": "Vì sao dùng hai phần của cùng một chiếc lá để so sánh?",
+   "dung": "Để chỉ khác nhau ở ánh sáng",
+   "sai": [
+    "Để tiết kiệm được iodine",
+    "Để chiếc lá mau khô hơn",
+    "Để dễ cầm chiếc lá hơn"
+   ],
+   "giai": "Các điều kiện khác giống nhau nên kết luận mới chắc.",
+   "ma": [
+    "U2",
+    "D2"
+   ]
+  },
+  {
+   "nhom": "VD",
+   "hoi": "Một bạn dán hình ngôi sao bằng giấy đen lên lá rồi làm thí nghiệm. Sau khi nhỏ iodine sẽ thấy gì?",
+   "dung": "Hình ngôi sao không xanh đen, xung quanh xanh đen",
+   "sai": [
+    "Hình ngôi sao xanh đen, xung quanh thì không",
+    "Cả lá đều xanh đen",
+    "Cả lá đều không xanh đen"
+   ],
+   "giai": "Chỗ bị giấy đen che không có ánh sáng.",
+   "ma": [
+    "U2",
+    "D2"
+   ]
+  },
+  {
+   "nhom": "VD",
+   "hoi": "Hồ cá có nhiều cây thủy sinh, trời nhiều mây suốt ngày. Điều gì có thể xảy ra?",
+   "dung": "Cây thải ít oxygen hơn ngày nắng",
+   "sai": [
+    "Cây thải nhiều oxygen hơn ngày nắng",
+    "Cây ngừng cần nước",
+    "Cây lấy glucose từ cá"
+   ],
+   "giai": "Ánh sáng yếu thì quang hợp thường chậm hơn.",
+   "ma": [
+    "U1",
+    "D2"
+   ]
+  },
+  {
+   "nhom": "VD",
+   "hoi": "Một nhóm quên để cây trong tối. Phần lá bị bịt vẫn hơi xanh đen. Lý do hợp lý nhất là gì?",
+   "dung": "Trong lá còn tinh bột từ trước",
+   "sai": [
+    "Giấy đen tạo ra tinh bột",
+    "Iodine đã hỏng",
+    "Lá quang hợp không cần ánh sáng"
+   ],
+   "giai": "Tinh bột cũ chưa được dùng hết.",
+   "ma": [
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "nhom": "TH",
+   "hoi": "Vì sao phải tẩy màu xanh của lá trước khi nhỏ iodine?",
+   "dung": "Để nhìn rõ sự đổi màu",
+   "sai": [
+    "Để tạo tinh bột",
+    "Để giữ lá tươi",
+    "Để lá hút iodine nhanh"
+   ],
+   "giai": "Màu xanh của diệp lục che mất màu iodine.",
+   "ma": [
+    "D1"
+   ]
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Cây lấy thức ăn từ đâu?",
+   "y": [
+    "Quang hợp · Khoa học tự nhiên 7"
+   ],
+   "loi": "Một hạt mầm nhỏ có thể lớn thành cây to. Phần thân và lá mới ấy làm từ đâu? Nhiều người nghĩ cây ăn đất. Ta cùng tìm bằng chứng nhé."
+  },
+  {
+   "tieu_de": "Cái gì đi vào lá?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/la_lay_gi.png",
+    "mo_ta": "Lá nhận ánh sáng, carbon dioxide, nước; tạo ra glucose và oxygen"
+   },
+   "y": [
+    "Vào: nước, carbon dioxide",
+    "Có ánh sáng chiếu tới"
+   ],
+   "loi": "Rễ hút nước từ đất, thân đưa nước lên lá. Lá lấy khí carbon dioxide từ không khí. Đó là hai nguyên liệu. Lá còn cần ánh sáng."
+  },
+  {
+   "tieu_de": "Cái gì được tạo ra?",
+   "cong_thuc": "Nước + CO₂ → Glucose + O₂",
+   "the": [
+    {
+     "ten": "Glucose",
+     "noi": "Một phần thành tinh bột để dự trữ"
+    },
+    {
+     "ten": "Oxygen",
+     "noi": "Thải ra không khí"
+    }
+   ],
+   "loi": "Từ hai nguyên liệu đó, lá tạo ra glucose và thải khí oxygen. Một phần glucose được chuyển thành tinh bột để dự trữ. Quá trình này gọi là quang hợp."
+  },
+  {
+   "tieu_de": "Ánh sáng làm gì?",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ánh sáng",
+     "Diệp lục",
+     "Năng lượng trong glucose"
+    ]
+   },
+   "y": [
+    "Diệp lục hấp thụ ánh sáng."
+   ],
+   "loi": "Lá có màu xanh nhờ diệp lục. Diệp lục hấp thụ ánh sáng. Năng lượng ánh sáng được tích trữ trong glucose. Khi bạn ăn cơm, bạn đang dùng năng lượng đó."
+  },
+  {
+   "tieu_de": "Làm sao chứng minh?",
+   "buoc": [
+    "Để cây trong tối hai ngày",
+    "Bịt một phần lá, đưa cây ra sáng",
+    "Tẩy màu xanh, rồi nhỏ iodine"
+   ],
+   "loi": "Để cây trong tối khoảng hai ngày, lá dùng hết tinh bột cũ. Sau đó bịt một phần lá bằng giấy đen rồi đưa cây ra sáng. Cuối cùng tẩy màu xanh và nhỏ iodine. Thầy cô sẽ làm bước dùng cồn, bạn đừng tự làm ở nhà."
+  },
+  {
+   "tieu_de": "Đến lượt bạn đoán",
+   "thu": "Iodine gặp tinh bột thì xanh đen. Phần lá nào sẽ xanh đen?",
+   "dung_lai": 5,
+   "loi": "Iodine gặp tinh bột thì chuyển sang màu xanh đen. Theo bạn, phần lá nào sẽ có màu xanh đen? Bạn dừng video và đoán thử."
+  },
+  {
+   "tieu_de": "Kết quả",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/la_thi_nghiem.png",
+    "mo_ta": "Ba bước thí nghiệm: bịt giấy đen, tẩy màu xanh, nhỏ iodine"
+   },
+   "y": [
+    "Dải bị bịt: không xanh đen"
+   ],
+   "loi": "Phần không bị bịt có màu xanh đen, nghĩa là có tinh bột. Dải bị giấy đen che thì không có màu đó."
+  },
+  {
+   "tieu_de": "Giải thích thế nào cho đủ?",
+   "so_sanh": [
+    {
+     "ten": "Nói đủ",
+     "y": [
+      "Không có ánh sáng",
+      "Nên không quang hợp",
+      "Không có tinh bột mới"
+     ]
+    },
+    {
+     "ten": "Chưa đủ",
+     "y": [
+      "“Vì có giấy đen”",
+      "Giấy đen làm lá mất gì?"
+     ]
+    }
+   ],
+   "nhan_vat": "nghi",
+   "loi": "Nếu chỉ nói vì có giấy đen thì chưa đủ. Hãy nói tiếp: phần đó không có ánh sáng, nên không quang hợp, vì vậy không có tinh bột mới."
+  },
+  {
+   "tieu_de": "Ánh sáng yếu thì sao?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bot_khi.png",
+    "mo_ta": "Biểu đồ số bọt khí theo khoảng cách từ đèn tới cây, số ví dụ"
+   },
+   "y": [
+    "Đèn càng xa,",
+    "bọt khí càng ít."
+   ],
+   "loi": "Đây là một thí nghiệm khác, dùng số ví dụ. Cây dưới nước thải oxygen thành bọt khí. Đèn càng xa, ánh sáng càng yếu, bọt khí càng ít. Quang hợp đã chậm lại."
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "buoc": [
+    "Vào: nước, carbon dioxide",
+    "Ra: glucose, oxygen",
+    "Năng lượng đến từ ánh sáng"
+   ],
+   "nhan_vat": "vui",
+   "loi": "Vậy cây không ăn đất. Lá lấy nước và carbon dioxide, tạo ra glucose và oxygen, nhờ năng lượng ánh sáng. Giờ bạn mở website và thử sắp xếp lại thí nghiệm nhé."
+  }
+ ],
+ "nhan": "Tuần 22",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Khoa học tự nhiên lớp 7",
+ "ds_lop": [
+  "7A1",
+  "7A2",
+  "7A3",
+  "7A4",
+  "7A5",
+  "7A6",
+  "7A7",
+  "7A8"
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/la_lay_gi.png",
+   "mo_ta": "Lá nhận ánh sáng, carbon dioxide, nước; tạo ra glucose và oxygen"
+  },
+  "the": [
+   {
+    "ten": "Thí nghiệm chiếc lá",
+    "noi": "Iodine cho biết lá có tinh bột hay không"
+   },
+   {
+    "ten": "Dữ liệu bọt khí",
+    "noi": "Ánh sáng yếu đi thì sao?"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Hai chậu cây: một để ngoài sáng, một để trong tối từ tuần trước.",
+  "Hình hoặc video thí nghiệm. Nếu làm thật: giáo viên đun cách thủy cồn, học sinh đứng xa và đeo kính.",
+  "Phiếu thí nghiệm in mỗi nhóm 3 bạn một tờ.",
+  "Mở sẵn website và video của bài."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng hình ba chiếc lá và khung Kết quả, Bằng chứng, Lý do trong sổ tay."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu, bài cá nhân mức Cơ bản."
+  },
+  {
+   "nhom": "Xong sớm",
+   "cach": "Phần nâng cao: tự thiết kế thí nghiệm kiểm tra vai trò của carbon dioxide."
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Bộ phận nào của cây hút nước cho quang hợp?",
+   "dung": "Rễ",
+   "sai": [
+    "Hoa",
+    "Quả",
+    "Hạt"
+   ],
+   "giai": "Rễ hút nước, thân đưa nước lên lá."
+  },
+  {
+   "k": "mc",
+   "hoi": "Diệp lục nằm ở đâu trong tế bào lá?",
+   "dung": "Lục lạp",
+   "sai": [
+    "Nhân tế bào",
+    "Màng tế bào",
+    "Không bào"
+   ],
+   "giai": "Lục lạp chứa diệp lục."
+  },
+  {
+   "k": "mc",
+   "hoi": "Khí nào được thải ra khi quang hợp?",
+   "dung": "Oxygen",
+   "sai": [
+    "Carbon dioxide",
+    "Nitrogen",
+    "Hơi nước"
+   ],
+   "giai": "Oxygen là sản phẩm."
+  },
+  {
+   "k": "mc",
+   "hoi": "Lá dự trữ glucose dưới dạng chất nào?",
+   "dung": "Tinh bột",
+   "sai": [
+    "Muối khoáng",
+    "Diệp lục",
+    "Iodine"
+   ],
+   "giai": "Một phần glucose được chuyển thành tinh bột."
+  },
+  {
+   "k": "mc",
+   "hoi": "Nhỏ iodine lên lát khoai tây thấy xanh đen. Kết luận gì?",
+   "dung": "Khoai tây có tinh bột",
+   "sai": [
+    "Khoai tây có diệp lục",
+    "Khoai tây đang quang hợp",
+    "Khoai tây thiếu nước"
+   ],
+   "giai": "Iodine gặp tinh bột thì xanh đen."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bịt kín cả chiếc lá rồi đưa ra sáng. Nhỏ iodine thì thấy gì?",
+   "dung": "Cả lá không xanh đen",
+   "sai": [
+    "Cả lá xanh đen",
+    "Chỉ gân lá xanh đen",
+    "Lá chuyển màu đỏ"
+   ],
+   "giai": "Không phần nào nhận được ánh sáng."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vì sao phải tẩy màu xanh của lá?",
+   "dung": "Để nhìn rõ màu của iodine",
+   "sai": [
+    "Để lá tạo thêm tinh bột",
+    "Để lá hút nước",
+    "Để diệt vi khuẩn"
+   ],
+   "giai": "Màu xanh của diệp lục che mất màu iodine."
+  },
+  {
+   "k": "mc",
+   "hoi": "Trong bể cá, ban ngày cây thủy sinh giúp gì cho cá?",
+   "dung": "Thải oxygen vào nước",
+   "sai": [
+    "Thải carbon dioxide vào nước",
+    "Làm nước mặn hơn",
+    "Làm nước ấm hơn"
+   ],
+   "giai": "Khi có ánh sáng, cây quang hợp và thải oxygen."
+  },
+  {
+   "k": "mc",
+   "hoi": "Đèn gần có 45 bọt khí, đèn xa có 10 bọt khí mỗi phút. Kết luận nào hợp lý?",
+   "dung": "Ánh sáng yếu thì quang hợp chậm hơn",
+   "sai": [
+    "Ánh sáng yếu thì quang hợp nhanh hơn",
+    "Ánh sáng không ảnh hưởng",
+    "Cây không cần nước"
+   ],
+   "giai": "Ít bọt khí nghĩa là ít oxygen được tạo ra."
+  },
+  {
+   "k": "mc",
+   "hoi": "Phần lá không bị bịt trong thí nghiệm dùng để làm gì?",
+   "dung": "Để so sánh với phần bị bịt",
+   "sai": [
+    "Để giữ lá không gãy",
+    "Để lá đẹp hơn",
+    "Để đựng iodine"
+   ],
+   "giai": "Đó là phần đối chứng."
+  },
+  {
+   "k": "ma",
+   "hoi": "Hai chất nào là nguyên liệu của quang hợp?",
+   "dung": [
+    "Nước",
+    "Carbon dioxide"
+   ],
+   "sai": [
+    "Glucose",
+    "Oxygen"
+   ],
+   "giai": "Nước và carbon dioxide đi vào lá."
+  },
+  {
+   "k": "ma",
+   "hoi": "Hai chất nào là sản phẩm của quang hợp?",
+   "dung": [
+    "Glucose",
+    "Oxygen"
+   ],
+   "sai": [
+    "Nước",
+    "Carbon dioxide"
+   ],
+   "giai": "Glucose và oxygen được tạo ra."
+  },
+  {
+   "k": "ma",
+   "hoi": "Câu nào đúng về ánh sáng?",
+   "dung": [
+    "Là nguồn năng lượng",
+    "Được diệp lục hấp thụ"
+   ],
+   "sai": [
+    "Là một chất trong đất",
+    "Là sản phẩm của lá"
+   ],
+   "giai": "Ánh sáng là năng lượng, không phải chất."
+  },
+  {
+   "k": "ma",
+   "hoi": "Hai phần lá trong thí nghiệm giống nhau ở điểm nào?",
+   "dung": [
+    "Cùng một chiếc lá",
+    "Cùng được nhỏ iodine"
+   ],
+   "sai": [
+    "Cùng được chiếu sáng",
+    "Cùng bị bịt giấy đen"
+   ],
+   "giai": "Chỉ có ánh sáng là khác."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp đường đi của năng lượng.",
+   "buoc": [
+    "Ánh sáng chiếu tới lá",
+    "Diệp lục hấp thụ ánh sáng",
+    "Lá tạo glucose",
+    "Một phần thành tinh bột"
+   ],
+   "giai": "Ánh sáng vào trước, tinh bột được dự trữ sau cùng."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước từ đầu tới lúc đọc kết quả.",
+   "buoc": [
+    "Để cây trong tối",
+    "Bịt một phần lá",
+    "Đưa cây ra sáng",
+    "Nhỏ iodine"
+   ],
+   "giai": "Chuẩn bị trong tối trước, nhỏ iodine sau cùng."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền từ còn thiếu.",
+   "mau": "Lá lấy khí {0} và thải khí {1} khi quang hợp.",
+   "o": [
+    [
+     "carbon dioxide",
+     "oxygen",
+     "nitrogen"
+    ],
+    [
+     "oxygen",
+     "carbon dioxide",
+     "nitrogen"
+    ]
+   ],
+   "giai": "Vào là carbon dioxide, ra là oxygen."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền từ còn thiếu.",
+   "mau": "Iodine gặp {0} thì chuyển sang màu {1}.",
+   "o": [
+    [
+     "tinh bột",
+     "glucose",
+     "diệp lục"
+    ],
+    [
+     "xanh đen",
+     "đỏ",
+     "trắng"
+    ]
+   ],
+   "giai": "Đó là phép thử tinh bột."
+  },
+  {
+   "k": "ds",
+   "hoi": "Cây lấy glucose từ đất.",
+   "dung": false,
+   "giai": "Glucose do lá tạo ra. Đất cho nước và chất khoáng."
+  },
+  {
+   "k": "ds",
+   "hoi": "Diệp lục làm cho lá có màu xanh.",
+   "dung": true,
+   "giai": "Diệp lục là chất màu xanh trong lục lạp."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Chất mới trong cây từ đâu mà có?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/la_lay_gi.png",
+    "mo_ta": "Lá nhận ánh sáng, carbon dioxide, nước; tạo ra glucose và oxygen"
+   },
+   "hoi": "Một cây non lớn thành cây to. Phần thân, lá mới ấy làm từ đâu?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Cây có ăn đất không?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Cái gì vào lá, cái gì được tạo ra?",
+   "hai": [
+    {
+     "ten": "Đi vào: nguyên liệu",
+     "noi": [
+      "• Nước, do rễ hút",
+      "• Carbon dioxide, từ không khí"
+     ],
+     "mau": "xanh"
+    },
+    {
+     "ten": "Tạo ra: sản phẩm",
+     "noi": [
+      "• Glucose, một phần thành tinh bột",
+      "• Oxygen, thải ra không khí"
+     ],
+     "mau": "teal"
+    }
+   ],
+   "chot": "Hai chất vào, hai chất ra",
+   "ghi_chu": "Cho học sinh lên ghép thẻ trước khi hiện hai cột."
+  },
+  {
+   "kieu": "cong_thuc",
+   "nhan": "Khái niệm",
+   "tieu_de": "Phương trình chữ của quang hợp",
+   "o": [
+    {
+     "ky": "Nước",
+     "ten": "Rễ hút",
+     "phu": "Nguyên liệu"
+    },
+    {
+     "ky": "CO₂",
+     "ten": "Carbon dioxide",
+     "phu": "Từ không khí"
+    },
+    {
+     "ky": "Glucose",
+     "ten": "Chất hữu cơ",
+     "phu": "Sản phẩm"
+    },
+    {
+     "ky": "O₂",
+     "ten": "Oxygen",
+     "phu": "Thải ra"
+    }
+   ],
+   "dau": [
+    "+",
+    "→",
+    "+"
+   ],
+   "the": [
+    {
+     "ten": "Điều kiện",
+     "noi": "Có ánh sáng và diệp lục."
+    },
+    {
+     "ten": "Bạn thử nói",
+     "noi": "Đọc phương trình thành một câu, không nhìn slide."
+    }
+   ],
+   "chot": "Ánh sáng là năng lượng, không phải nguyên liệu",
+   "ghi_chu": "Lớp 7 dùng phương trình chữ, chưa cần cân bằng."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Khí nào đi vào lá?",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Năng lượng ánh sáng đi đâu?",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ánh sáng",
+     "Diệp lục trong lục lạp",
+     "Năng lượng trong glucose"
+    ],
+    "mo_ta": "Đường đi của năng lượng trong lá"
+   },
+   "the": [
+    {
+     "ten": "Diệp lục",
+     "noi": "Chất màu xanh, hấp thụ ánh sáng.",
+     "mau": "teal"
+    },
+    {
+     "ten": "Chuyển hóa",
+     "noi": "Năng lượng ánh sáng thành năng lượng hóa học.",
+     "mau": "cam"
+    },
+    {
+     "ten": "Khi ta ăn cơm",
+     "noi": "Ta dùng năng lượng cây đã tích trữ.",
+     "mau": "xanh"
+    }
+   ],
+   "chot": "Năng lượng không mất đi, nó được tích trữ trong chất hữu cơ",
+   "ghi_chu": "Hỏi: năng lượng trong bát cơm có từ đâu?"
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Đọc dữ liệu",
+   "tieu_de": "Đèn xa hơn, bọt khí ra sao?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bot_khi.png",
+    "mo_ta": "Biểu đồ số bọt khí theo khoảng cách từ đèn tới cây, số ví dụ"
+   },
+   "buoc": [
+    {
+     "ten": "Đọc trục ngang",
+     "phu": "Đèn cách cây bao xa?"
+    },
+    {
+     "ten": "Đọc chiều cao cột",
+     "phu": "Mỗi phút có mấy bọt khí?"
+    },
+    {
+     "ten": "Nói xu hướng",
+     "phu": "Đèn càng xa thì ..."
+    }
+   ],
+   "chot": "Ánh sáng tới cây yếu hơn, quang hợp chậm lại",
+   "ghi_chu": "Số liệu là số ví dụ. Hỏi thêm: có chắc đèn chỉ làm đổi ánh sáng không? Đèn nóng thì sao?"
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Cây lấy thức ăn từ đâu?",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự đoán"
+    },
+    {
+     "ten": "Ghi lại một bằng chứng"
+    }
+   ],
+   "chot": "Vì sao có phần lá không đổi màu?",
+   "ghi_chu": "Dừng ở cảnh Đến lượt bạn 30 giây."
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Thí nghiệm",
+   "tieu_de": "Tìm tinh bột trong lá",
+   "buoc": [
+    {
+     "ten": "Để cây trong tối khoảng hai ngày",
+     "phu": "Lá dùng hết tinh bột có sẵn"
+    },
+    {
+     "ten": "Bịt một phần lá, đưa cây ra sáng",
+     "phu": "Giấy đen che dải giữa lá"
+    },
+    {
+     "ten": "Tẩy màu xanh bằng cồn",
+     "phu": "Giáo viên đun cách thủy, học sinh đứng xa"
+    },
+    {
+     "ten": "Rửa lá, nhỏ iodine",
+     "phu": "Quan sát màu hai phần lá"
+    }
+   ],
+   "the": [
+    {
+     "ten": "An toàn",
+     "noi": "Cồn dễ cháy. Không tự làm bước này ở nhà.",
+     "mau": "do"
+    },
+    {
+     "ten": "Dự đoán",
+     "noi": "Phần nào sẽ có màu xanh đen? Vì sao?"
+    }
+   ],
+   "chot": "Dự đoán trước, rồi mới xem kết quả",
+   "ghi_chu": "Có thể chiếu hình thay cho làm thật."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Quan sát",
+   "tieu_de": "Màu của lá nói lên điều gì?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/la_thi_nghiem.png",
+    "mo_ta": "Ba bước thí nghiệm: bịt giấy đen, tẩy màu xanh, nhỏ iodine"
+   },
+   "the": [
+    {
+     "ten": "Xanh đen",
+     "noi": "Có tinh bột.",
+     "mau": "xanh"
+    },
+    {
+     "ten": "Không xanh đen",
+     "noi": "Không có tinh bột.",
+     "mau": "do"
+    },
+    {
+     "ten": "Khác nhau ở đâu?",
+     "noi": "Chỉ khác: có hay không có ánh sáng."
+    }
+   ],
+   "chot": "Phần lá có ánh sáng mới tạo tinh bột",
+   "ghi_chu": "Mời học sinh dùng mẫu câu: Phần ... có màu ..., nên ..., vì ..."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Vì sao để cây trong tối trước?",
+   "cau": 6
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Bài mẫu",
+   "tieu_de": "Viết lời giải thích có đủ ba phần",
+   "cot": [
+    "Phần",
+    "Hỏi gì?",
+    "Ví dụ: hạt đậu nảy mầm"
+   ],
+   "dong": [
+    [
+     "Kết quả",
+     "Thấy gì?",
+     "Hạt trên bông ướt nảy mầm, bông khô thì không"
+    ],
+    [
+     "Bằng chứng",
+     "Dựa vào đâu?",
+     "9/10 hạt ướt nảy mầm, 0/10 hạt khô (số ví dụ)"
+    ],
+    [
+     "Lý do",
+     "Vì sao vậy?",
+     "Hạt cần nước để bắt đầu phát triển"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Kết quả, bằng chứng, lý do: thiếu một phần là chưa đủ",
+   "ghi_chu": "Ví dụ dùng hạt đậu để học sinh không chép đáp án của bài lá."
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người đọc hình",
+     "noi": "Mô tả màu từng phần lá, chưa giải thích."
+    },
+    {
+     "ten": "Bạn 2: Người ghi",
+     "noi": "Điền bảng phần A của phiếu."
+    },
+    {
+     "ten": "Bạn 3: Người hỏi",
+     "noi": "Với mỗi câu, hỏi: dựa vào đâu bạn biết?"
+    }
+   ],
+   "chot": "12 phút, xong phần A và B",
+   "ghi_chu": "Nhóm xong sớm làm phần nâng cao."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Hai lời giải thích, câu nào đủ hơn?",
+   "hai": [
+    {
+     "ten": "Câu 1",
+     "noi": [
+      "“Phần bị bịt không đổi màu vì có giấy đen.”",
+      "Thiếu: giấy đen làm lá mất điều gì?"
+     ],
+     "mau": "do"
+    },
+    {
+     "ten": "Câu 2",
+     "noi": [
+      "“Phần bị bịt không nhận ánh sáng nên không quang hợp, không có tinh bột mới.”",
+      "Đủ ba ý: ánh sáng, quang hợp, tinh bột."
+     ],
+     "mau": "teal"
+    }
+   ],
+   "chot": "Nối đủ ba ý: ánh sáng, quang hợp, tinh bột",
+   "ghi_chu": "Cho học sinh sửa câu của nhóm mình ngay."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Thử với tình huống mới",
+   "cau": 10
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Lá dùng nước và carbon dioxide để tạo glucose, thải oxygen",
+    "Diệp lục hấp thụ ánh sáng, năng lượng tích trữ trong glucose",
+    "Iodine cho thấy: phần lá thiếu ánh sáng không có tinh bột mới"
+   ],
+   "the": [
+    {
+     "ten": "Quay lại câu đầu bài",
+     "noi": "Cây có ăn đất không? Sửa lại câu bạn đã viết."
+    },
+    {
+     "ten": "Về nhà",
+     "noi": "Bài giải thích thí nghiệm, chứng chỉ web, quiz."
+    }
+   ],
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "bao_cao": [
+  {
+   "ten": "Điều tôi thấy",
+   "huong_dan": "Chỉ ghi điều nhìn thấy, chưa giải thích.",
+   "bang": {
+    "cot": [
+     "Phần lá",
+     "Có ánh sáng không?",
+     "Màu sau khi nhỏ iodine"
+    ],
+    "dong": [
+     [
+      "Không bị bịt",
+      "",
+      ""
+     ],
+     [
+      "Bị bịt",
+      "",
+      ""
+     ]
+    ]
+   },
+   "cau": [
+    "Vẽ chiếc lá, tô và chú thích hai phần:"
+   ],
+   "dong": 4
+  },
+  {
+   "ten": "Vì sao như vậy?",
+   "huong_dan": "Dùng đủ ba từ: ánh sáng, quang hợp, tinh bột.",
+   "cau": [
+    "Màu xanh đen cho tôi biết:",
+    "Phần bị bịt không xanh đen, vì:"
+   ],
+   "dong": 3
+  },
+  {
+   "ten": "Nếu thay đổi thì sao?",
+   "cau": [
+    "Nếu bịt kín cả lá, tôi đoán ..., vì ...",
+    "Bây giờ tôi trả lời bạn nghĩ cây ăn đất như thế nào?"
+   ],
+   "dong": 3
+  }
+ ],
+ "so_tay": {
+  "ten": "Giải thích một thí nghiệm: hạt đậu nảy mầm",
+  "gioi_thieu": "Hai đĩa hạt đậu, mỗi đĩa 10 hạt. Một đĩa bông ướt, một đĩa bông khô (số ví dụ). Ta đi từng bước tới lời giải thích. Với chiếc lá, bạn làm y như vậy.",
+  "phan": [
+   {
+    "ten": "Tìm điều khác nhau",
+    "y": [
+     "Liệt kê điều giống và khác giữa hai đĩa. Chỉ nên có một điều khác."
+    ],
+    "bang": {
+     "cot": [
+      "",
+      "Đĩa 1",
+      "Đĩa 2"
+     ],
+     "dong": [
+      [
+       "Nước",
+       "Có",
+       "Không"
+      ],
+      [
+       "Số hạt",
+       "10",
+       "10"
+      ],
+      [
+       "Chỗ để",
+       "Cùng một bàn",
+       "Cùng một bàn"
+      ]
+     ]
+    },
+    "cua_ban": "Hai phần lá giống nhau ở đâu, khác nhau ở đâu?"
+   },
+   {
+    "ten": "Ghi kết quả, chưa giải thích",
+    "y": [
+     "Ghi điều nhìn thấy hoặc đếm được. Chưa dùng chữ 'vì'."
+    ],
+    "ket_qua": "Đĩa ướt: 9 hạt nảy mầm. Đĩa khô: 0 hạt.",
+    "cua_ban": "Ghi màu của từng phần lá sau khi nhỏ iodine."
+   },
+   {
+    "ten": "Nói bằng chứng cho biết điều gì",
+    "y": [
+     "Hỏi: con số hoặc màu này có nghĩa là gì?"
+    ],
+    "ket_qua": "9 hạt so với 0 hạt là khác biệt rõ. Đĩa có nước nảy mầm nhiều hơn.",
+    "cua_ban": "Màu xanh đen có nghĩa là trong lá có chất gì?"
+   },
+   {
+    "ten": "Nối với kiến thức",
+    "y": [
+     "Dùng điều đã học để trả lời vì sao.",
+     "Mẫu câu: Phần ... có ..., nên ..., vì ..."
+    ],
+    "ket_qua": "Đĩa 1 có nước nên hạt nảy mầm, vì hạt cần nước để bắt đầu phát triển.",
+    "cua_ban": "Nối ba từ: ánh sáng, quang hợp, tinh bột."
+   },
+   {
+    "ten": "Thử với tình huống mới",
+    "y": [
+     "Đổi một điều kiện rồi dự đoán. Dự đoán phải có lý do."
+    ],
+    "ket_qua": "Nếu tưới ướt đĩa 2, tôi đoán hạt sẽ nảy mầm, vì lúc này đã có nước.",
+    "cua_ban": "Nếu bịt kín cả lá thì sao?"
+   }
+  ]
+ }
+}

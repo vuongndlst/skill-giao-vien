@@ -1,0 +1,52 @@
+{
+ "n": 3276,
+ "cot": 10,
+ "trong": {
+  "ph": 491,
+  "Sulfate": 781,
+  "Trihalomethanes": 162
+ },
+ "n_uong": 1278,
+ "n_khong": 1998,
+ "n_test": 983,
+ "moc": 61.0,
+ "cay5": 64.4,
+ "rung_tr": 100.0,
+ "rung": 67.2,
+ "cm": {
+  "dung_uong": 120,
+  "bo_sot": 263,
+  "nguy_hiem": 59,
+  "dung_khong": 541
+ },
+ "he_so": {
+  "ph": -0.004,
+  "Hardness": -0.014,
+  "Solids": 0.034,
+  "Chloramines": 0.024,
+  "Sulfate": -0.024,
+  "Conductivity": -0.008,
+  "Organic_carbon": -0.03,
+  "Trihalomethanes": 0.007,
+  "Turbidity": 0.002
+ },
+ "he_so_max": 0.034,
+ "ngoai_ph": 40.5,
+ "tv": {
+  "0": {
+   "ph": 7.0,
+   "Sulfate": 333.4,
+   "Solids": 20809.6,
+   "Hardness": 197.1
+  },
+  "1": {
+   "ph": 7.0,
+   "Sulfate": 331.8,
+   "Solids": 21199.4,
+   "Hardness": 196.6
+  }
+ },
+ "n_dropna": 2011,
+ "rung_dropna": 67.4,
+ "moc_dropna": 59.6
+}
