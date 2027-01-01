@@ -1,0 +1,1898 @@
+{
+ "ma": "MT6",
+ "mon": "Mĩ thuật",
+ "lop": "6",
+ "ten": "Vòng màu và cách phối màu",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Vì sao biển báo và quảng cáo nhìn từ xa đã thấy ngay?",
+ "san_pham": "Cuối bài, bạn phối được màu cho một tấm thẻ và giải thích vì sao chọn những màu đó.",
+ "muc_tieu": {
+  "K": [
+   "Kể tên ba màu cơ bản và ba màu pha từ chúng.",
+   "Nhận ra màu nóng, màu lạnh.",
+   "Chỉ ra ba cặp màu bổ túc trên vòng màu."
+  ],
+  "U": {
+   "generalization": "Người xem cảm nhận một màu tùy theo các màu đặt cạnh nó, nên chọn cặp màu là chọn cảm giác và điểm nhấn cho bức tranh.",
+   "khai_niem": [
+    {
+     "ten": "Tương phản (Contrast)",
+     "cau_hoi": "Vì sao cùng một hình tròn đỏ, đặt trên nền lục lại nổi hơn trên nền cam?"
+    },
+    {
+     "ten": "Biểu cảm (Expression)",
+     "cau_hoi": "Màu sắc nói gì trước khi người xem đọc chữ?"
+    }
+   ]
+  },
+  "D": [
+   "Pha được ba màu thứ cấp từ ba màu cơ bản.",
+   "Phối màu cho một sản phẩm và giải thích lựa chọn."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Mĩ thuật lớp 6",
+ "ds_lop": [
+  "6A1",
+  "6A2",
+  "6A3",
+  "6A4",
+  "6A5",
+  "6A6"
+ ],
+ "chang": [
+  {
+   "ten": "Pha màu, chọn cảm giác",
+   "phut": 25,
+   "y_chinh": "Đỏ, vàng, lam pha ra cam, lục, tím",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Nhìn thấy gì trước?",
+     "tieu_de": "Ba giây với tấm áp phích",
+     "mo_ta": "Dùng chính mắt mình để tìm quy luật.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Giáo viên chiếu ba tấm áp phích, mỗi tấm ba giây. Ghi lại thứ bạn nhìn thấy đầu tiên.",
+     "buoc": [
+      "Mỗi bạn ghi riêng, chưa trao đổi.",
+      "So kết quả: có trùng nhau không?",
+      "Tìm màu của thứ được nhìn thấy đầu tiên và màu nền."
+     ],
+     "phan_viec": "Mỗi bạn phụ trách một tấm.",
+     "ket_qua": "Bảng ba tấm: thứ nhìn thấy trước, màu của nó, màu nền.",
+     "goi_y": [
+      "Thứ đó to hay nhỏ?",
+      "Màu của nó giống hay khác nền?"
+     ],
+     "mau_cau": [
+      "Nhóm mình nhìn thấy ... trước, vì màu ... nằm trên nền ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Tấm",
+        "Thường thấy trước",
+        "Vì sao"
+       ],
+       "dong": [
+        [
+         "Thuyền cam trên biển lam",
+         "Chiếc thuyền",
+         "Cam và lam đối diện nhau"
+        ],
+        [
+         "Hoa đỏ giữa lá lục",
+         "Bông hoa",
+         "Đỏ và lục đối diện nhau"
+        ],
+        [
+         "Chữ vàng trên nền trắng",
+         "Khó thấy chữ",
+         "Đậm nhạt gần bằng nhau"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Mỗi người có thể nhìn khác nhau. Hãy tìm điểm chung của nhóm."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Màu nào nổi trên màu nào?",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Vòng màu và cách phối màu",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tạo điểm nhấn",
+   "phut": 30,
+   "y_chinh": "Màu bổ túc đối diện nhau, dùng để tạo điểm nhấn",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Bác sĩ màu sắc",
+     "tieu_de": "Chữa một tấm thẻ khó đọc",
+     "mo_ta": "Tìm lý do rồi mới đổi màu.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Tấm thẻ mời văn nghệ có nền vàng, chữ cam, viền đỏ, hình lục, bóng tím. Nhiều bạn nói rối mắt và không đọc được giờ diễn.",
+     "buoc": [
+      "Nói vì sao chữ khó đọc.",
+      "Chọn một màu chính, một màu nhấn.",
+      "Tô lại bản nhỏ và viết lý do."
+     ],
+     "phan_viec": "Một bạn chọn, một bạn tô, một bạn viết lý do.",
+     "ket_qua": "Một bản màu mới và hai lý do.",
+     "goi_y": [
+      "Vàng và cam nằm thế nào trên vòng màu?",
+      "Điều quan trọng nhất trên thẻ là gì?"
+     ],
+     "mau_cau": [
+      "Chữ khó đọc vì ... . Nhóm mình đổi ... thành ... để ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Phần",
+        "Một phương án",
+        "Lý do"
+       ],
+       "dong": [
+        [
+         "Nền",
+         "Tím đậm",
+         "Gợi buổi tối diễn văn nghệ"
+        ],
+        [
+         "Chữ giờ diễn",
+         "Vàng",
+         "Bổ túc với tím, sáng trên nền đậm"
+        ],
+        [
+         "Trang trí",
+         "Tím nhạt",
+         "Không tranh với chữ"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Có nhiều phương án đúng. Kiểm tra bằng cách đứng xa ba mét để đọc."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Phần",
+       "Màu hiện tại"
+      ],
+      "dong": [
+       [
+        "Nền",
+        "Vàng"
+       ],
+       [
+        "Chữ giờ diễn",
+        "Cam"
+       ],
+       [
+        "Hình trang trí",
+        "Lục, đỏ, tím"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Tấm thẻ của bạn",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn phối được màu cho một tấm thẻ và giải thích vì sao chọn những màu đó.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Tấm thẻ biết nói",
+     "mo_ta": "Thiết kế một tấm thẻ nhắc việc cho lớp hoặc gia đình.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Chiếu ba áp phích, mỗi tấm ba giây.",
+   "hs": "Ghi thứ nhìn thấy đầu tiên, so trong nhóm 3.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Pha mẫu một màu. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Pha ba màu thứ cấp, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Làm mẫu một dòng của phiếu. Tổ chức nhóm 2.",
+   "hs": "Phối màu, chữa tấm thẻ khó đọc.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Giao bài tấm thẻ. Đi hỏi lý do chọn màu.",
+   "hs": "Phác thảo, thử màu, tô thật.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Treo thẻ lên bảng, đứng xa ba mét để xem.",
+   "hs": "Nói điểm nhấn của bài bạn, sửa câu đầu bài.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Ba màu làm ra nhiều màu",
+   "ten_ngan": "Pha màu",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Pha ba màu từ ba màu cơ bản",
+   "khoi_dong": "Chỉ có ba lọ màu đỏ, vàng, lam. Bạn vẽ được cái lá màu lục không?",
+   "dinh_nghia": [
+    {
+     "ten": "Màu cơ bản",
+     "html": "<b>Đỏ, vàng, lam</b>. Trong màu vẽ, không pha được chúng từ màu khác."
+    },
+    {
+     "ten": "Màu thứ cấp",
+     "html": "<b>Cam, lục, tím</b>. Mỗi màu pha từ hai màu cơ bản."
+    }
+   ],
+   "y": [
+    "Đỏ + vàng = cam.",
+    "Vàng + lam = lục.",
+    "Đỏ + lam = tím."
+   ],
+   "nhan_manh": "Hai màu cơ bản → một màu thứ cấp",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/pha_mau.png",
+    "mo_ta": "Ba phép pha: đỏ và vàng ra cam, vàng và lam ra lục, đỏ và lam ra tím"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: đổi tỉ lệ khi pha",
+    "de": "Cùng hai màu, đổi lượng thì được sắc khác.",
+    "cot": [
+     "Lấy",
+     "Nhiều hơn",
+     "Được màu"
+    ],
+    "dong": [
+     [
+      "Vàng và lam",
+      "Vàng",
+      "Lục non, như lá mới"
+     ],
+     [
+      "Vàng và lam",
+      "Lam",
+      "Lục đậm, như lá già"
+     ],
+     [
+      "Đỏ và vàng",
+      "Vàng",
+      "Cam sáng"
+     ],
+     [
+      "Đỏ và vàng",
+      "Đỏ",
+      "Cam đậm"
+     ]
+    ],
+    "ket_luan": "Thêm từng chút màu đậm vào màu nhạt"
+   },
+   "loi_hay_gap": [
+    "Trộn cả ba màu cơ bản để có màu rực. Kết quả thường là nâu xám.",
+    "Quên rửa cọ giữa hai lần pha nên màu bị đục."
+   ],
+   "tom_tat": "Đỏ, vàng, lam pha ra cam, lục, tím",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Pha vàng với lam được màu gì?",
+     "dung": "Lục",
+     "sai": [
+      "Cam",
+      "Tím",
+      "Nâu"
+     ],
+     "giai": "Vàng + lam = lục.",
+     "goi_y": "Nghĩ tới màu của lá cây."
+    },
+    {
+     "k": "mc",
+     "hoi": "Muốn lục non hơn, ta thêm màu nào?",
+     "dung": "Vàng",
+     "sai": [
+      "Lam",
+      "Đỏ",
+      "Đen"
+     ],
+     "giai": "Thêm vàng làm lục sáng và non hơn.",
+     "goi_y": "Trong hai màu tạo ra lục, màu nào sáng hơn?"
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Màu cơ bản hay màu thứ cấp?",
+     "huong_dan": "Nghĩ xem màu đó có pha được từ hai màu khác không.",
+     "nhom": [
+      "Màu cơ bản",
+      "Màu thứ cấp"
+     ],
+     "goi_y": "Nhớ ba lọ màu ban đầu.",
+     "muc": [
+      {
+       "cau": "Vàng",
+       "nhom": "Màu cơ bản",
+       "vi_sao": "Vàng là màu cơ bản."
+      },
+      {
+       "cau": "Tím",
+       "nhom": "Màu thứ cấp",
+       "vi_sao": "Tím pha từ đỏ và lam."
+      },
+      {
+       "cau": "Lam",
+       "nhom": "Màu cơ bản",
+       "vi_sao": "Lam là màu cơ bản."
+      },
+      {
+       "cau": "Cam",
+       "nhom": "Màu thứ cấp",
+       "vi_sao": "Cam pha từ đỏ và vàng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Màu nóng, màu lạnh",
+   "ten_ngan": "Nóng, lạnh",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Chọn nhóm màu hợp cảm giác",
+   "khoi_dong": "Vẽ ngày hè oi bức và một sớm mưa. Bạn chọn màu nào cho mỗi bức?",
+   "dinh_nghia": [
+    {
+     "ten": "Màu nóng",
+     "html": "<b>Đỏ, cam, vàng</b>: gợi lửa, nắng, sôi nổi, ấm áp."
+    },
+    {
+     "ten": "Màu lạnh",
+     "html": "<b>Lục, lam, tím</b>: gợi nước, cây, mát mẻ, yên tĩnh."
+    }
+   ],
+   "y": [
+    "Trên vòng màu, nhóm nóng và nhóm lạnh nằm ở hai phía.",
+    "Màu nóng thường tạo cảm giác tiến gần, màu lạnh lùi xa.",
+    "Một bức tranh có thể dùng cả hai, nhưng nên có nhóm chính."
+   ],
+   "nhan_manh": "Chọn cảm giác trước, chọn màu sau",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/vong_mau.png",
+    "mo_ta": "Vòng sáu màu: đỏ, cam, vàng, lục, lam, tím; ba màu cơ bản nối thành tam giác"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: chọn màu theo cảm giác",
+    "de": "Mỗi đề tài có một nhóm màu chính.",
+    "cot": [
+     "Đề tài",
+     "Cảm giác",
+     "Nhóm màu chính"
+    ],
+    "dong": [
+     [
+      "Lễ hội đầu xuân",
+      "Rộn ràng",
+      "Nóng: đỏ, cam, vàng"
+     ],
+     [
+      "Buổi sớm bên hồ",
+      "Yên tĩnh",
+      "Lạnh: lam, lục"
+     ],
+     [
+      "Bếp lửa chiều đông",
+      "Ấm áp",
+      "Nóng, thêm chút lam ở cửa sổ"
+     ]
+    ],
+    "ket_luan": "Một chút màu nhóm kia làm nhóm chính rõ hơn"
+   },
+   "loi_hay_gap": [
+    "Nghĩ màu lạnh thì buồn, màu nóng thì vui. Còn tùy hình và cách phối.",
+    "Dùng mọi màu với lượng bằng nhau, tranh không có màu chính."
+   ],
+   "tom_tat": "Nóng gợi sôi nổi, lạnh gợi yên tĩnh",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Nhóm nào gồm toàn màu nóng?",
+     "dung": "Đỏ, cam, vàng",
+     "sai": [
+      "Lam, lục, tím",
+      "Đỏ, lam, vàng",
+      "Cam, lục, tím"
+     ],
+     "giai": "Ba màu này gợi lửa và nắng.",
+     "goi_y": "Nghĩ tới màu của lửa."
+    },
+    {
+     "k": "mc",
+     "hoi": "Vẽ áp phích \"Bảo vệ biển\", nhóm màu chính nào phù hợp?",
+     "dung": "Màu lạnh",
+     "sai": [
+      "Màu nóng",
+      "Chỉ màu đen",
+      "Không cần chọn"
+     ],
+     "giai": "Lam và lục gợi nước, sự trong lành.",
+     "goi_y": "Biển gợi cảm giác gì, màu gì?"
+    }
+   ]
+  },
+  {
+   "ten": "Cặp màu bổ túc",
+   "ten_ngan": "Bổ túc",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Dùng cặp bổ túc để tạo điểm nhấn",
+   "khoi_dong": "Quả cà chua đỏ đặt trên đĩa nào thì nổi nhất: cam, vàng hay lục?",
+   "dinh_nghia": [
+    {
+     "ten": "Màu bổ túc",
+     "html": "Hai màu nằm <b>đối diện nhau</b> trên vòng màu."
+    },
+    {
+     "ten": "Điểm nhấn",
+     "html": "Chỗ mắt <b>nhìn vào đầu tiên</b>. Thường nhỏ và tương phản mạnh."
+    }
+   ],
+   "y": [
+    "Đỏ – lục, vàng – tím, lam – cam.",
+    "Đặt cạnh nhau thì cả hai trông rực hơn.",
+    "Dùng một màu nhiều, một màu ít để không chói."
+   ],
+   "nhan_manh": "Đối diện trên vòng màu → nổi bật khi đặt cạnh nhau",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bo_tuc.png",
+    "mo_ta": "Ba cặp màu bổ túc: đỏ và lục, vàng và tím, lam và cam"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: sửa một tấm thẻ khó đọc",
+    "de": "Chữ và nền phải khác nhau đủ rõ.",
+    "cot": [
+     "Nền",
+     "Chữ",
+     "Nhận xét"
+    ],
+    "dong": [
+     [
+      "Vàng",
+      "Cam",
+      "Gần nhau trên vòng màu, khó đọc"
+     ],
+     [
+      "Tím đậm",
+      "Vàng",
+      "Bổ túc, đậm nhạt rõ, dễ đọc"
+     ],
+     [
+      "Đỏ",
+      "Lục, cùng độ đậm",
+      "Bổ túc nhưng chói mắt"
+     ]
+    ],
+    "ket_luan": "Cần khác màu và khác cả đậm nhạt"
+   },
+   "loi_hay_gap": [
+    "Dùng đỏ và lục với lượng bằng nhau, cùng độ đậm. Mắt bị mỏi.",
+    "Chỉ dựa vào đỏ và lục để phân biệt. Một số người khó phân biệt hai màu này, nên thêm chữ hoặc hình."
+   ],
+   "tom_tat": "Màu bổ túc đối diện nhau, dùng để tạo điểm nhấn",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Màu bổ túc của lam là màu nào?",
+     "dung": "Cam",
+     "sai": [
+      "Lục",
+      "Tím",
+      "Vàng"
+     ],
+     "giai": "Cam nằm đối diện lam trên vòng màu.",
+     "goi_y": "Tìm màu ở phía đối diện của vòng màu."
+    },
+    {
+     "k": "mc",
+     "hoi": "Muốn một bông hoa đỏ nổi bật, nên chọn nền nào?",
+     "dung": "Lục",
+     "sai": [
+      "Cam",
+      "Hồng đậm",
+      "Đỏ nhạt"
+     ],
+     "giai": "Lục là màu bổ túc của đỏ.",
+     "goi_y": "Nền phải khác hoa nhiều nhất."
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Pha màu và tô vào ô. Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Màu thực tế có thể lệch một chút tùy loại màu vẽ.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Hai màu",
+     "Được màu",
+     "Thêm chút nữa để non hoặc sáng hơn"
+    ],
+    "hang": [
+     [
+      "Đỏ + vàng (mẫu)",
+      "Cam",
+      "Thêm vàng"
+     ],
+     [
+      "Vàng + lam",
+      "",
+      ""
+     ],
+     [
+      "Đỏ + lam",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Đỏ + vàng (mẫu)",
+      "Cam",
+      "Thêm vàng"
+     ],
+     [
+      "Vàng + lam",
+      "Lục",
+      "Thêm vàng"
+     ],
+     [
+      "Đỏ + lam",
+      "Tím",
+      "Thêm chút trắng"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Tô vòng sáu màu. Khoanh nhóm nóng, nối ba cặp bổ túc.",
+   "ma": [
+    "K2",
+    "K3"
+   ],
+   "dong": 6,
+   "dap_an": "Nóng: đỏ, cam, vàng. Bổ túc: đỏ – lục, vàng – tím, lam – cam."
+  },
+  {
+   "cau": "Chọn màu cho thẻ \"Giữ yên lặng\" ở thư viện. Ghi màu chính, màu nhấn, lý do.",
+   "ma": [
+    "U2",
+    "D2"
+   ],
+   "dong": 3,
+   "dap_an": "Ví dụ: nền lam nhạt gợi yên tĩnh, biểu tượng cam nhỏ làm điểm nhấn, chữ lam đậm dễ đọc.",
+   "phan": "Phần B. Vận dụng",
+   "goi_y": "Thư viện cần cảm giác gì?"
+  },
+  {
+   "cau": "Vẽ một hình tròn cùng màu trên hai nền khác nhau. Hỏi 3 bạn: hình nào trông rực hơn?",
+   "ma": [
+    "U1",
+    "D2"
+   ],
+   "dong": 2,
+   "dap_an": "Thường nhiều bạn chọn nền bổ túc. Chấp nhận kết quả khác nếu có ghi số liệu.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Giữ hình tròn cùng màu, cùng cỡ.",
+    "Ghi câu trả lời của từng bạn.",
+    "Viết kết luận của bạn."
+   ],
+   "bang": {
+    "dau": [
+     "Nền",
+     "Số bạn chọn"
+    ],
+    "hang": [
+     [
+      "Nền gần màu",
+      ""
+     ],
+     [
+      "Nền bổ túc",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Nền gần màu",
+      ""
+     ],
+     [
+      "Nền bổ túc",
+      ""
+     ]
+    ]
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Màu nào KHÔNG phải màu cơ bản?",
+   "dung": "Lục",
+   "sai": [
+    "Đỏ",
+    "Vàng",
+    "Lam"
+   ],
+   "giai": "Lục pha từ vàng và lam."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Cam được pha từ hai màu nào?",
+   "dung": "Đỏ và vàng",
+   "sai": [
+    "Đỏ và lam",
+    "Vàng và lam",
+    "Tím và lục"
+   ],
+   "giai": "Đỏ + vàng = cam."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Màu nào là màu nóng?",
+   "dung": "Cam",
+   "sai": [
+    "Lam",
+    "Lục",
+    "Tím"
+   ],
+   "giai": "Cam gợi lửa và nắng."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Màu bổ túc của đỏ là màu nào?",
+   "dung": "Lục",
+   "sai": [
+    "Cam",
+    "Vàng",
+    "Tím"
+   ],
+   "giai": "Đối diện đỏ trên vòng màu."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Lam và lục thuộc nhóm nào?",
+   "dung": "Màu lạnh",
+   "sai": [
+    "Màu nóng",
+    "Màu cơ bản",
+    "Màu thứ cấp"
+   ],
+   "giai": "Hai màu gợi nước và cây."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Bạn pha được lục quá đậm. Làm sao cho non hơn?",
+   "dung": "Thêm vàng",
+   "sai": [
+    "Thêm lam",
+    "Thêm đen",
+    "Thêm đỏ"
+   ],
+   "giai": "Vàng làm lục sáng lên."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Hình tròn cam nổi nhất trên nền nào?",
+   "dung": "Lam",
+   "sai": [
+    "Đỏ",
+    "Vàng",
+    "Cam nhạt"
+   ],
+   "giai": "Lam là màu bổ túc của cam."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2"
+   ],
+   "hoi": "Thiệp chúc ông bà khỏe mạnh, ấm áp. Nhóm màu chính nào hợp?",
+   "dung": "Màu nóng",
+   "sai": [
+    "Màu lạnh",
+    "Chỉ xám",
+    "Chỉ đen"
+   ],
+   "giai": "Màu nóng gợi sự ấm áp."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1",
+    "D2"
+   ],
+   "hoi": "Biển hiệu nền đỏ, chữ lục cùng độ đậm bị chê chói. Sửa thế nào?",
+   "dung": "Đổi chữ thành trắng hoặc vàng nhạt",
+   "sai": [
+    "Thêm viền tím đậm",
+    "Phóng to chữ",
+    "Tô nền đỏ đậm hơn một chút"
+   ],
+   "giai": "Tăng khác biệt đậm nhạt giúp chữ rõ."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K3",
+    "U1"
+   ],
+   "hoi": "Vì sao thủ môn thường mặc áo khác hẳn màu cỏ?",
+   "dung": "Để đồng đội dễ nhìn thấy",
+   "sai": [
+    "Để chạy nhanh hơn",
+    "Vì màu cỏ là màu nóng",
+    "Để áo đỡ bẩn"
+   ],
+   "giai": "Tương phản giúp nhận ra nhanh."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2"
+   ],
+   "hoi": "Bạn thiết kế thẻ nhắc \"Uống đủ nước\". Phương án nào có lý do tốt nhất?",
+   "dung": "Nền lam gợi nước, giọt cam nhỏ làm điểm nhấn",
+   "sai": [
+    "Dùng sáu màu cho vui mắt",
+    "Nền trắng, chữ vàng cho sáng",
+    "Nền đỏ vì đỏ đẹp"
+   ],
+   "giai": "Màu gắn với nội dung và có điểm nhấn."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Chỉ còn lọ đỏ và lam. Bạn KHÔNG pha được màu nào?",
+   "dung": "Lục",
+   "sai": [
+    "Tím",
+    "Tím đỏ",
+    "Tím xanh"
+   ],
+   "giai": "Lục cần có vàng."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2",
+    "U2"
+   ],
+   "hoi": "Lớp có bạn khó phân biệt đỏ và lục. Biển \"Được vào\" và \"Không vào\" nên làm thế nào?",
+   "dung": "Dùng màu kèm chữ và hình dấu tích, dấu gạch chéo",
+   "sai": [
+    "Chỉ dùng đỏ và lục, tô thật đậm",
+    "Dùng hai sắc đỏ đậm nhạt khác nhau",
+    "Dùng hai sắc lục và bỏ chữ cho gọn"
+   ],
+   "giai": "Không dựa vào riêng màu sắc để truyền tin."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Mắt bạn nhìn vào đâu trước?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bo_tuc.png",
+    "mo_ta": "Ba cặp màu bổ túc: đỏ và lục, vàng và tím, lam và cam"
+   },
+   "hoi": "Chỉ có ba lọ màu đỏ, vàng, lam. Bạn vẽ được cái lá màu lục không?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Vì sao hình tròn nổi lên?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Ba phép pha cần nhớ",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/pha_mau.png",
+    "mo_ta": "Ba phép pha: đỏ và vàng ra cam, vàng và lam ra lục, đỏ và lam ra tím"
+   },
+   "the": [
+    {
+     "ten": "Màu cơ bản",
+     "noi": "Đỏ, vàng, lam. Trong màu vẽ, không pha được chúng từ màu khác."
+    },
+    {
+     "ten": "Màu thứ cấp",
+     "noi": "Cam, lục, tím. Mỗi màu pha từ hai màu cơ bản."
+    }
+   ],
+   "chot": "Đỏ, vàng, lam pha ra cam, lục, tím",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Trộn cả ba màu cơ bản để có màu rực. Kết quả thường là nâu xám."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Đổi tỉ lệ khi pha",
+   "cot": [
+    "Lấy",
+    "Nhiều hơn",
+    "Được màu"
+   ],
+   "dong": [
+    [
+     "Vàng và lam",
+     "Vàng",
+     "Lục non, như lá mới"
+    ],
+    [
+     "Vàng và lam",
+     "Lam",
+     "Lục đậm, như lá già"
+    ],
+    [
+     "Đỏ và vàng",
+     "Vàng",
+     "Cam sáng"
+    ],
+    [
+     "Đỏ và vàng",
+     "Đỏ",
+     "Cam đậm"
+    ]
+   ],
+   "nhan_manh": [
+    3
+   ],
+   "chot": "Thêm từng chút màu đậm vào màu nhạt",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Cùng hai màu, đổi lượng thì được sắc khác."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Màu nào pha được?",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Sáu màu trên một vòng tròn",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/vong_mau.png",
+    "mo_ta": "Vòng sáu màu: đỏ, cam, vàng, lục, lam, tím; ba màu cơ bản nối thành tam giác"
+   },
+   "the": [
+    {
+     "ten": "Màu nóng",
+     "noi": "Đỏ, cam, vàng: gợi lửa, nắng, sôi nổi, ấm áp."
+    },
+    {
+     "ten": "Màu lạnh",
+     "noi": "Lục, lam, tím: gợi nước, cây, mát mẻ, yên tĩnh."
+    }
+   ],
+   "chot": "Nóng gợi sôi nổi, lạnh gợi yên tĩnh",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nghĩ màu lạnh thì buồn, màu nóng thì vui. Còn tùy hình và cách phối."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Chọn màu theo cảm giác",
+   "cot": [
+    "Đề tài",
+    "Cảm giác",
+    "Nhóm màu chính"
+   ],
+   "dong": [
+    [
+     "Lễ hội đầu xuân",
+     "Rộn ràng",
+     "Nóng: đỏ, cam, vàng"
+    ],
+    [
+     "Buổi sớm bên hồ",
+     "Yên tĩnh",
+     "Lạnh: lam, lục"
+    ],
+    [
+     "Bếp lửa chiều đông",
+     "Ấm áp",
+     "Nóng, thêm chút lam ở cửa sổ"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Một chút màu nhóm kia làm nhóm chính rõ hơn",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Mỗi đề tài có một nhóm màu chính."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Màu nào nổi trên màu nào?",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Màu nào nóng?",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Ba cặp đối diện nhau",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bo_tuc.png",
+    "mo_ta": "Ba cặp màu bổ túc: đỏ và lục, vàng và tím, lam và cam"
+   },
+   "the": [
+    {
+     "ten": "Màu bổ túc",
+     "noi": "Hai màu nằm đối diện nhau trên vòng màu."
+    },
+    {
+     "ten": "Điểm nhấn",
+     "noi": "Chỗ mắt nhìn vào đầu tiên. Thường nhỏ và tương phản mạnh."
+    }
+   ],
+   "chot": "Màu bổ túc đối diện nhau, dùng để tạo điểm nhấn",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Dùng đỏ và lục với lượng bằng nhau, cùng độ đậm. Mắt bị mỏi."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Sửa một tấm thẻ khó đọc",
+   "cot": [
+    "Nền",
+    "Chữ",
+    "Nhận xét"
+   ],
+   "dong": [
+    [
+     "Vàng",
+     "Cam",
+     "Gần nhau trên vòng màu, khó đọc"
+    ],
+    [
+     "Tím đậm",
+     "Vàng",
+     "Bổ túc, đậm nhạt rõ, dễ đọc"
+    ],
+    [
+     "Đỏ",
+     "Lục, cùng độ đậm",
+     "Bổ túc nhưng chói mắt"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Cần khác màu và khác cả đậm nhạt",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Chữ và nền phải khác nhau đủ rõ."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Hai cách nói về màu đã chọn",
+   "hai": [
+    {
+     "ten": "Có lý do",
+     "noi": [
+      "• Nền lam gợi nước",
+      "• Giọt cam nhỏ để mắt nhìn vào",
+      "• Chữ trắng, đọc được từ xa"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Chưa có lý do",
+     "noi": [
+      "• “Vì em thích màu đó”",
+      "• “Cho nó đẹp”",
+      "• Thiếu: người xem thấy gì trước?"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Nối màu với cảm giác và điểm nhấn",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Đối diện trên vòng màu",
+   "cau": 4
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người pha",
+     "noi": "Pha màu, ghi tỉ lệ đã dùng."
+    },
+    {
+     "ten": "Bạn 2: Người phối",
+     "noi": "Chọn màu chính và màu nhấn."
+    },
+    {
+     "ten": "Bạn 3: Người xem",
+     "noi": "Đứng xa ba mét, nói nhìn thấy gì trước."
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Tấm thẻ biết nói",
+   "buoc": [
+    {
+     "ten": "Chọn thông điệp ngắn, không quá 6 chữ."
+    },
+    {
+     "ten": "Chọn cảm giác, màu chính và màu nhấn."
+    },
+    {
+     "ten": "Vẽ thử một bản nhỏ, rồi làm bản cỡ A5."
+    },
+    {
+     "ten": "Viết 3 câu giải thích lựa chọn màu."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Lớp cần một tấm thẻ nhắc một việc tốt: tắt đèn, uống đủ nước, giữ yên lặng. Người đi ngang chỉ nhìn ba giây."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Đỏ, vàng, lam pha ra cam, lục, tím",
+    "Nóng gợi sôi nổi, lạnh gợi yên tĩnh",
+    "Màu bổ túc đối diện nhau, dùng để tạo điểm nhấn"
+   ],
+   "chot": "Chọn cảm giác trước, chọn màu sau",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Màu nào nổi trên màu nào?",
+   "loi": "Áo phao thường có màu cam. Vì sao không phải màu lam? Câu trả lời nằm trên một vòng tròn có sáu màu.",
+   "y": [
+    "Mĩ thuật 6"
+   ]
+  },
+  {
+   "tieu_de": "Ba màu ban đầu",
+   "loi": "Hãy bắt đầu từ ba lọ màu. Đỏ, vàng, lam là ba màu cơ bản của màu vẽ. Đỏ với vàng ra cam. Vàng với lam ra lục. Đỏ với lam ra tím. Chỉ ba lọ màu, bạn đã có sáu màu.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/pha_mau.png",
+    "mo_ta": "Ba phép pha: đỏ và vàng ra cam, vàng và lam ra lục, đỏ và lam ra tím"
+   }
+  },
+  {
+   "tieu_de": "Đổi lượng, đổi sắc",
+   "loi": "Cùng là vàng và lam, nhiều vàng thì được lục non, nhiều lam thì được lục đậm. Hãy thêm từng chút màu đậm vào màu nhạt, rồi dừng lại nhìn.",
+   "bang": {
+    "cot": [
+     "Lấy",
+     "Nhiều hơn",
+     "Được màu"
+    ],
+    "dong": [
+     [
+      "Vàng và lam",
+      "Vàng",
+      "Lục non, như lá mới"
+     ],
+     [
+      "Vàng và lam",
+      "Lam",
+      "Lục đậm, như lá già"
+     ],
+     [
+      "Đỏ và vàng",
+      "Vàng",
+      "Cam sáng"
+     ],
+     [
+      "Đỏ và vàng",
+      "Đỏ",
+      "Cam đậm"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Xếp thành vòng",
+   "loi": "Xếp sáu màu thành vòng tròn, màu pha nằm giữa hai màu tạo ra nó. Đỏ, cam, vàng là nhóm màu nóng. Lục, lam, tím là nhóm màu lạnh.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/vong_mau.png",
+    "mo_ta": "Vòng sáu màu: đỏ, cam, vàng, lục, lam, tím; ba màu cơ bản nối thành tam giác"
+   }
+  },
+  {
+   "tieu_de": "Chọn cảm giác trước",
+   "loi": "Lễ hội rộn ràng thì hợp màu nóng. Buổi sớm bên hồ thì hợp màu lạnh. Một chút màu của nhóm kia sẽ làm nhóm chính rõ hơn.",
+   "bang": {
+    "cot": [
+     "Đề tài",
+     "Cảm giác",
+     "Nhóm màu chính"
+    ],
+    "dong": [
+     [
+      "Lễ hội đầu xuân",
+      "Rộn ràng",
+      "Nóng: đỏ, cam, vàng"
+     ],
+     [
+      "Buổi sớm bên hồ",
+      "Yên tĩnh",
+      "Lạnh: lam, lục"
+     ],
+     [
+      "Bếp lửa chiều đông",
+      "Ấm áp",
+      "Nóng, thêm chút lam ở cửa sổ"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Bây giờ hãy nhớ lại vòng màu. Màu nào nằm đối diện với lam? Tạm dừng để tìm nhé.",
+   "thu": "Màu nào đối diện với lam trên vòng màu?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Cặp màu bổ túc",
+   "loi": "Đó là cam. Hai màu đối diện nhau gọi là màu bổ túc. Đặt cạnh nhau, cả hai đều nổi lên. Vì vậy áo phao màu cam rất dễ thấy trên mặt nước.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bo_tuc.png",
+    "mo_ta": "Ba cặp màu bổ túc: đỏ và lục, vàng và tím, lam và cam"
+   }
+  },
+  {
+   "tieu_de": "Đừng để chói mắt",
+   "loi": "Bổ túc chưa chắc đã dễ đọc. Đỏ và lục cùng độ đậm thì chói. Vàng trên nền tím đậm thì rõ, vì vừa khác màu, vừa khác đậm nhạt. Hãy thử đứng xa ba mét để xem có đọc được không.",
+   "bang": {
+    "cot": [
+     "Nền",
+     "Chữ",
+     "Nhận xét"
+    ],
+    "dong": [
+     [
+      "Vàng",
+      "Cam",
+      "Gần nhau trên vòng màu, khó đọc"
+     ],
+     [
+      "Tím đậm",
+      "Vàng",
+      "Bổ túc, đậm nhạt rõ, dễ đọc"
+     ],
+     [
+      "Đỏ",
+      "Lục, cùng độ đậm",
+      "Bổ túc nhưng chói mắt"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Nói lý do của mình",
+   "loi": "Chọn màu xong, bạn cần nói được vì sao. Khi giới thiệu sản phẩm, đừng chỉ nói vì em thích. Hãy nói màu này gợi điều gì, và người xem sẽ nhìn vào đâu trước.",
+   "so_sanh": [
+    {
+     "ten": "Có lý do",
+     "y": [
+      "Nền lam gợi nước",
+      "Giọt cam nhỏ để mắt nhìn vào",
+      "Chữ trắng, đọc được từ xa"
+     ]
+    },
+    {
+     "ten": "Chưa có lý do",
+     "y": [
+      "“Vì em thích màu đó”",
+      "“Cho nó đẹp”",
+      "Thiếu: người xem thấy gì trước?"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Hôm nay, trên đường về, hãy nhìn các biển hiệu. Bạn thấy tấm nào trước tiên, và nó dùng cặp màu nào? Biết đâu bạn sẽ có ý tưởng cho tấm thẻ của mình.",
+   "buoc": [
+    "Đỏ, vàng, lam pha ra cam, lục, tím",
+    "Nóng: sôi nổi. Lạnh: yên tĩnh",
+    "Đối diện nhau thì nổi bật"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Ba màu cơ bản của màu vẽ là gì?",
+   "dung": "Đỏ, vàng, lam",
+   "sai": [
+    "Cam, lục, tím",
+    "Đen, trắng, xám",
+    "Đỏ, lục, tím"
+   ],
+   "giai": "Ba màu này không pha được từ màu khác."
+  },
+  {
+   "k": "mc",
+   "hoi": "Đỏ pha với lam được màu gì?",
+   "dung": "Tím",
+   "sai": [
+    "Cam",
+    "Lục",
+    "Nâu"
+   ],
+   "giai": "Đỏ + lam = tím."
+  },
+  {
+   "k": "mc",
+   "hoi": "Màu nào nằm giữa đỏ và vàng trên vòng màu?",
+   "dung": "Cam",
+   "sai": [
+    "Tím",
+    "Lục",
+    "Lam"
+   ],
+   "giai": "Cam pha từ hai màu ấy."
+  },
+  {
+   "k": "mc",
+   "hoi": "Cặp nào là màu bổ túc?",
+   "dung": "Vàng – tím",
+   "sai": [
+    "Vàng – cam",
+    "Lam – lục",
+    "Đỏ – cam"
+   ],
+   "giai": "Vàng và tím đối diện nhau."
+  },
+  {
+   "k": "mc",
+   "hoi": "Trộn cả đỏ, vàng, lam với lượng gần bằng nhau thường được màu gì?",
+   "dung": "Nâu xám",
+   "sai": [
+    "Trắng",
+    "Vàng tươi",
+    "Lục non"
+   ],
+   "giai": "Ba màu cơ bản làm nhau bớt rực."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bức tranh toàn lam và lục, thêm một chiếc thuyền cam nhỏ. Chiếc thuyền có vai trò gì?",
+   "dung": "Điểm nhấn",
+   "sai": [
+    "Nền tranh",
+    "Khung tranh",
+    "Bóng đổ"
+   ],
+   "giai": "Cam bổ túc với lam, lại nhỏ nên nổi bật."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vì sao áo phao thường có màu cam?",
+   "dung": "Tương phản mạnh với màu nước",
+   "sai": [
+    "Vải cam rẻ hơn",
+    "Cam là màu lạnh",
+    "Cam giống màu nước"
+   ],
+   "giai": "Dễ nhìn thấy trên nền lam."
+  },
+  {
+   "k": "mc",
+   "hoi": "Chữ vàng trên nền trắng khó đọc vì sao?",
+   "dung": "Độ đậm nhạt gần bằng nhau",
+   "sai": [
+    "Vàng là màu lạnh",
+    "Trắng là màu bổ túc của vàng",
+    "Chữ quá đẹp"
+   ],
+   "giai": "Cả hai đều rất sáng."
+  },
+  {
+   "k": "mc",
+   "hoi": "Nhóm nào gồm toàn màu lạnh?",
+   "dung": "Lam, lục, tím",
+   "sai": [
+    "Đỏ, vàng, cam",
+    "Vàng, lam, cam",
+    "Đỏ, tím, cam"
+   ],
+   "giai": "Gợi nước và cây."
+  },
+  {
+   "k": "mc",
+   "hoi": "Muốn màu cam đậm hơn, nghiêng về đỏ, ta làm gì?",
+   "dung": "Thêm đỏ",
+   "sai": [
+    "Thêm vàng",
+    "Thêm trắng",
+    "Thêm lam"
+   ],
+   "giai": "Tăng lượng đỏ."
+  },
+  {
+   "k": "ma",
+   "hoi": "Màu nào là màu thứ cấp?",
+   "dung": [
+    "Cam",
+    "Tím"
+   ],
+   "sai": [
+    "Đỏ",
+    "Vàng"
+   ],
+   "giai": "Cam và tím pha từ hai màu cơ bản."
+  },
+  {
+   "k": "ma",
+   "hoi": "Cách nào giúp chữ trên áp phích dễ đọc từ xa?",
+   "dung": [
+    "Chữ đậm trên nền nhạt",
+    "Dùng ít màu"
+   ],
+   "sai": [
+    "Chữ và nền cùng độ đậm",
+    "Mỗi chữ một màu"
+   ],
+   "giai": "Khác đậm nhạt và ít màu thì rõ."
+  },
+  {
+   "k": "ma",
+   "hoi": "Cặp nào nằm đối diện nhau trên vòng màu?",
+   "dung": [
+    "Đỏ – lục",
+    "Lam – cam"
+   ],
+   "sai": [
+    "Đỏ – cam",
+    "Lục – lam"
+   ],
+   "giai": "Hai cặp sau nằm cạnh nhau."
+  },
+  {
+   "k": "ma",
+   "hoi": "Khi pha màu, việc nào nên làm?",
+   "dung": [
+    "Rửa cọ trước khi đổi màu",
+    "Thêm từng chút màu đậm vào màu nhạt"
+   ],
+   "sai": [
+    "Trộn hết các màu cho nhanh",
+    "Đổ màu nhạt vào nhiều màu đậm"
+   ],
+   "giai": "Làm vậy màu trong và dễ kiểm soát."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước phối màu cho tấm thẻ.",
+   "buoc": [
+    "Chọn cảm giác muốn gợi",
+    "Chọn màu chính",
+    "Chọn màu điểm nhấn",
+    "Thử trên giấy nháp",
+    "Tô thật"
+   ],
+   "giai": "Cảm giác có trước, màu có sau."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp theo thứ tự trên vòng màu, bắt đầu từ đỏ.",
+   "buoc": [
+    "Đỏ",
+    "Cam",
+    "Vàng",
+    "Lục",
+    "Lam",
+    "Tím"
+   ],
+   "giai": "Giống thứ tự màu cầu vồng."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Đỏ và vàng pha ra {0}, vàng và lam pha ra {1}.",
+   "o": [
+    [
+     "cam",
+     "tím",
+     "nâu"
+    ],
+    [
+     "lục",
+     "cam",
+     "tím"
+    ]
+   ],
+   "giai": "Mỗi màu thứ cấp nằm giữa hai màu tạo ra nó."
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành câu.",
+   "mau": "Màu bổ túc của vàng là {0}, của đỏ là {1}.",
+   "o": [
+    [
+     "tím",
+     "lam",
+     "cam"
+    ],
+    [
+     "lục",
+     "tím",
+     "cam"
+    ]
+   ],
+   "giai": "Tìm màu đối diện trên vòng màu."
+  },
+  {
+   "k": "ds",
+   "hoi": "Màu lạnh luôn làm bức tranh buồn.",
+   "dung": false,
+   "giai": "Còn tùy hình ảnh và cách phối."
+  },
+  {
+   "k": "ds",
+   "hoi": "Dùng màu bổ túc với lượng khác nhau giúp tạo điểm nhấn.",
+   "dung": true,
+   "giai": "Một màu nhiều làm nền, một màu ít làm điểm nhấn."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/bo_tuc.png",
+   "mo_ta": "Ba cặp màu bổ túc: đỏ và lục, vàng và tím, lam và cam"
+  },
+  "the": [
+   {
+    "ten": "Pha màu",
+    "noi": "Pha ba màu từ ba màu cơ bản"
+   },
+   {
+    "ten": "Bổ túc",
+    "noi": "Dùng cặp bổ túc để tạo điểm nhấn"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Màu nước hoặc màu sáp: đỏ, vàng, lam. Cọ, ly nước, giấy lau.",
+  "Ba tấm áp phích có điểm nhấn rõ.",
+  "Giấy trắng cỡ nhỏ cho bản thử màu."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng vòng màu in sẵn, chọn trong hai phương án màu."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Phối cùng một thẻ theo hai cảm giác khác nhau."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Tấm thẻ biết nói",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Lớp cần một tấm thẻ nhắc một việc tốt: tắt đèn, uống đủ nước, giữ yên lặng. Người đi ngang chỉ nhìn ba giây.",
+  "nhiem_vu": [
+   "Chọn thông điệp ngắn, không quá 6 chữ.",
+   "Chọn cảm giác, màu chính và màu nhấn.",
+   "Vẽ thử một bản nhỏ, rồi làm bản cỡ A5.",
+   "Viết 3 câu giải thích lựa chọn màu."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Màu có chủ đích",
+    "ma": [
+     "K2",
+     "K3",
+     "D2"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Có màu chính và màu nhấn rõ, hợp với thông điệp."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Có màu chính nhưng điểm nhấn chưa rõ."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Dùng màu ngẫu nhiên."
+     }
+    ]
+   },
+   {
+    "ten": "Lời giải thích",
+    "ma": [
+     "U1",
+     "U2"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Nói được cảm giác và thứ người xem thấy trước."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Có nêu cảm giác, chưa nói điểm nhấn."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Chỉ nói vì thích."
+     }
+    ]
+   },
+   {
+    "ten": "Thực hiện",
+    "ma": [
+     "D1"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Màu pha đều, chữ đọc được từ ba mét."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Màu chưa đều hoặc chữ hơi khó đọc."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không đọc được thông điệp."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Thử hai phương án màu trên giấy nháp.",
+   "Nhờ một bạn nhìn ba giây rồi kể lại."
+  ],
+  "tu_kiem": [
+   "Không quá ba màu chính.",
+   "Chữ và nền khác đậm nhạt.",
+   "Không chỉ dựa vào đỏ và lục để phân biệt."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Dùng một cặp màu có sẵn trên vòng màu."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Pha màu riêng cho thẻ của bạn."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "Làm hai bản với hai cảm giác khác nhau."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Ý tưởng",
+   "cau": [
+    "Thông điệp:",
+    "Cảm giác tôi muốn gợi:",
+    "Màu chính, màu nhấn:"
+   ],
+   "dong": 1
+  },
+  {
+   "ten": "Bản thử và bản thật",
+   "cau": [
+    "Dán hoặc vẽ:"
+   ],
+   "dong": 10
+  },
+  {
+   "ten": "Giải thích",
+   "cau": [
+    "Người xem thấy gì trước, vì sao:",
+    "Tôi đã sửa điều gì sau khi thử:"
+   ],
+   "dong": 3
+  }
+ ],
+ "so_tay": {
+  "ten": "Tấm thẻ \"Tắt đèn khi ra về\"",
+  "gioi_thieu": "Ta làm một tấm thẻ dán cạnh công tắc, từng bước một.",
+  "phan": [
+   {
+    "ten": "Chọn cảm giác",
+    "y": [
+     "Người đi ngang cần chú ý ngay"
+    ],
+    "ket_qua": "Cảm giác nhắc nhở, vui vẻ.",
+    "cua_ban": "Thẻ của bạn cần cảm giác gì?"
+   },
+   {
+    "ten": "Chọn màu",
+    "y": [
+     "Nền tím đậm như buổi tối"
+    ],
+    "ket_qua": "Bóng đèn vàng làm điểm nhấn, vì vàng bổ túc với tím.",
+    "cua_ban": "Màu nhấn của bạn là gì?"
+   },
+   {
+    "ten": "Thử nhỏ",
+    "y": [
+     "Vẽ cỡ bàn tay, nhìn từ xa"
+    ],
+    "ket_qua": "Chữ lam trên nền tím khó đọc, đổi thành trắng.",
+    "cua_ban": "Đứng xa ba mét, bạn đọc được không?"
+   },
+   {
+    "ten": "Viết lý do",
+    "y": [
+     "Ba câu: cảm giác, điểm nhấn, dễ đọc"
+    ],
+    "ket_qua": "Nền tím gợi trời tối. Bóng đèn vàng làm mắt nhìn vào đầu tiên. Chữ trắng đọc được từ xa.",
+    "cua_ban": "Viết ba câu của bạn."
+   }
+  ]
+ }
+}

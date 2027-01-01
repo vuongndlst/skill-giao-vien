@@ -42,19 +42,28 @@ hop.addEventListener("click", () => hop.close());
 
 /* câu yêu cầu theo lựa chọn */
 const f = $("#lap"); if (luu.lap) for (const [k, v] of Object.entries(luu.lap)) { const o = f.elements[k]; if (!o) continue; if (o instanceof RadioNodeList) { if ([...o].some((x) => x.value === v)) o.value = v; } else if (o.type === "checkbox") o.checked = !!v; else o.value = v; }
+const MON = JSON.parse($("#ds_mon").textContent);
+$$("[data-mon]").forEach((n) => n.addEventListener("click", () => {
+  const m = MON[n.dataset.mon]; f.elements.mon.value = m.mon; f.elements.bai.value = m.ten; f.elements.hinh.value = m.hinh; f.elements.rieng.value = m.cau; viet();
+}));
 const DUOI = { bao: { tuan: ["Tuần hoặc bài", "tuần 22"], chuong: ["Tên chương", "Trao đổi chất ở thực vật"], khoa: ["Tên khóa, số tuần", "cả học kì 2, 17 tuần"] } };
 const viet = () => {
   const g = (k) => f.elements[k].value.trim(), d = [], doan = (t, mau) => ({ t, mau }), bao = g("bao"), [nh, vd] = DUOI.bao[bao];
   $("#nhan_bai").textContent = nh; f.elements.bai.placeholder = vd;
   const bai = doan(g("bai") || vd, 1), mon = doan(g("mon") || "Khoa học tự nhiên 7", 1), tiet = doan(g("tiet") || "2 tiết, 80 phút", 1), cv = doan(g("canvas") || "dán link khóa học", 1);
-  if (bao === "tuan") d.push(["Dùng skill dong-bo-bai-day làm trọn module ", bai, " môn ", mon, ", ", tiet, "."]);
+  if (bao === "tuan") d.push(["Dùng skill dong-bo-bai-day làm trọn module ", /^(|tuần.*|bài .*|chủ đề.*|unit.*|chương.*)$/i.test(g("bai")) ? "" : "bài ", bai, " môn ", mon, ", ", tiet, "."]);
   else d.push([`Dùng skill dong-bo-bai-day làm ${bao === "chuong" ? "trọn chương" : "trọn khóa"}: `, bai, ", môn ", mon, ", mỗi bài ", tiet, "."]);
+  $$("[data-mon]").forEach((n) => n.setAttribute("aria-pressed", MON[n.dataset.mon].mon === g("mon")));
+  const mm = MON.find((m) => m.mon === g("mon")), xm = $("#xem_mau"); xm.hidden = !mm;
+  if (mm) { const a = document.createElement("a"); a.href = `mau/${mm.a}/${mm.ma}/`; a.target = "_blank"; a.rel = "noopener"; a.textContent = `Xem bài mẫu ${mm.mon}: ${mm.ten}`; xm.replaceChildren(a); }
   d.push(["Toàn bộ tài liệu nằm trong thư mục này."]);
+  if (g("rieng")) d.push([g("rieng")]);
   if (bao !== "tuan") d.push(["Đọc hết tài liệu, lập bản đồ khóa cho tôi duyệt. Làm trọn bài đầu tiên, tôi duyệt xong thì làm lần lượt các bài còn lại."]);
   d.push([{ que: "Video: người que và bảng.", hoat: "Video: học sinh cần nhìn thấy thứ khó quan sát, nên dùng explainer-video để làm hình, giọng đọc vẫn là VieNeu.", goi: "Video: gợi ý cho tôi kiểu phù hợp với môn, tôi chọn rồi mới làm." }[g("hinh")]]);
+  if (g("slide") === "canva") d.push(["Slide: soạn thẳng trên Canva của tôi, không cần PowerPoint. Cho tôi duyệt dàn ý trước, giữ nguyên câu chữ và con số."]);
   if (g("them")) d.push(["Môn của tôi cần thêm: ", doan(g("them"), 1), ". Tìm giúp 3 skill phù hợp, nói rõ nguồn và rủi ro, chờ tôi chọn rồi mới cài."]);
   const di = []; if (f.elements.web.checked) di.push("website lên GitHub"); if (f.elements.yt.checked) di.push("video lên YouTube ở chế độ Không công khai");
-  if (f.elements.cv.checked) d.push(["Khóa Canvas: ", cv, ". Làm giống nề nếp hai tuần gần nhất của khóa."]);
+  if (f.elements.cv.checked) d.push(["Lớp học Canvas: ", cv, ". Làm giống nề nếp hai tuần gần nhất của khóa."]);
   if (di.length) d.push([`Đăng ${di.join(", ")}.`]);
   if (!f.elements.yt.checked) d.push(["Không đăng YouTube, video để trong gói Canvas."]);
   d.push([f.elements.cv.checked ? "Đưa lên Canvas ở trạng thái chưa công bố để tôi duyệt." : (di.length ? "Chưa đưa lên Canvas." : "Chỉ lưu trên máy, chưa đưa lên Canvas.")]);

@@ -1,0 +1,1946 @@
+{
+ "ma": "NHAC6",
+ "mon": "Âm nhạc",
+ "lop": "6",
+ "ten": "Trường độ nốt nhạc và nhịp",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Không ai đếm to, vì sao cả lớp vẫn vỗ tay đều theo một bài hát?",
+ "san_pham": "Cuối bài, bạn viết được một mẫu tiết tấu 4 ô nhịp và vỗ tay đúng cho cả nhóm nghe.",
+ "muc_tieu": {
+  "K": [
+   "Nêu trường độ của nốt tròn, trắng, đen, móc đơn.",
+   "Nêu ý nghĩa hai số của số chỉ nhịp 2/4, 3/4, 4/4.",
+   "Nhận ra phách mạnh, phách nhẹ trong một ô nhịp."
+  ],
+  "U": {
+   "generalization": "Âm nhạc chia thời gian thành các phách đều nhau, nên những nốt dài ngắn khác nhau vẫn khớp với nhau khi mọi người cùng giữ nhịp.",
+   "khai_niem": [
+    {
+     "ten": "Cấu trúc (Structure)",
+     "cau_hoi": "Vì sao mỗi ô nhịp phải có tổng số phách bằng nhau?"
+    },
+    {
+     "ten": "Hòa hợp (Ensemble)",
+     "cau_hoi": "Chuyện gì xảy ra khi một bạn trong nhóm vỗ nhanh dần?"
+    }
+   ]
+  },
+  "D": [
+   "Viết một mẫu tiết tấu đủ phách trong từng ô nhịp.",
+   "Vỗ tay theo mẫu tiết tấu, giữ đều phách."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Âm nhạc lớp 6",
+ "ds_lop": [
+  "6A1",
+  "6A2",
+  "6A3",
+  "6A4",
+  "6A5",
+  "6A6"
+ ],
+ "chang": [
+  {
+   "ten": "Nốt dài, nốt ngắn, ô nhịp",
+   "phut": 25,
+   "y_chinh": "Tròn 4 phách, trắng 2, đen 1, móc đơn nửa phách",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Vỗ tay truyền tin",
+     "tieu_de": "Giữ một nhịp chung",
+     "mo_ta": "Thử bằng tay trước khi học tên nốt.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Cả nhóm vỗ đều. Bạn A vỗ mỗi phách một cái. Bạn B vỗ hai phách một cái. Bạn C vỗ mỗi phách hai cái. Ba bạn có khớp nhau không?",
+     "buoc": [
+      "Bạn A vỗ đều 8 phách làm nền.",
+      "Bạn B vào, rồi bạn C vào.",
+      "Đổi vai. Ghi lại chỗ khó nhất."
+     ],
+     "phan_viec": "Mỗi bạn giữ một kiểu vỗ.",
+     "ket_qua": "Ba kiểu vỗ khớp nhau ít nhất 8 phách.",
+     "goi_y": [
+      "Ai là người giữ nền?",
+      "Bạn C chia mỗi phách làm mấy phần?"
+     ],
+     "mau_cau": [
+      "Nhóm mình khớp được khi ... . Khó nhất là ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Bạn",
+        "Vỗ thế nào",
+        "Tên nốt sẽ học"
+       ],
+       "dong": [
+        [
+         "A",
+         "Mỗi phách một cái",
+         "Nốt đen"
+        ],
+        [
+         "B",
+         "Hai phách một cái",
+         "Nốt trắng"
+        ],
+        [
+         "C",
+         "Mỗi phách hai cái",
+         "Nốt móc đơn"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Ba kiểu khác nhau vẫn khớp vì chung một phách."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Vì sao vỗ tay khớp nhau?",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Trường độ nốt nhạc và nhịp",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Giữ nhịp cùng nhau",
+   "phut": 30,
+   "y_chinh": "Phách đầu mạnh, các phách đều nhau",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Ô nhịp bị hỏng",
+     "tieu_de": "Sửa mẫu tiết tấu",
+     "mo_ta": "Cộng phách, tìm ô sai và sửa.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Một bạn viết mẫu tiết tấu nhịp 4/4. Khi vỗ, cả nhóm bị lệch ở hai chỗ.",
+     "buoc": [
+      "Cộng số phách từng ô.",
+      "Sửa ô sai bằng cách thêm hoặc bớt một nốt.",
+      "Cả nhóm vỗ lại mẫu đã sửa hai lần."
+     ],
+     "phan_viec": "Một bạn cộng, một bạn sửa, một bạn đếm nhịp.",
+     "ket_qua": "Bốn ô đủ 4 phách và vỗ được.",
+     "goi_y": [
+      "Ô nào ít hơn 4? Ô nào nhiều hơn 4?",
+      "Có thể sửa bằng nhiều cách."
+     ],
+     "mau_cau": [
+      "Ô ... có ... phách. Nhóm mình sửa bằng cách ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Ô nhịp",
+        "Tổng",
+        "Một cách sửa"
+       ],
+       "dong": [
+        [
+         "1",
+         "4",
+         "Giữ nguyên"
+        ],
+        [
+         "2",
+         "3",
+         "Thêm một nốt đen"
+        ],
+        [
+         "3",
+         "4",
+         "Giữ nguyên"
+        ],
+        [
+         "4",
+         "5",
+         "Bỏ nốt đen"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Ô 2 cũng có thể thêm hai nốt móc đơn. Vỗ thử để nghe khác nhau."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Ô nhịp",
+       "Các nốt"
+      ],
+      "dong": [
+       [
+        "1",
+        "đen, đen, trắng"
+       ],
+       [
+        "2",
+        "trắng, đen"
+       ],
+       [
+        "3",
+        "đơn, đơn, đen, trắng"
+       ],
+       [
+        "4",
+        "tròn, đen"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Mẫu tiết tấu của bạn",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn viết được một mẫu tiết tấu 4 ô nhịp và vỗ tay đúng cho cả nhóm nghe.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Tiết tấu của nhóm tôi",
+     "mo_ta": "Viết và thu âm một mẫu tiết tấu 4 ô nhịp.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Vỗ nền đều. Mời ba nhóm vào với ba kiểu vỗ.",
+   "hs": "Vỗ ba kiểu khác nhau, đổi vai, ghi chỗ khó.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Giới thiệu bốn loại nốt. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Đổi nốt, cộng phách, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Làm mẫu cộng phách một ô. Tổ chức nhóm 2.",
+   "hs": "Làm phiếu, sửa ô nhịp hỏng, vỗ lại.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Giao bài viết tiết tấu. Mở máy đếm nhịp 80.",
+   "hs": "Viết 4 ô nhịp, tập, thu âm.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Mời hai nhóm biểu diễn.",
+   "hs": "Nghe và đoán số chỉ nhịp, sửa câu đầu bài.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Nốt dài, nốt ngắn",
+   "ten_ngan": "Trường độ",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Nêu đúng số phách của bốn loại nốt",
+   "khoi_dong": "Vỗ tay đều 4 cái. Hát \"la\" kéo dài hết 4 cái vỗ. Nốt đó dài bằng mấy nốt \"la\" ngắn?",
+   "dinh_nghia": [
+    {
+     "ten": "Trường độ",
+     "html": "Độ <b>dài ngắn</b> của âm thanh."
+    },
+    {
+     "ten": "Phách",
+     "html": "Khoảng thời gian <b>đều nhau</b>, như tiếng tích tắc của đồng hồ."
+    }
+   ],
+   "y": [
+    "Trong bài này, nốt đen bằng 1 phách.",
+    "Nốt sau dài bằng một nửa nốt trước: tròn, trắng, đen, móc đơn.",
+    "Hai nốt móc đơn dài bằng một nốt đen."
+   ],
+   "nhan_manh": "Tròn 4 – Trắng 2 – Đen 1 – Móc đơn ½",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/truong_do.png",
+    "mo_ta": "So sánh trường độ: nốt tròn 4 phách, nốt trắng 2, nốt đen 1, nốt móc đơn nửa phách"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: đổi nốt này ra nốt kia",
+    "de": "Tất cả đều dài 4 phách.",
+    "cot": [
+     "Loại nốt",
+     "Mỗi nốt",
+     "Cần mấy nốt cho 4 phách"
+    ],
+    "dong": [
+     [
+      "Nốt tròn",
+      "4 phách",
+      "1 nốt"
+     ],
+     [
+      "Nốt trắng",
+      "2 phách",
+      "2 nốt"
+     ],
+     [
+      "Nốt đen",
+      "1 phách",
+      "4 nốt"
+     ],
+     [
+      "Nốt móc đơn",
+      "½ phách",
+      "8 nốt"
+     ]
+    ],
+    "ket_luan": "Nốt ngắn đi một nửa thì cần gấp đôi số nốt"
+   },
+   "loi_hay_gap": [
+    "Nghĩ nốt nào to hơn trên giấy thì hát to hơn. Hình nốt cho biết độ dài, không cho biết độ to.",
+    "Vỗ hai nốt móc đơn chậm như hai nốt đen."
+   ],
+   "tom_tat": "Tròn 4 phách, trắng 2, đen 1, móc đơn nửa phách",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Một nốt trắng dài bằng mấy nốt đen?",
+     "dung": "2",
+     "sai": [
+      "4",
+      "1",
+      "8"
+     ],
+     "giai": "Nốt trắng 2 phách, nốt đen 1 phách.",
+     "goi_y": "Nốt trắng dài mấy phách?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Mấy nốt móc đơn dài bằng một nốt trắng?",
+     "dung": "4",
+     "sai": [
+      "2",
+      "8",
+      "1"
+     ],
+     "giai": "2 phách chia cho nửa phách bằng 4.",
+     "goi_y": "Một phách có hai nốt móc đơn."
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Dài hơn hay ngắn hơn một phách?",
+     "huong_dan": "Nốt đen bằng 1 phách.",
+     "nhom": [
+      "Dài hơn 1 phách",
+      "Ngắn hơn 1 phách"
+     ],
+     "goi_y": "So với một cái vỗ tay.",
+     "muc": [
+      {
+       "cau": "Nốt trắng",
+       "nhom": "Dài hơn 1 phách",
+       "vi_sao": "Nốt trắng dài 2 phách."
+      },
+      {
+       "cau": "Nốt móc đơn",
+       "nhom": "Ngắn hơn 1 phách",
+       "vi_sao": "Nốt móc đơn dài nửa phách."
+      },
+      {
+       "cau": "Nốt tròn",
+       "nhom": "Dài hơn 1 phách",
+       "vi_sao": "Nốt tròn dài 4 phách."
+      },
+      {
+       "cau": "Nốt trắng và nốt đen nối liền",
+       "nhom": "Dài hơn 1 phách",
+       "vi_sao": "Cộng lại là 3 phách."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Số chỉ nhịp nói gì?",
+   "ten_ngan": "Số chỉ nhịp",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Đọc số chỉ nhịp, tính đủ phách",
+   "khoi_dong": "Đầu bản nhạc có hai số xếp chồng: 3 và 4. Hai số ấy cho biết điều gì?",
+   "dinh_nghia": [
+    {
+     "ten": "Số trên",
+     "html": "Mỗi ô nhịp có <b>mấy phách</b>."
+    },
+    {
+     "ten": "Số dưới",
+     "html": "Nốt nào được tính <b>một phách</b>. Số 4 là nốt đen."
+    }
+   ],
+   "y": [
+    "Ô nhịp: phần nằm giữa hai vạch nhịp.",
+    "Tổng trường độ trong mỗi ô phải bằng số trên.",
+    "2/4, 3/4, 4/4 đều lấy nốt đen làm một phách."
+   ],
+   "nhan_manh": "Tổng phách mỗi ô nhịp = số trên",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Đọc số trên: mấy phách",
+     "Đọc số dưới: nốt nào là 1 phách",
+     "Cộng trường độ trong ô",
+     "So với số trên"
+    ],
+    "mo_ta": "Đọc số trên: mấy phách → Đọc số dưới: nốt nào là 1 phách → Cộng trường độ trong ô → So với số trên"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: kiểm tra từng ô nhịp",
+    "de": "Cộng số phách rồi so với số trên.",
+    "cot": [
+     "Nhịp",
+     "Các nốt trong ô",
+     "Tổng",
+     "Kết luận"
+    ],
+    "dong": [
+     [
+      "2/4",
+      "đen, đen",
+      "1 + 1 = 2",
+      "Đủ"
+     ],
+     [
+      "3/4",
+      "trắng, đen",
+      "2 + 1 = 3",
+      "Đủ"
+     ],
+     [
+      "4/4",
+      "trắng, đen",
+      "2 + 1 = 3",
+      "Thiếu 1 phách"
+     ],
+     [
+      "4/4",
+      "trắng, đen, đơn, đơn",
+      "2 + 1 + ½ + ½ = 4",
+      "Đủ"
+     ]
+    ],
+    "ket_luan": "Thiếu hay thừa phách thì người chơi bị lệch nhau"
+   },
+   "loi_hay_gap": [
+    "Đếm số nốt thay vì cộng số phách. Ô 4/4 có thể chỉ có một nốt tròn.",
+    "Nói 3/4 là phép chia bằng 0,75. Đây là kí hiệu, không phải phép tính."
+   ],
+   "tom_tat": "Số trên cho biết số phách trong mỗi ô nhịp",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Trong nhịp 3/4, số 3 cho biết điều gì?",
+     "dung": "Mỗi ô có 3 phách",
+     "sai": [
+      "Bài có 3 câu",
+      "Có 3 người hát",
+      "Mỗi ô có đúng 3 nốt"
+     ],
+     "giai": "Số trên là số phách trong một ô.",
+     "goi_y": "Số trên nói về số phách hay số nốt?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Ô nhịp 4/4 đã có một nốt trắng. Cần thêm gì cho đủ?",
+     "dung": "Hai nốt đen",
+     "sai": [
+      "Một nốt đen",
+      "Một nốt tròn",
+      "Hai nốt trắng"
+     ],
+     "giai": "Nốt trắng 2 phách, còn thiếu 2 phách.",
+     "goi_y": "Lấy 4 trừ số phách đã có."
+    }
+   ]
+  },
+  {
+   "ten": "Phách mạnh, phách nhẹ",
+   "ten_ngan": "Phách mạnh",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Vỗ đúng phách mạnh, giữ đều",
+   "khoi_dong": "Nghe một điệu valse và một bài hành khúc. Vì sao một bài muốn xoay, một bài muốn bước?",
+   "dinh_nghia": [
+    {
+     "ten": "Phách mạnh",
+     "html": "Phách được <b>nhấn</b>, luôn là phách đầu của ô nhịp."
+    },
+    {
+     "ten": "Giữ nhịp",
+     "html": "Các phách <b>đều nhau</b> từ đầu đến cuối, không nhanh dần."
+    }
+   ],
+   "y": [
+    "2/4: mạnh – nhẹ. Hợp với bước đều.",
+    "3/4: mạnh – nhẹ – nhẹ. Hợp với valse.",
+    "4/4: mạnh – nhẹ – mạnh vừa – nhẹ."
+   ],
+   "nhan_manh": "Phách 1 luôn mạnh",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/phach.png",
+    "mo_ta": "Phách mạnh nhẹ của nhịp 2/4, 3/4 và 4/4"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: vỗ tay theo ba loại nhịp",
+    "de": "Vỗ bàn ở phách mạnh, vỗ tay ở phách nhẹ.",
+    "cot": [
+     "Nhịp",
+     "Cách đếm",
+     "Cảm giác"
+    ],
+    "dong": [
+     [
+      "2/4",
+      "MỘT hai, MỘT hai",
+      "Bước đều"
+     ],
+     [
+      "3/4",
+      "MỘT hai ba, MỘT hai ba",
+      "Đung đưa, xoay"
+     ],
+     [
+      "4/4",
+      "MỘT hai BA bốn (BA nhẹ hơn MỘT)",
+      "Vững, cân đối"
+     ]
+    ],
+    "ket_luan": "Đếm nhỏ trong đầu suốt cả bài"
+   },
+   "loi_hay_gap": [
+    "Vỗ nhanh dần khi thấy hứng. Hãy đếm đều hoặc dùng máy đếm nhịp.",
+    "Nhấn mọi phách như nhau, nghe không ra loại nhịp."
+   ],
+   "tom_tat": "Phách đầu mạnh, các phách đều nhau",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Trong nhịp 3/4, phách nào mạnh?",
+     "dung": "Phách 1",
+     "sai": [
+      "Phách 2",
+      "Phách 3",
+      "Cả ba"
+     ],
+     "giai": "Phách đầu ô nhịp luôn được nhấn.",
+     "goi_y": "Nghe chỗ bạn muốn nhấn khi đếm valse."
+    },
+    {
+     "k": "mc",
+     "hoi": "Nhóm bạn vỗ càng lúc càng nhanh. Cách nào giúp giữ đều?",
+     "dung": "Đếm thầm theo máy đếm nhịp",
+     "sai": [
+      "Vỗ to hơn",
+      "Vỗ ít phách hơn",
+      "Nhắm mắt lại"
+     ],
+     "giai": "Máy đếm nhịp phát ra các phách đều nhau.",
+     "goi_y": "Cần một thứ có tiếng đều để dựa vào."
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Cộng phách và kết luận. Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1",
+    "K2",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Cộng số phách, không đếm số nốt.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Nhịp",
+     "Các nốt",
+     "Tổng phách",
+     "Đủ chưa?"
+    ],
+    "hang": [
+     [
+      "2/4 (mẫu)",
+      "đen, đơn, đơn",
+      "1 + ½ + ½ = 2",
+      "Đủ"
+     ],
+     [
+      "3/4",
+      "đen, đen",
+      "",
+      ""
+     ],
+     [
+      "4/4",
+      "trắng, trắng",
+      "",
+      ""
+     ],
+     [
+      "3/4",
+      "trắng, đen, đơn",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "2/4 (mẫu)",
+      "đen, đơn, đơn",
+      "1 + ½ + ½ = 2",
+      "Đủ"
+     ],
+     [
+      "3/4",
+      "đen, đen",
+      "2",
+      "Thiếu 1 phách"
+     ],
+     [
+      "4/4",
+      "trắng, trắng",
+      "4",
+      "Đủ"
+     ],
+     [
+      "3/4",
+      "trắng, đen, đơn",
+      "3½",
+      "Thừa ½ phách"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Thêm nốt vào mỗi ô cho đủ. Có thể có nhiều cách.",
+   "ma": [
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Chấp nhận mọi cách có tổng đúng.",
+   "bang": {
+    "dau": [
+     "Nhịp",
+     "Đã có",
+     "Thêm"
+    ],
+    "hang": [
+     [
+      "4/4",
+      "trắng",
+      ""
+     ],
+     [
+      "3/4",
+      "đen",
+      ""
+     ],
+     [
+      "2/4",
+      "đơn, đơn",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "4/4",
+      "trắng",
+      "trắng, hoặc hai nốt đen"
+     ],
+     [
+      "3/4",
+      "đen",
+      "trắng, hoặc hai nốt đen"
+     ],
+     [
+      "2/4",
+      "đơn, đơn",
+      "đen, hoặc hai nốt móc đơn"
+     ]
+    ]
+   }
+  },
+  {
+   "cau": "Vỗ mẫu: / đen đen / đơn đơn đen / (nhịp 2/4). Đánh dấu > dưới phách mạnh. Nhóm vỗ khớp được mấy lần liền?",
+   "ma": [
+    "D2",
+    "K3"
+   ],
+   "dong": 3,
+   "dap_an": "Phách mạnh là nốt đầu mỗi ô. Mục tiêu: vỗ khớp 4 lần liền ở tốc độ 60 đến 80.",
+   "phan": "Phần B. Vận dụng"
+  },
+  {
+   "cau": "Viết hai bè tiết tấu 2 ô nhịp 4/4 khác nhau, vỗ cùng lúc. Vì sao vẫn khớp?",
+   "ma": [
+    "U1",
+    "U2",
+    "D1",
+    "D2"
+   ],
+   "dong": 5,
+   "dap_an": "Hai bè cùng có 4 phách mỗi ô và chung một phách nền nên khớp nhau.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Bè 1 dùng nốt dài.",
+    "Bè 2 dùng nốt ngắn.",
+    "Đếm chung một ô rồi bắt đầu."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Nốt trắng dài mấy phách khi nốt đen bằng 1 phách?",
+   "dung": "2",
+   "sai": [
+    "1",
+    "4",
+    "½"
+   ],
+   "giai": "Nốt trắng dài gấp đôi nốt đen."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Nốt nào dài 4 phách?",
+   "dung": "Nốt tròn",
+   "sai": [
+    "Nốt trắng",
+    "Nốt đen",
+    "Nốt móc đơn"
+   ],
+   "giai": "Nốt tròn là nốt dài nhất đã học."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Số trên trong nhịp 4/4 cho biết gì?",
+   "dung": "Mỗi ô có 4 phách",
+   "sai": [
+    "Mỗi ô có 4 nốt",
+    "Bài có 4 câu",
+    "Vỗ tay 4 lần rồi nghỉ"
+   ],
+   "giai": "Số trên là số phách."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Phách nào được nhấn trong nhịp 2/4?",
+   "dung": "Phách 1",
+   "sai": [
+    "Phách 2",
+    "Cả hai",
+    "Không phách nào"
+   ],
+   "giai": "Phách đầu luôn mạnh."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Số 4 ở dưới cho biết nốt nào là một phách?",
+   "dung": "Nốt đen",
+   "sai": [
+    "Nốt trắng",
+    "Nốt tròn",
+    "Nốt móc đơn"
+   ],
+   "giai": "Trong 2/4, 3/4, 4/4 đều như vậy."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Ô 3/4 có hai nốt móc đơn và một nốt đen. Cần thêm gì?",
+   "dung": "Một nốt đen",
+   "sai": [
+    "Một nốt trắng",
+    "Một nốt móc đơn",
+    "Không cần thêm"
+   ],
+   "giai": "½ + ½ + 1 = 2, thiếu 1 phách."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1",
+    "K1"
+   ],
+   "hoi": "Dãy nào dài đúng 4 phách?",
+   "dung": "Trắng, đơn, đơn, đen",
+   "sai": [
+    "Trắng, trắng, đen",
+    "Đen, đen, đơn, đơn",
+    "Tròn, đen"
+   ],
+   "giai": "2 + ½ + ½ + 1 = 4."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Vì sao mỗi ô nhịp phải đủ phách?",
+   "dung": "Để phách mạnh rơi đúng chỗ, mọi người khớp nhau",
+   "sai": [
+    "Để bản nhạc dài hơn và khó hát hơn",
+    "Để bản nhạc dễ in ra giấy",
+    "Để mọi người hát to hơn"
+   ],
+   "giai": "Thiếu một phách thì phách mạnh bị lệch."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2",
+    "D2"
+   ],
+   "hoi": "Một bạn vỗ nhanh dần, cả nhóm lệch. Nên làm gì trước?",
+   "dung": "Dừng lại, đếm chung rồi vỗ chậm",
+   "sai": [
+    "Tất cả vỗ nhanh theo bạn",
+    "Vỗ to để át bạn",
+    "Bỏ các nốt ngắn"
+   ],
+   "giai": "Lấy lại nhịp chung trước."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Nghe \"MẠNH nhẹ nhẹ, MẠNH nhẹ nhẹ\". Đó là nhịp nào?",
+   "dung": "3/4",
+   "sai": [
+    "2/4",
+    "4/4",
+    "1/4"
+   ],
+   "giai": "Ba phách, phách đầu mạnh."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Một đoạn nhịp 3/4 có 8 ô. Đoạn đó có bao nhiêu phách?",
+   "so": 24,
+   "giai": "3 × 8 = 24."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1",
+    "D2"
+   ],
+   "hoi": "Tốc độ 60 phách mỗi phút. Đoạn 4 ô nhịp 4/4 dài bao nhiêu giây?",
+   "so": 16,
+   "giai": "16 phách, mỗi phách 1 giây."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Ô 4/4 đã có nốt đen, móc đơn, móc đơn. Còn thiếu mấy phách?",
+   "so": 2,
+   "giai": "1 + ½ + ½ = 2, 4 − 2 = 2."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Bạn sẽ vỗ mạnh ở đâu?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/phach.png",
+    "mo_ta": "Phách mạnh nhẹ của nhịp 2/4, 3/4 và 4/4"
+   },
+   "hoi": "Vỗ tay đều 4 cái. Hát \"la\" kéo dài hết 4 cái vỗ. Nốt đó dài bằng mấy nốt \"la\" ngắn?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Phách nào bạn thấy muốn nhấn?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn loại nốt dài ngắn thế nào?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/truong_do.png",
+    "mo_ta": "So sánh trường độ: nốt tròn 4 phách, nốt trắng 2, nốt đen 1, nốt móc đơn nửa phách"
+   },
+   "the": [
+    {
+     "ten": "Trường độ",
+     "noi": "Độ dài ngắn của âm thanh."
+    },
+    {
+     "ten": "Phách",
+     "noi": "Khoảng thời gian đều nhau, như tiếng tích tắc của đồng hồ."
+    }
+   ],
+   "chot": "Tròn 4 phách, trắng 2, đen 1, móc đơn nửa phách",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nghĩ nốt nào to hơn trên giấy thì hát to hơn. Hình nốt cho biết độ dài, không cho biết độ to."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Đổi nốt này ra nốt kia",
+   "cot": [
+    "Loại nốt",
+    "Mỗi nốt",
+    "Cần mấy nốt cho 4 phách"
+   ],
+   "dong": [
+    [
+     "Nốt tròn",
+     "4 phách",
+     "1 nốt"
+    ],
+    [
+     "Nốt trắng",
+     "2 phách",
+     "2 nốt"
+    ],
+    [
+     "Nốt đen",
+     "1 phách",
+     "4 nốt"
+    ],
+    [
+     "Nốt móc đơn",
+     "½ phách",
+     "8 nốt"
+    ]
+   ],
+   "nhan_manh": [
+    3
+   ],
+   "chot": "Nốt ngắn đi một nửa thì cần gấp đôi số nốt",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Tất cả đều dài 4 phách."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Nốt trắng dài mấy phách?",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn bước kiểm tra một ô nhịp",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Đọc số trên: mấy phách",
+     "Đọc số dưới: nốt nào là 1 phách",
+     "Cộng trường độ trong ô",
+     "So với số trên"
+    ],
+    "mo_ta": "Đọc số trên: mấy phách → Đọc số dưới: nốt nào là 1 phách → Cộng trường độ trong ô → So với số trên"
+   },
+   "the": [
+    {
+     "ten": "Số trên",
+     "noi": "Mỗi ô nhịp có mấy phách."
+    },
+    {
+     "ten": "Số dưới",
+     "noi": "Nốt nào được tính một phách. Số 4 là nốt đen."
+    }
+   ],
+   "chot": "Số trên cho biết số phách trong mỗi ô nhịp",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Đếm số nốt thay vì cộng số phách. Ô 4/4 có thể chỉ có một nốt tròn."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Kiểm tra từng ô nhịp",
+   "cot": [
+    "Nhịp",
+    "Các nốt trong ô",
+    "Tổng",
+    "Kết luận"
+   ],
+   "dong": [
+    [
+     "2/4",
+     "đen, đen",
+     "1 + 1 = 2",
+     "Đủ"
+    ],
+    [
+     "3/4",
+     "trắng, đen",
+     "2 + 1 = 3",
+     "Đủ"
+    ],
+    [
+     "4/4",
+     "trắng, đen",
+     "2 + 1 = 3",
+     "Thiếu 1 phách"
+    ],
+    [
+     "4/4",
+     "trắng, đen, đơn, đơn",
+     "2 + 1 + ½ + ½ = 4",
+     "Đủ"
+    ]
+   ],
+   "nhan_manh": [
+    3
+   ],
+   "chot": "Thiếu hay thừa phách thì người chơi bị lệch nhau",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Cộng số phách rồi so với số trên."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Vì sao vỗ tay khớp nhau?",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Số trên nói gì?",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Vỗ mạnh ở đâu?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/phach.png",
+    "mo_ta": "Phách mạnh nhẹ của nhịp 2/4, 3/4 và 4/4"
+   },
+   "the": [
+    {
+     "ten": "Phách mạnh",
+     "noi": "Phách được nhấn, luôn là phách đầu của ô nhịp."
+    },
+    {
+     "ten": "Giữ nhịp",
+     "noi": "Các phách đều nhau từ đầu đến cuối, không nhanh dần."
+    }
+   ],
+   "chot": "Phách đầu mạnh, các phách đều nhau",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Vỗ nhanh dần khi thấy hứng. Hãy đếm đều hoặc dùng máy đếm nhịp."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Vỗ tay theo ba loại nhịp",
+   "cot": [
+    "Nhịp",
+    "Cách đếm",
+    "Cảm giác"
+   ],
+   "dong": [
+    [
+     "2/4",
+     "MỘT hai, MỘT hai",
+     "Bước đều"
+    ],
+    [
+     "3/4",
+     "MỘT hai ba, MỘT hai ba",
+     "Đung đưa, xoay"
+    ],
+    [
+     "4/4",
+     "MỘT hai BA bốn (BA nhẹ hơn MỘT)",
+     "Vững, cân đối"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Đếm nhỏ trong đầu suốt cả bài",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Vỗ bàn ở phách mạnh, vỗ tay ở phách nhẹ."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Hai cách tập một mẫu tiết tấu",
+   "hai": [
+    {
+     "ten": "Nên làm",
+     "noi": [
+      "• Cộng phách từng ô trước",
+      "• Vỗ chậm cho đúng",
+      "• Đếm thầm, nghe bạn"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Dễ lệch",
+     "noi": [
+      "• Vỗ nhanh ngay từ đầu",
+      "• Đếm số nốt, không đếm phách",
+      "• Ai nấy vỗ theo ý mình"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Đúng trước, nhanh sau",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Phách nào mạnh?",
+   "cau": 4
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người giữ nhịp",
+     "noi": "Gõ đều từng phách, không nhanh dần."
+    },
+    {
+     "ten": "Bạn 2: Người vỗ",
+     "noi": "Vỗ theo mẫu tiết tấu."
+    },
+    {
+     "ten": "Bạn 3: Người nghe",
+     "noi": "Nói ô nào lệch, lệch vì đâu."
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Tiết tấu của nhóm tôi",
+   "buoc": [
+    {
+     "ten": "Chọn nhịp 2/4, 3/4 hoặc 4/4 và nói vì sao."
+    },
+    {
+     "ten": "Viết 4 ô nhịp, dùng ít nhất 3 loại nốt."
+    },
+    {
+     "ten": "Tự kiểm tra tổng phách từng ô."
+    },
+    {
+     "ten": "Thu âm phần vỗ tay, lặp lại 2 lần."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Lớp cần một đoạn vỗ tay để mở đầu tiết mục văn nghệ. Đoạn này phải dễ học trong một phút và cả lớp vỗ khớp được."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Tròn 4 phách, trắng 2, đen 1, móc đơn nửa phách",
+    "Số trên cho biết số phách trong mỗi ô nhịp",
+    "Phách đầu mạnh, các phách đều nhau"
+   ],
+   "chot": "Dài ngắn khác nhau, vẫn chung một nhịp",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Vì sao vỗ tay khớp nhau?",
+   "loi": "Cả hội trường vỗ tay theo bài hát, không ai chỉ huy mà vẫn đều. Vì sao? Vì mọi người cùng nghe thấy một thứ: phách.",
+   "y": [
+    "Âm nhạc 6"
+   ]
+  },
+  {
+   "tieu_de": "Phách là gì?",
+   "loi": "Phách là những khoảng thời gian đều nhau, giống tiếng tích tắc của đồng hồ. Hãy thử gõ tay lên bàn thật đều. Mỗi cái gõ là một phách. Nhanh hay chậm đều được, miễn là đều.",
+   "buoc": [
+    "Đều như tiếng tích tắc",
+    "Không nhanh dần",
+    "Không chậm dần"
+   ]
+  },
+  {
+   "tieu_de": "Bốn loại nốt",
+   "loi": "Bây giờ tới các nốt nhạc. Nốt đen dài một phách. Nốt trắng dài hai phách. Nốt tròn dài bốn phách. Còn nốt móc đơn chỉ nửa phách. Cứ ngắn đi một nửa, thì cần gấp đôi số nốt.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/truong_do.png",
+    "mo_ta": "So sánh trường độ: nốt tròn 4 phách, nốt trắng 2, nốt đen 1, nốt móc đơn nửa phách"
+   }
+  },
+  {
+   "tieu_de": "Đổi nốt",
+   "loi": "Muốn lấp đầy bốn phách, bạn cần một nốt tròn, hoặc hai nốt trắng, hoặc bốn nốt đen, hoặc tám nốt móc đơn. Khác nhau nhưng dài bằng nhau.",
+   "bang": {
+    "cot": [
+     "Loại nốt",
+     "Mỗi nốt",
+     "Cần mấy nốt cho 4 phách"
+    ],
+    "dong": [
+     [
+      "Nốt tròn",
+      "4 phách",
+      "1 nốt"
+     ],
+     [
+      "Nốt trắng",
+      "2 phách",
+      "2 nốt"
+     ],
+     [
+      "Nốt đen",
+      "1 phách",
+      "4 nốt"
+     ],
+     [
+      "Nốt móc đơn",
+      "½ phách",
+      "8 nốt"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Số chỉ nhịp",
+   "loi": "Đầu bản nhạc có hai số. Số trên cho biết mỗi ô nhịp có mấy phách. Số dưới là bốn, nghĩa là nốt đen được tính một phách.",
+   "cong_thuc": "Số trên = số phách trong mỗi ô"
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Bây giờ thử nhé. Một ô nhịp bốn bốn có một nốt trắng và một nốt đen. Ô này đã đủ chưa? Nếu thiếu, cần thêm nốt gì? Tạm dừng để tính.",
+   "thu": "Ô nhịp 4/4 có: trắng, đen. Đã đủ chưa? Thiếu gì?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Cùng kiểm tra",
+   "loi": "Hai cộng một bằng ba, còn thiếu một phách. Thêm một nốt đen, hoặc hai nốt móc đơn là đủ. Nhớ cộng số phách, đừng đếm số nốt.",
+   "bang": {
+    "cot": [
+     "Nhịp",
+     "Các nốt trong ô",
+     "Tổng",
+     "Kết luận"
+    ],
+    "dong": [
+     [
+      "2/4",
+      "đen, đen",
+      "1 + 1 = 2",
+      "Đủ"
+     ],
+     [
+      "3/4",
+      "trắng, đen",
+      "2 + 1 = 3",
+      "Đủ"
+     ],
+     [
+      "4/4",
+      "trắng, đen",
+      "2 + 1 = 3",
+      "Thiếu 1 phách"
+     ],
+     [
+      "4/4",
+      "trắng, đen, đơn, đơn",
+      "2 + 1 + ½ + ½ = 4",
+      "Đủ"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Phách mạnh",
+   "loi": "Phách đầu của mỗi ô luôn được nhấn. Nhịp hai bốn nghe như bước đều. Nhịp ba bốn nghe đung đưa, thường gặp trong điệu valse. Nhịp bốn bốn nghe vững và cân đối.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/phach.png",
+    "mo_ta": "Phách mạnh nhẹ của nhịp 2/4, 3/4 và 4/4"
+   }
+  },
+  {
+   "tieu_de": "Tập thế nào?",
+   "loi": "Đừng vỗ nhanh ngay. Hãy cộng phách từng ô, vỗ chậm cho đúng, rồi mới tăng tốc. Vừa vỗ, vừa nghe bạn bên cạnh.",
+   "so_sanh": [
+    {
+     "ten": "Nên làm",
+     "y": [
+      "Cộng phách từng ô trước",
+      "Vỗ chậm cho đúng",
+      "Đếm thầm, nghe bạn"
+     ]
+    },
+    {
+     "ten": "Dễ lệch",
+     "y": [
+      "Vỗ nhanh ngay từ đầu",
+      "Đếm số nốt, không đếm phách",
+      "Ai nấy vỗ theo ý mình"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Tối nay, hãy mở một bài hát bạn thích và gõ tay theo. Bạn đếm được mấy phách thì nghe một phách mạnh?",
+   "buoc": [
+    "Tròn 4, trắng 2, đen 1, móc đơn ½",
+    "Số trên là số phách mỗi ô",
+    "Phách 1 mạnh, các phách đều nhau"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Trường độ là gì?",
+   "dung": "Độ dài ngắn của âm thanh",
+   "sai": [
+    "Độ to nhỏ",
+    "Độ cao thấp",
+    "Màu sắc của tiếng đàn"
+   ],
+   "giai": "Dài ngắn là trường độ."
+  },
+  {
+   "k": "mc",
+   "hoi": "Khi nốt đen bằng 1 phách, nốt tròn dài mấy phách?",
+   "dung": "4",
+   "sai": [
+    "2",
+    "1",
+    "8"
+   ],
+   "giai": "Nốt tròn dài nhất trong bốn loại."
+  },
+  {
+   "k": "mc",
+   "hoi": "Nốt nào dài nửa phách?",
+   "dung": "Móc đơn",
+   "sai": [
+    "Đen",
+    "Trắng",
+    "Tròn"
+   ],
+   "giai": "Hai nốt móc đơn bằng một nốt đen."
+  },
+  {
+   "k": "mc",
+   "hoi": "Trong nhịp 2/4, mỗi ô có mấy phách?",
+   "dung": "2",
+   "sai": [
+    "4",
+    "3",
+    "8"
+   ],
+   "giai": "Đọc số trên."
+  },
+  {
+   "k": "mc",
+   "hoi": "Ô nhịp 3/4 có một nốt đen và một nốt trắng. Ô này thế nào?",
+   "dung": "Đủ phách",
+   "sai": [
+    "Thiếu 1 phách",
+    "Thừa 1 phách",
+    "Thiếu 2 phách"
+   ],
+   "giai": "1 + 2 = 3."
+  },
+  {
+   "k": "mc",
+   "hoi": "Điệu valse thường dùng nhịp nào?",
+   "dung": "3/4",
+   "sai": [
+    "2/4",
+    "4/4",
+    "1/4"
+   ],
+   "giai": "Mạnh – nhẹ – nhẹ."
+  },
+  {
+   "k": "mc",
+   "hoi": "Ô 4/4 có bốn nốt móc đơn. Còn thiếu mấy phách?",
+   "dung": "2",
+   "sai": [
+    "0",
+    "1",
+    "3"
+   ],
+   "giai": "Bốn nốt móc đơn chỉ dài 2 phách."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vạch nhịp dùng để làm gì?",
+   "dung": "Chia bản nhạc thành các ô nhịp",
+   "sai": [
+    "Cho biết hát to",
+    "Kết thúc bài",
+    "Chỉ tên nốt"
+   ],
+   "giai": "Giữa hai vạch nhịp là một ô nhịp."
+  },
+  {
+   "k": "mc",
+   "hoi": "Dãy \"MỘT hai, MỘT hai\" ứng với nhịp nào?",
+   "dung": "2/4",
+   "sai": [
+    "3/4",
+    "4/4",
+    "6/4"
+   ],
+   "giai": "Cứ hai phách có một phách mạnh."
+  },
+  {
+   "k": "mc",
+   "hoi": "Nốt trắng nối với nốt đen được âm dài mấy phách?",
+   "dung": "3",
+   "sai": [
+    "2",
+    "4",
+    "1"
+   ],
+   "giai": "2 + 1 = 3."
+  },
+  {
+   "k": "ma",
+   "hoi": "Cách nào điền đủ một ô nhịp 4/4?",
+   "dung": [
+    "Một nốt tròn",
+    "Hai nốt trắng"
+   ],
+   "sai": [
+    "Ba nốt đen",
+    "Bốn nốt móc đơn"
+   ],
+   "giai": "Tổng phải bằng 4 phách."
+  },
+  {
+   "k": "ma",
+   "hoi": "Cách nào điền đủ một ô nhịp 2/4?",
+   "dung": [
+    "Hai nốt đen",
+    "Bốn nốt móc đơn"
+   ],
+   "sai": [
+    "Một nốt tròn",
+    "Một nốt đen"
+   ],
+   "giai": "Tổng phải bằng 2 phách."
+  },
+  {
+   "k": "ma",
+   "hoi": "Điều nào đúng về phách?",
+   "dung": [
+    "Các phách dài đều nhau",
+    "Phách đầu ô nhịp được nhấn"
+   ],
+   "sai": [
+    "Phách nhẹ thì ngắn hơn",
+    "Mỗi nốt luôn là một phách"
+   ],
+   "giai": "Mạnh nhẹ khác nhau, độ dài thì như nhau."
+  },
+  {
+   "k": "ma",
+   "hoi": "Việc nào giúp cả nhóm vỗ tay khớp nhau?",
+   "dung": [
+    "Đếm to vài ô trước khi bắt đầu",
+    "Nghe bạn bên cạnh"
+   ],
+   "sai": [
+    "Ai xong trước thì nghỉ",
+    "Vỗ thật nhanh"
+   ],
+   "giai": "Có chung một nhịp rồi mới bắt đầu."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp từ nốt dài nhất tới ngắn nhất.",
+   "buoc": [
+    "Nốt tròn",
+    "Nốt trắng",
+    "Nốt đen",
+    "Nốt móc đơn"
+   ],
+   "giai": "4, 2, 1, nửa phách."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước tập một mẫu tiết tấu.",
+   "buoc": [
+    "Đọc số chỉ nhịp",
+    "Kiểm tra đủ phách từng ô",
+    "Đếm đều",
+    "Vỗ chậm",
+    "Vỗ đúng tốc độ"
+   ],
+   "giai": "Vỗ chậm cho đúng trước."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Một nốt trắng bằng {0} nốt đen, một nốt đen bằng {1} nốt móc đơn.",
+   "o": [
+    [
+     "hai",
+     "bốn",
+     "ba"
+    ],
+    [
+     "hai",
+     "một",
+     "bốn"
+    ]
+   ],
+   "giai": "Mỗi bậc gấp đôi nhau."
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành câu.",
+   "mau": "Số trên cho biết số {0}, số dưới cho biết nốt nào là một {1}.",
+   "o": [
+    [
+     "phách",
+     "nốt",
+     "câu"
+    ],
+    [
+     "phách",
+     "ô",
+     "bài"
+    ]
+   ],
+   "giai": "Số 4 ở dưới ứng với nốt đen."
+  },
+  {
+   "k": "ds",
+   "hoi": "Nốt tròn luôn được hát to hơn nốt đen.",
+   "dung": false,
+   "giai": "Hình nốt cho biết độ dài, không cho biết độ to."
+  },
+  {
+   "k": "ds",
+   "hoi": "Trong nhịp 4/4, một ô có thể chỉ có một nốt.",
+   "dung": true,
+   "giai": "Một nốt tròn đã đủ 4 phách."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/phach.png",
+   "mo_ta": "Phách mạnh nhẹ của nhịp 2/4, 3/4 và 4/4"
+  },
+  "the": [
+   {
+    "ten": "Trường độ",
+    "noi": "Nêu đúng số phách của bốn loại nốt"
+   },
+   {
+    "ten": "Phách mạnh",
+    "noi": "Vỗ đúng phách mạnh, giữ đều"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Máy đếm nhịp hoặc ứng dụng đếm nhịp, đặt 60 đến 80 phách mỗi phút.",
+  "Thẻ hình bốn loại nốt.",
+  "Nhạc cụ gõ đơn giản nếu có: thanh phách, song loan, trống con."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng thẻ nốt để ghép đủ ô nhịp trước khi viết."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Viết hai bè tiết tấu khác nhau cùng chơi một lúc."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Tiết tấu của nhóm tôi",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Lớp cần một đoạn vỗ tay để mở đầu tiết mục văn nghệ. Đoạn này phải dễ học trong một phút và cả lớp vỗ khớp được.",
+  "nhiem_vu": [
+   "Chọn nhịp 2/4, 3/4 hoặc 4/4 và nói vì sao.",
+   "Viết 4 ô nhịp, dùng ít nhất 3 loại nốt.",
+   "Tự kiểm tra tổng phách từng ô.",
+   "Thu âm phần vỗ tay, lặp lại 2 lần."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Viết đúng",
+    "ma": [
+     "K1",
+     "K2",
+     "D1"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Cả 4 ô đủ phách, có ít nhất 3 loại nốt."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Một ô sai hoặc chỉ dùng 2 loại nốt."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Từ hai ô sai trở lên."
+     }
+    ]
+   },
+   {
+    "ten": "Vỗ đều",
+    "ma": [
+     "K3",
+     "D2",
+     "U2"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Khớp mẫu, giữ đều, nghe rõ phách mạnh."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Đúng mẫu nhưng có chỗ nhanh dần."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Vỗ không khớp mẫu đã viết."
+     }
+    ]
+   },
+   {
+    "ten": "Giải thích",
+    "ma": [
+     "U1"
+    ],
+    "diem": 2,
+    "muc": [
+     {
+      "diem": 2,
+      "mo_ta": "Nói được vì sao chọn nhịp và vì sao các ô phải đủ phách."
+     },
+     {
+      "diem": 1,
+      "mo_ta": "Chỉ nói lý do chọn nhịp."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không có lời giải thích."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Viết ô 1, rồi lặp lại ở ô 3 cho dễ nhớ.",
+   "Bật máy đếm nhịp khi thu âm."
+  ],
+  "tu_kiem": [
+   "Đã cộng phách từng ô.",
+   "Phách đầu ô nghe rõ hơn.",
+   "Người khác nhìn vào vỗ lại được."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Dùng nhịp 2/4, ba loại nốt."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Dùng nhịp 4/4, có thêm tiếng bàn hoặc tiếng chân."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "Viết hai bè và thu âm cùng một bạn."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Mẫu tiết tấu",
+   "cau": [
+    "Số chỉ nhịp, lý do chọn:",
+    "Bốn ô nhịp:"
+   ],
+   "dong": 4
+  },
+  {
+   "ten": "Kiểm tra",
+   "cau": [
+    "Tổng phách ô 1, 2, 3, 4:",
+    "Tôi đã sửa ô:"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Nghe lại",
+   "cau": [
+    "Chỗ vỗ tốt nhất:",
+    "Chỗ cần tập thêm:"
+   ],
+   "dong": 2
+  }
+ ],
+ "so_tay": {
+  "ten": "Viết hai ô nhịp 3/4",
+  "gioi_thieu": "Ta viết và tập một mẫu ngắn, từng bước một.",
+  "phan": [
+   {
+    "ten": "Chọn nhịp",
+    "y": [
+     "Mỗi ô có 3 phách"
+    ],
+    "ket_qua": "Nhịp 3/4, nghe đung đưa.",
+    "cua_ban": "Bạn chọn nhịp nào?"
+   },
+   {
+    "ten": "Điền nốt",
+    "y": [
+     "Ô 1: đen, đen, đen",
+     "Ô 2: trắng, đơn, đơn"
+    ],
+    "ket_qua": "1 + 1 + 1 = 3; 2 + ½ + ½ = 3.",
+    "cua_ban": "Ô nào của bạn cần sửa?"
+   },
+   {
+    "ten": "Đánh dấu phách mạnh",
+    "y": [
+     "Nốt đầu mỗi ô"
+    ],
+    "ket_qua": "MỘT hai ba, MỘT hai ba.",
+    "cua_ban": "Bạn nhấn vào nốt nào?"
+   },
+   {
+    "ten": "Tập",
+    "y": [
+     "Đếm trước một ô",
+     "Vỗ chậm 4 lần",
+     "Tăng tốc một chút"
+    ],
+    "ket_qua": "Vỗ khớp 4 lần liền thì mới tăng tốc.",
+    "cua_ban": "Bạn khớp được mấy lần liền?"
+   }
+  ]
+ }
+}

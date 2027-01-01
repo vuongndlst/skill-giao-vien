@@ -1,6 +1,6 @@
 ---
 name: dong-bo-bai-day
-description: Từ tài liệu và link giáo viên đưa, tự làm trọn một tuần, một chương hoặc cả khóa cho bất kỳ môn nào rồi đưa lên Canvas. Tài liệu chỉ cần đưa một lần. Bộ sản phẩm gồm giáo án KUD (có Generalization), slide, phiếu học tập, đáp án, rubric, phiếu báo cáo, sổ tay, Kahoot, video có lời đọc và phụ đề, website tự học có chứng chỉ, quiz, thảo luận nhóm; lưu vào máy, đăng web lên GitHub Pages, đăng video lên YouTube, nhúng tất cả vào Canvas. Dùng khi giáo viên nói "soạn tuần này", "soạn cả chương", "làm cả khóa", "làm tiếp khóa", "làm module Canvas", "đồng bộ bài dạy", "từ tài liệu này làm bài học", "lên Canvas giúp tôi", hoặc muốn sửa một chỗ rồi cập nhật cả bộ.
+description: Từ tài liệu và link giáo viên đưa, tự làm trọn một tuần, một chương hoặc cả khóa cho bất kỳ môn nào rồi đưa lên Canvas. Tài liệu chỉ cần đưa một lần. Bộ sản phẩm gồm giáo án KUD (có Generalization), slide (PowerPoint hoặc Canva), phiếu học tập, đáp án, rubric, phiếu báo cáo, sổ tay, Kahoot, video có lời đọc và phụ đề, website tự học có chứng chỉ, quiz, thảo luận nhóm; lưu vào máy, đăng web lên GitHub Pages, đăng video lên YouTube, nhúng tất cả vào Canvas. Dùng khi giáo viên nói "soạn tuần này", "soạn cả chương", "làm cả khóa", "làm tiếp khóa", "làm module Canvas", "đồng bộ bài dạy", "từ tài liệu này làm bài học", "lên Canvas giúp tôi", "làm slide trên Canva", hoặc muốn sửa một chỗ rồi cập nhật cả bộ.
 ---
 
 # Đồng bộ bài dạy
@@ -13,7 +13,7 @@ Mọi sản phẩm sinh từ **một file** `bai_day.json`. Sửa nội dung th�
 
 **Xưng hô.** Nói với người dùng là "thầy cô", xưng "Claude" hoặc bỏ chủ ngữ. Biết rõ người dùng muốn được gọi là thầy hay cô thì gọi đúng vậy, không tự đoán theo tên. Chữ dành cho học sinh trong bài dùng "bạn", "em" hoặc "con", theo đúng cách khóa học đang dùng.
 
-## Ba câu cần chốt trước
+## Bốn câu cần chốt trước
 
 Đọc yêu cầu và tự chọn khi đã rõ. Chưa rõ thì hỏi gộp cùng các thông tin còn thiếu.
 
@@ -21,6 +21,7 @@ Mọi sản phẩm sinh từ **một file** `bai_day.json`. Sửa nội dung th�
 |---|---|---|
 | **Làm bao nhiêu?** | Một tuần: theo quy trình dưới. Một chương, cả khóa: lập bản đồ khóa trước, rồi lặp quy trình dưới cho từng bài | [ca-khoa.md](references/ca-khoa.md) |
 | **Học sinh cần nhìn thấy gì?** | Bước, bảng, công thức: người que có sẵn. Tế bào, bản đồ, máy móc, diễn biến: explainer-video | [video-theo-mon.md](references/video-theo-mon.md) |
+| **Slide dùng ở đâu?** | PowerPoint (mặc định). Thầy cô quen Canva: soạn thẳng trên canva.com | [slide-canva.md](references/slide-canva.md) |
 | **Môn có việc gì đặc thù?** | Không: dùng luôn. Có: tìm thêm skill, thầy cô chọn rồi mới cài | [tim-skill.md](references/tim-skill.md) |
 
 ## Giáo viên cần đưa gì
@@ -90,6 +91,8 @@ python "S/scripts/dung_bo.py" bai_day.json San_pham --video --pdf
 
 Lần dựng nháp bỏ `--video --pdf` cho nhanh. Bộ dựng dừng lại nếu bài chưa đủ chi tiết, mục tiêu chưa có hoạt động hoặc chưa được đánh giá, rubric sai điểm, phút không khớp, thiếu Generalization, link Canvas hỏng, video không có lời. Sửa trong `bai_day.json` rồi chạy lại tới khi **0 lỗi**.
 
+Thầy cô chọn slide Canva thì dựng trọn bộ xong mới làm theo [references/slide-canva.md](references/slide-canva.md).
+
 ### 5. Tự xem lại
 
 Mở và nhìn thật, không chỉ tin báo cáo:
@@ -126,6 +129,6 @@ Sửa `bai_day.json` → dựng lại → đăng lại web → nhập lại Canv
 
 ## Dùng cho môn khác
 
-Bộ dựng không phụ thuộc môn. Hai bài mẫu là Tin học 10 và Khoa học tự nhiên 7. Môn Văn, Sử, Ngoại ngữ dùng `xep_loai`, `tung_buoc`, câu sắp xếp và điền từ; sổ tay phân tích mẫu một đoạn văn, một tư liệu hoặc một bài viết khác; hình dùng `so_do` hoặc `anh`.
+Bộ dựng không phụ thuộc môn. Đọc bài mẫu **gần môn nhất** trong `mau/` trước khi soạn: [mau/DANH_SACH.md](mau/DANH_SACH.md). Môn Văn, Sử, Ngoại ngữ dùng `xep_loai`, `tung_buoc`, câu sắp xếp và điền từ; sổ tay phân tích mẫu một đoạn văn, một tư liệu hoặc một bài viết khác; hình dùng `so_do` hoặc `anh`.
 
 Dùng với Codex hoặc Antigravity: [references/cong-cu-khac.md](references/cong-cu-khac.md), chưa chạy thử trọn quy trình.

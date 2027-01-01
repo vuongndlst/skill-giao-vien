@@ -1,0 +1,1869 @@
+{
+ "ma": "VAN7",
+ "mon": "Ngữ văn",
+ "lop": "7",
+ "ten": "Tục ngữ: câu ngắn, nghĩa sâu",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Vì sao một câu chỉ tám chữ lại được nhớ qua hàng trăm năm?",
+ "san_pham": "Cuối bài, bạn giải nghĩa được một câu tục ngữ và viết đoạn văn dùng câu đó đúng hoàn cảnh.",
+ "muc_tieu": {
+  "K": [
+   "Nhận ra đặc điểm của tục ngữ: ngắn gọn, có nhịp, thường có vần và hình ảnh.",
+   "Phân biệt nghĩa đen và nghĩa bóng của câu tục ngữ.",
+   "Nêu được khi nào dùng một câu tục ngữ là phù hợp."
+  ],
+  "U": {
+   "generalization": "Tục ngữ nén kinh nghiệm sống vào câu ngắn có nhịp và hình ảnh, nên người nghe dễ nhớ và có thể dùng lại trong nhiều hoàn cảnh.",
+   "khai_niem": [
+    {
+     "ten": "Hình thức và nội dung (Form and meaning)",
+     "cau_hoi": "Nếu bỏ vần và nhịp, câu tục ngữ có còn dễ nhớ không?"
+    },
+    {
+     "ten": "Ngữ cảnh (Context)",
+     "cau_hoi": "Vì sao cùng một câu, dùng lúc này thì hay mà lúc khác lại sai?"
+    }
+   ]
+  },
+  "D": [
+   "Giải thích nghĩa đen, nghĩa bóng của một câu tục ngữ.",
+   "Viết đoạn văn có dùng tục ngữ đúng hoàn cảnh."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Ngữ văn lớp 7",
+ "ds_lop": [
+  "7A1",
+  "7A2",
+  "7A3",
+  "7A4",
+  "7A5",
+  "7A6"
+ ],
+ "chang": [
+  {
+   "ten": "Vì sao dễ nhớ, hiểu thế nào?",
+   "phut": 25,
+   "y_chinh": "Tục ngữ ngắn, có nhịp, thường có vần và hình ảnh",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Câu nào dễ nhớ hơn?",
+     "tieu_de": "Thử trí nhớ với hai cách nói",
+     "mo_ta": "Thử trước khi học, chưa cần giải thích đúng.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Hai câu cùng một ý. Câu 1: \"Gần mực thì đen, gần đèn thì rạng\". Câu 2: \"Nếu ở cạnh người xấu ta dễ xấu đi, còn ở cạnh người tốt ta dễ tốt lên\".",
+     "buoc": [
+      "Đọc mỗi câu một lần, úp giấy lại.",
+      "Mỗi bạn viết lại hai câu từ trí nhớ.",
+      "So xem câu nào sai ít hơn và nói vì sao."
+     ],
+     "phan_viec": "Một bạn đọc, hai bạn viết, rồi đổi vai.",
+     "ket_qua": "Một kết luận và hai lý do.",
+     "goi_y": [
+      "Đếm số tiếng của mỗi câu.",
+      "Tìm hai tiếng có vần giống nhau ở câu 1."
+     ],
+     "mau_cau": [
+      "Nhóm mình nhớ câu ... tốt hơn vì ... và ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Điều khác nhau",
+        "Câu 1",
+        "Câu 2"
+       ],
+       "dong": [
+        [
+         "Số tiếng",
+         "8",
+         "18"
+        ],
+        [
+         "Vần",
+         "đen – đèn",
+         "Không rõ"
+        ],
+        [
+         "Hình ảnh",
+         "Mực, đèn",
+         "Không có"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Hai câu cùng ý. Khác nhau là hình thức."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Câu ngắn, nghĩa sâu",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Tục ngữ: câu ngắn, nghĩa sâu",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Dùng đúng hoàn cảnh",
+   "phut": 30,
+   "y_chinh": "Chọn câu đúng ý, giải thích và gắn với việc thật",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Dùng thế đã hợp chưa?",
+     "tieu_de": "Sửa tin nhắn dùng tục ngữ sai chỗ",
+     "mo_ta": "Tìm chỗ chưa hợp và đổi câu khác.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Đọc ba tình huống. Có tình huống dùng tục ngữ chưa hợp. Hãy tìm và sửa.",
+     "buoc": [
+      "Nói nghĩa bóng của từng câu.",
+      "Đánh dấu tình huống chưa hợp.",
+      "Thay bằng câu khác và giải thích."
+     ],
+     "phan_viec": "Mỗi bạn phụ trách một tình huống.",
+     "ket_qua": "Tìm đúng chỗ sai, có câu thay thế và lý do.",
+     "goi_y": [
+      "Tập mỗi ngày là phẩm chất gì?",
+      "\"Tấc đất tấc vàng\" nói về thứ gì?"
+     ],
+     "mau_cau": [
+      "Tình huống ... chưa hợp vì câu đó nói về ... . Nhóm mình thay bằng ... vì ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Tình huống",
+        "Nhận xét",
+        "Sửa"
+       ],
+       "dong": [
+        [
+         "Cảm ơn cô",
+         "Hợp",
+         "Giữ nguyên"
+        ],
+        [
+         "Tập bơi",
+         "Chưa hợp, câu nói về đất",
+         "Có công mài sắt, có ngày nên kim"
+        ],
+        [
+         "Làm báo tường",
+         "Hợp",
+         "Giữ nguyên"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Câu hay mà sai ý thì vẫn là dùng sai."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Tình huống",
+       "Câu được dùng"
+      ],
+      "dong": [
+       [
+        "Cảm ơn cô đã dạy mình suốt năm",
+        "Ăn quả nhớ kẻ trồng cây"
+       ],
+       [
+        "Khuyên bạn tập bơi mỗi ngày",
+        "Tấc đất tấc vàng"
+       ],
+       [
+        "Rủ cả nhóm cùng làm báo tường",
+        "Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Viết đoạn văn của bạn",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn giải nghĩa được một câu tục ngữ và viết đoạn văn dùng câu đó đúng hoàn cảnh.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Câu tục ngữ của nhà tôi",
+     "mo_ta": "Viết đoạn văn 6 đến 8 câu về một câu tục ngữ trong gia đình.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Đọc hai câu cùng ý, một câu tục ngữ, một câu thường.",
+   "hs": "Viết lại từ trí nhớ, so kết quả theo nhóm 3.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Cho gõ nhịp, tìm vần. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Nói nghĩa đen, nghĩa bóng, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Làm mẫu một dòng của phiếu. Tổ chức nhóm 2.",
+   "hs": "Giải nghĩa, sửa tình huống dùng sai chỗ.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Đọc đoạn văn mẫu về bà. Giao bài viết.",
+   "hs": "Viết đoạn văn bốn phần, đọc cho bạn nghe.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Mời ba bạn đọc đoạn văn.",
+   "hs": "Sửa câu đầu bài, trả lời hỏi nhanh.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Vì sao tục ngữ dễ nhớ?",
+   "ten_ngan": "Đặc điểm",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Chỉ ra nhịp, vần, hình ảnh trong câu",
+   "khoi_dong": "Đọc to: \"Gần mực thì đen, gần đèn thì rạng\". Điều gì làm câu này dễ thuộc?",
+   "dinh_nghia": [
+    {
+     "ten": "Tục ngữ",
+     "html": "Câu nói dân gian <b>ngắn gọn, có nhịp</b>, đúc kết kinh nghiệm về thiên nhiên, lao động và con người."
+    },
+    {
+     "ten": "Vần lưng",
+     "html": "Tiếng cuối vế trước <b>bắt vần</b> với tiếng nằm giữa vế sau."
+    }
+   ],
+   "y": [
+    "Mỗi câu thường diễn đạt trọn một ý.",
+    "Hai vế cân nhau tạo nhịp.",
+    "Hình ảnh lấy từ đời sống: mực, đèn, đất, nước."
+   ],
+   "nhan_manh": "Ngắn + nhịp + vần + hình ảnh = dễ nhớ",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bon_dac_diem.png",
+    "mo_ta": "Bốn đặc điểm: ngắn gọn, có nhịp, có vần, có hình ảnh"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: tìm vần và nhịp",
+    "de": "Dấu gạch chéo cho biết chỗ ngắt nhịp chính.",
+    "cot": [
+     "Câu tục ngữ",
+     "Nhịp",
+     "Vần"
+    ],
+    "dong": [
+     [
+      "Nhất nước, nhì phân, tam cần, tứ giống",
+      "2/2/2/2",
+      "phân – cần"
+     ],
+     [
+      "Đêm tháng năm chưa nằm đã sáng",
+      "3/2/2",
+      "năm – nằm"
+     ],
+     [
+      "Gần mực thì đen, gần đèn thì rạng",
+      "4/4",
+      "đen – đèn"
+     ]
+    ],
+    "ket_luan": "Vần nối hai vế lại với nhau"
+   },
+   "loi_hay_gap": [
+    "Gọi thành ngữ là tục ngữ. \"Khỏe như voi\" chưa nói trọn một ý, đó là thành ngữ.",
+    "Nghĩ câu nào cũng phải có vần. Phần lớn có, nhưng không phải tất cả."
+   ],
+   "tom_tat": "Tục ngữ ngắn, có nhịp, thường có vần và hình ảnh",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Trong câu \"Đêm tháng năm chưa nằm đã sáng\", hai tiếng nào bắt vần?",
+     "dung": "năm – nằm",
+     "sai": [
+      "đêm – sáng",
+      "tháng – chưa",
+      "đã – sáng"
+     ],
+     "giai": "Hai tiếng có cùng vần \"ăm\".",
+     "goi_y": "Tìm hai tiếng có phần vần giống nhau."
+    },
+    {
+     "k": "mc",
+     "hoi": "Câu nào là tục ngữ?",
+     "dung": "Tấc đất tấc vàng",
+     "sai": [
+      "Chậm như rùa",
+      "Đẹp như tiên",
+      "Đen như mực"
+     ],
+     "giai": "Ba câu còn lại là cụm so sánh, chưa trọn ý.",
+     "goi_y": "Câu nào nói trọn một nhận xét?"
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Tục ngữ hay thành ngữ?",
+     "huong_dan": "Tục ngữ nói trọn một ý. Thành ngữ là cụm từ dùng trong câu.",
+     "nhom": [
+      "Tục ngữ",
+      "Thành ngữ"
+     ],
+     "goi_y": "Đọc riêng câu đó lên, đã hiểu một lời khuyên hay nhận xét chưa?",
+     "muc": [
+      {
+       "cau": "Tấc đất tấc vàng",
+       "nhom": "Tục ngữ",
+       "vi_sao": "Nói trọn ý: đất rất quý."
+      },
+      {
+       "cau": "Khỏe như voi",
+       "nhom": "Thành ngữ",
+       "vi_sao": "Chỉ là cụm từ tả sức khỏe."
+      },
+      {
+       "cau": "Ăn quả nhớ kẻ trồng cây",
+       "nhom": "Tục ngữ",
+       "vi_sao": "Khuyên trọn một điều: biết ơn."
+      },
+      {
+       "cau": "Nước đổ lá khoai",
+       "nhom": "Thành ngữ",
+       "vi_sao": "Cụm từ tả việc khuyên mà không có tác dụng."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Hai lớp nghĩa",
+   "ten_ngan": "Hai nghĩa",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Nêu nghĩa đen rồi suy ra nghĩa bóng",
+   "khoi_dong": "\"Gần mực thì đen\" có phải chỉ nói về lọ mực?",
+   "dinh_nghia": [
+    {
+     "ten": "Nghĩa đen",
+     "html": "Điều câu nói <b>tả trực tiếp</b> bằng hình ảnh."
+    },
+    {
+     "ten": "Nghĩa bóng",
+     "html": "Bài học về <b>con người, cuộc sống</b> gợi ra từ hình ảnh đó."
+    }
+   ],
+   "y": [
+    "Hỏi: hình ảnh trong câu là gì?",
+    "Hỏi: hình ảnh đó giống chuyện gì của con người?",
+    "Có câu chỉ dùng nghĩa đen, nhất là câu về thời tiết, mùa vụ."
+   ],
+   "nhan_manh": "Hình ảnh → điểm giống → bài học",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/hai_lop_nghia.png",
+    "mo_ta": "Câu Gần mực thì đen, gần đèn thì rạng với nghĩa đen và nghĩa bóng"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: đi từ nghĩa đen tới nghĩa bóng",
+    "de": "Hỏi hai câu cho mỗi câu tục ngữ.",
+    "cot": [
+     "Câu tục ngữ",
+     "Nghĩa đen",
+     "Nghĩa bóng"
+    ],
+    "dong": [
+     [
+      "Ăn quả nhớ kẻ trồng cây",
+      "Ăn quả thì nhớ người trồng",
+      "Biết ơn người đã giúp mình"
+     ],
+     [
+      "Có công mài sắt, có ngày nên kim",
+      "Mài mãi, sắt thành kim",
+      "Kiên trì thì thành công"
+     ],
+     [
+      "Chuồn chuồn bay thấp thì mưa",
+      "Thấy chuồn chuồn bay thấp, trời sắp mưa",
+      "Không có, chỉ là kinh nghiệm thời tiết"
+     ]
+    ],
+    "ket_luan": "Không phải câu nào cũng có nghĩa bóng"
+   },
+   "loi_hay_gap": [
+    "Chỉ chép lại câu tục ngữ bằng từ khác rồi gọi là nghĩa bóng.",
+    "Cố gán nghĩa bóng cho câu nói về thời tiết."
+   ],
+   "tom_tat": "Nghĩa đen tả hình ảnh, nghĩa bóng nói bài học",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Nghĩa bóng của \"Ăn quả nhớ kẻ trồng cây\" là gì?",
+     "dung": "Biết ơn người đã tạo ra điều mình đang hưởng",
+     "sai": [
+      "Nên ăn nhiều trái cây",
+      "Phải trồng cây trước khi ăn",
+      "Người trồng cây rất vất vả"
+     ],
+     "giai": "\"Quả\" là thành quả, \"kẻ trồng cây\" là người làm ra nó.",
+     "goi_y": "\"Quả\" có thể là thứ gì trong đời sống của bạn?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Câu nào chủ yếu dùng theo nghĩa đen?",
+     "dung": "Chuồn chuồn bay thấp thì mưa, bay cao thì nắng",
+     "sai": [
+      "Gần mực thì đen, gần đèn thì rạng",
+      "Có công mài sắt, có ngày nên kim",
+      "Ăn quả nhớ kẻ trồng cây"
+     ],
+     "giai": "Đây là kinh nghiệm đoán thời tiết.",
+     "goi_y": "Câu nào chỉ nói về thiên nhiên?"
+    }
+   ]
+  },
+  {
+   "ten": "Dùng đúng lúc, đúng chỗ",
+   "ten_ngan": "Vận dụng",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Chọn câu phù hợp hoàn cảnh, viết đoạn văn",
+   "khoi_dong": "Bạn thân vừa thi rớt. Nói \"Có công mài sắt, có ngày nên kim\" lúc này là động viên hay trách móc?",
+   "dinh_nghia": [
+    {
+     "ten": "Hoàn cảnh",
+     "html": "<b>Ai nói, nói với ai, để làm gì</b>. Ba điều này quyết định câu nào phù hợp."
+    },
+    {
+     "ten": "Đoạn văn có tục ngữ",
+     "html": "Nêu ý, <b>dẫn câu tục ngữ</b>, giải thích, rồi nối với việc thật."
+    }
+   ],
+   "y": [
+    "Chọn câu vì đúng ý, không vì câu hay.",
+    "Giải thích câu tục ngữ bằng lời của mình.",
+    "Đưa một việc thật của mình hoặc người quen."
+   ],
+   "nhan_manh": "Ý của tôi → câu tục ngữ → giải thích → việc thật",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ý tôi muốn nói",
+     "Câu tục ngữ phù hợp",
+     "Giải thích bằng lời của tôi",
+     "Một việc thật"
+    ],
+    "mo_ta": "Ý tôi muốn nói → Câu tục ngữ phù hợp → Giải thích bằng lời của tôi → Một việc thật"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: đoạn văn mẫu về \"Tấc đất tấc vàng\"",
+    "de": "Đọc từng phần, thử bỏ một phần xem đoạn văn còn rõ không.",
+    "cot": [
+     "Phần",
+     "Câu trong đoạn"
+    ],
+    "dong": [
+     [
+      "Ý của tôi",
+      "Bà tôi không để phí một mảnh đất nào."
+     ],
+     [
+      "Dẫn tục ngữ",
+      "Bà hay nói: \"Tấc đất tấc vàng\"."
+     ],
+     [
+      "Giải thích",
+      "Mảnh đất nhỏ mà chăm thì nuôi được cả nhà."
+     ],
+     [
+      "Việc thật",
+      "Góc sân sau bếp giờ có rau ăn quanh năm."
+     ]
+    ],
+    "ket_luan": "Đủ bốn phần thì người đọc hiểu vì sao dùng câu đó"
+   },
+   "loi_hay_gap": [
+    "Dẫn tục ngữ rồi dừng, không giải thích.",
+    "Dùng một chuỗi ba bốn câu tục ngữ. Một câu đúng chỗ là đủ."
+   ],
+   "tom_tat": "Chọn câu đúng ý, giải thích và gắn với việc thật",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Bạn muốn khuyên em chọn bạn tốt mà chơi. Câu nào phù hợp nhất?",
+     "dung": "Gần mực thì đen, gần đèn thì rạng",
+     "sai": [
+      "Tấc đất tấc vàng",
+      "Nhất nước, nhì phân, tam cần, tứ giống",
+      "Chuồn chuồn bay thấp thì mưa"
+     ],
+     "giai": "Câu này nói về ảnh hưởng của người và môi trường quanh ta.",
+     "goi_y": "Câu nào nói về ảnh hưởng của những gì ở gần?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Đoạn văn: \"Lớp em rất đoàn kết. Một cây làm chẳng nên non.\" Đoạn này còn thiếu gì?",
+     "dung": "Lời giải thích và một việc thật",
+     "sai": [
+      "Thêm hai câu tục ngữ",
+      "Tên tác giả câu tục ngữ",
+      "Một câu thơ"
+     ],
+     "giai": "Người đọc chưa biết lớp đã đoàn kết ra sao.",
+     "goi_y": "So với bốn phần của đoạn văn mẫu."
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Tìm vần và nghĩa của mỗi câu. Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1",
+    "K2",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Chấp nhận cách diễn đạt khác nếu đúng ý.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Câu tục ngữ",
+     "Vần",
+     "Nghĩa bóng"
+    ],
+    "hang": [
+     [
+      "Gần mực thì đen, gần đèn thì rạng (mẫu)",
+      "đen – đèn",
+      "Môi trường ảnh hưởng tới con người"
+     ],
+     [
+      "Đói cho sạch, rách cho thơm",
+      "",
+      ""
+     ],
+     [
+      "Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Gần mực thì đen, gần đèn thì rạng (mẫu)",
+      "đen – đèn",
+      "Môi trường ảnh hưởng tới con người"
+     ],
+     [
+      "Đói cho sạch, rách cho thơm",
+      "sạch – rách",
+      "Dù nghèo vẫn giữ phẩm chất"
+     ],
+     [
+      "Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao",
+      "non – hòn",
+      "Đoàn kết tạo nên sức mạnh"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Chọn một câu ở phần trên. Viết lại bằng câu thường, rồi nói câu nào dễ nhớ hơn và vì sao.",
+   "ma": [
+    "U1"
+   ],
+   "dong": 3,
+   "dap_an": "Câu tục ngữ dễ nhớ hơn vì có vần, có nhịp hai vế và hình ảnh cụ thể."
+  },
+  {
+   "cau": "Viết 4 câu về một người thân, có dùng một câu tục ngữ. Đánh số bốn phần.",
+   "ma": [
+    "D2",
+    "K3"
+   ],
+   "dong": 6,
+   "dap_an": "Đoạn văn có đủ: ý của tôi, câu tục ngữ, giải thích, việc thật. Câu tục ngữ khớp với ý.",
+   "phan": "Phần B. Vận dụng",
+   "goi_y": "Bắt đầu từ việc thật, rồi mới chọn câu tục ngữ."
+  },
+  {
+   "cau": "So sánh \"Gần mực thì đen, gần đèn thì rạng\" và \"Gần bùn mà chẳng hôi tanh mùi bùn\" (ca dao). Hai câu có trái nhau không?",
+   "ma": [
+    "U2",
+    "D1"
+   ],
+   "dong": 4,
+   "dap_an": "Một câu nói môi trường ảnh hưởng tới ta, một câu nói ta vẫn có thể giữ mình. Mỗi câu hợp với một hoàn cảnh.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Nói nghĩa bóng của từng câu.",
+    "Tìm một ví dụ hợp với mỗi câu.",
+    "Kết luận: khi nào dùng câu nào?"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Tục ngữ thường có hình thức thế nào?",
+   "dung": "Ngắn gọn, có nhịp",
+   "sai": [
+    "Dài, nhiều đoạn",
+    "Có tên nhân vật",
+    "Có lời thoại"
+   ],
+   "giai": "Đó là đặc điểm dễ nhận ra nhất."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Hai tiếng nào bắt vần trong \"Gần mực thì đen, gần đèn thì rạng\"?",
+   "dung": "đen – đèn",
+   "sai": [
+    "gần – rạng",
+    "mực – thì",
+    "gần – gần"
+   ],
+   "giai": "Cùng vần \"en\"."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Nghĩa bóng của câu tục ngữ là gì?",
+   "dung": "Bài học suy ra từ hình ảnh",
+   "sai": [
+    "Nghĩa của từng chữ",
+    "Số chữ trong câu",
+    "Cách ngắt nhịp"
+   ],
+   "giai": "Nghĩa bóng nói về con người, cuộc sống."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Khi chọn tục ngữ để nói, cần xét điều gì trước?",
+   "dung": "Mình muốn nói ý gì",
+   "sai": [
+    "Câu nào dài nhất",
+    "Câu nào ít người biết",
+    "Câu nào có vần"
+   ],
+   "giai": "Chọn câu vì đúng ý."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "\"Chuồn chuồn bay thấp thì mưa\" nói về điều gì?",
+   "dung": "Kinh nghiệm đoán thời tiết",
+   "sai": [
+    "Tình bạn lâu năm",
+    "Lòng biết ơn cha mẹ",
+    "Sự kiên trì khi học"
+   ],
+   "giai": "Câu này dùng nghĩa đen."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Nghĩa đen của \"Có công mài sắt, có ngày nên kim\" là gì?",
+   "dung": "Mài thanh sắt lâu ngày sẽ thành kim",
+   "sai": [
+    "Kiên trì sẽ thành công",
+    "Kim quý hơn sắt",
+    "Cần học tập chăm chỉ"
+   ],
+   "giai": "Nghĩa đen tả đúng hình ảnh trong câu."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Sửa thành \"Ở gần người tốt thì tốt lên\". Câu mới kém dễ nhớ vì sao?",
+   "dung": "Mất hình ảnh và nhịp hai vế",
+   "sai": [
+    "Ý của câu bị đổi khác",
+    "Câu dài hơn nhiều lần",
+    "Người nghe không hiểu"
+   ],
+   "giai": "Ý giữ nguyên nhưng hình thức thay đổi."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2"
+   ],
+   "hoi": "Em nhỏ làm vỡ ly và đang khóc. Vì sao chưa nên nói \"Đi một ngày đàng, học một sàng khôn\"?",
+   "dung": "Câu này nói về đi xa để học hỏi",
+   "sai": [
+    "Câu này quá ngắn",
+    "Em nhỏ không biết chữ",
+    "Câu này không có vần"
+   ],
+   "giai": "Sai ý nên không hợp hoàn cảnh."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1",
+    "K2"
+   ],
+   "hoi": "Câu nào nêu đúng cả hai nghĩa của \"Ăn quả nhớ kẻ trồng cây\"?",
+   "dung": "Ăn quả thì nhớ người trồng; hưởng thành quả thì biết ơn",
+   "sai": [
+    "Ăn quả thì nhớ rửa; giữ vệ sinh",
+    "Trồng cây thì có quả; làm thì có ăn",
+    "Chỉ nói về trồng cây"
+   ],
+   "giai": "Nghĩa đen trước, nghĩa bóng sau."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "hoi": "Hai vế cân nhau có tác dụng gì?",
+   "dung": "Tạo nhịp, dễ đọc, dễ thuộc",
+   "sai": [
+    "Làm câu dài hơn",
+    "Giấu nghĩa của câu",
+    "Để viết cho đẹp"
+   ],
+   "giai": "Nhịp giúp truyền miệng."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2",
+    "U2"
+   ],
+   "hoi": "Bạn viết về việc cả lớp cùng dọn sân trường. Câu nào phù hợp?",
+   "dung": "Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao",
+   "sai": [
+    "Tấc đất tấc vàng",
+    "Gần mực thì đen, gần đèn thì rạng",
+    "Chuồn chuồn bay thấp thì mưa"
+   ],
+   "giai": "Câu này nói về đoàn kết."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2"
+   ],
+   "hoi": "Câu nào giải thích tốt nhất sau khi dẫn \"Tấc đất tấc vàng\"?",
+   "dung": "Mảnh đất nhỏ chăm kĩ vẫn nuôi được cả nhà",
+   "sai": [
+    "Câu tục ngữ này rất hay",
+    "Ai cũng biết câu này",
+    "Đất và vàng khác màu nhau"
+   ],
+   "giai": "Giải thích bằng lời của mình, nối với việc thật."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1",
+    "U2"
+   ],
+   "hoi": "\"Gần mực thì đen\": có bạn nói câu này không phải lúc nào cũng đúng. Ý nào ủng hộ bạn ấy?",
+   "dung": "Có người sống nơi khó khăn vẫn giữ được mình",
+   "sai": [
+    "Có loại mực màu xanh, màu đỏ",
+    "Đèn phải có điện mới sáng được",
+    "Câu này gồm hai vế bằng nhau"
+   ],
+   "giai": "Tục ngữ là kinh nghiệm, có trường hợp ngoại lệ."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Bạn thuộc câu tục ngữ nào?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bon_dac_diem.png",
+    "mo_ta": "Bốn đặc điểm: ngắn gọn, có nhịp, có vần, có hình ảnh"
+   },
+   "hoi": "Đọc to: \"Gần mực thì đen, gần đèn thì rạng\". Điều gì làm câu này dễ thuộc?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Vì sao bạn nhớ được câu đó?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn điều làm nên một câu tục ngữ",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bon_dac_diem.png",
+    "mo_ta": "Bốn đặc điểm: ngắn gọn, có nhịp, có vần, có hình ảnh"
+   },
+   "the": [
+    {
+     "ten": "Tục ngữ",
+     "noi": "Câu nói dân gian ngắn gọn, có nhịp, đúc kết kinh nghiệm về thiên nhiên, lao động và con người."
+    },
+    {
+     "ten": "Vần lưng",
+     "noi": "Tiếng cuối vế trước bắt vần với tiếng nằm giữa vế sau."
+    }
+   ],
+   "chot": "Tục ngữ ngắn, có nhịp, thường có vần và hình ảnh",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Gọi thành ngữ là tục ngữ. \"Khỏe như voi\" chưa nói trọn một ý, đó là thành ngữ."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Tìm vần và nhịp",
+   "cot": [
+    "Câu tục ngữ",
+    "Nhịp",
+    "Vần"
+   ],
+   "dong": [
+    [
+     "Nhất nước, nhì phân, tam cần, tứ giống",
+     "2/2/2/2",
+     "phân – cần"
+    ],
+    [
+     "Đêm tháng năm chưa nằm đã sáng",
+     "3/2/2",
+     "năm – nằm"
+    ],
+    [
+     "Gần mực thì đen, gần đèn thì rạng",
+     "4/4",
+     "đen – đèn"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Vần nối hai vế lại với nhau",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Dấu gạch chéo cho biết chỗ ngắt nhịp chính."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Nhận ra tục ngữ",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Từ lọ mực tới chuyện kết bạn",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/hai_lop_nghia.png",
+    "mo_ta": "Câu Gần mực thì đen, gần đèn thì rạng với nghĩa đen và nghĩa bóng"
+   },
+   "the": [
+    {
+     "ten": "Nghĩa đen",
+     "noi": "Điều câu nói tả trực tiếp bằng hình ảnh."
+    },
+    {
+     "ten": "Nghĩa bóng",
+     "noi": "Bài học về con người, cuộc sống gợi ra từ hình ảnh đó."
+    }
+   ],
+   "chot": "Nghĩa đen tả hình ảnh, nghĩa bóng nói bài học",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Chỉ chép lại câu tục ngữ bằng từ khác rồi gọi là nghĩa bóng."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Đi từ nghĩa đen tới nghĩa bóng",
+   "cot": [
+    "Câu tục ngữ",
+    "Nghĩa đen",
+    "Nghĩa bóng"
+   ],
+   "dong": [
+    [
+     "Ăn quả nhớ kẻ trồng cây",
+     "Ăn quả thì nhớ người trồng",
+     "Biết ơn người đã giúp mình"
+    ],
+    [
+     "Có công mài sắt, có ngày nên kim",
+     "Mài mãi, sắt thành kim",
+     "Kiên trì thì thành công"
+    ],
+    [
+     "Chuồn chuồn bay thấp thì mưa",
+     "Thấy chuồn chuồn bay thấp, trời sắp mưa",
+     "Không có, chỉ là kinh nghiệm thời tiết"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Không phải câu nào cũng có nghĩa bóng",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Hỏi hai câu cho mỗi câu tục ngữ."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Câu ngắn, nghĩa sâu",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Nghĩa bóng là gì?",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn phần của đoạn văn",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ý tôi muốn nói",
+     "Câu tục ngữ phù hợp",
+     "Giải thích bằng lời của tôi",
+     "Một việc thật"
+    ],
+    "mo_ta": "Ý tôi muốn nói → Câu tục ngữ phù hợp → Giải thích bằng lời của tôi → Một việc thật"
+   },
+   "the": [
+    {
+     "ten": "Hoàn cảnh",
+     "noi": "Ai nói, nói với ai, để làm gì. Ba điều này quyết định câu nào phù hợp."
+    },
+    {
+     "ten": "Đoạn văn có tục ngữ",
+     "noi": "Nêu ý, dẫn câu tục ngữ, giải thích, rồi nối với việc thật."
+    }
+   ],
+   "chot": "Chọn câu đúng ý, giải thích và gắn với việc thật",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Dẫn tục ngữ rồi dừng, không giải thích."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Đoạn văn mẫu về \"Tấc đất tấc vàng\"",
+   "cot": [
+    "Phần",
+    "Câu trong đoạn"
+   ],
+   "dong": [
+    [
+     "Ý của tôi",
+     "Bà tôi không để phí một mảnh đất nào."
+    ],
+    [
+     "Dẫn tục ngữ",
+     "Bà hay nói: \"Tấc đất tấc vàng\"."
+    ],
+    [
+     "Giải thích",
+     "Mảnh đất nhỏ mà chăm thì nuôi được cả nhà."
+    ],
+    [
+     "Việc thật",
+     "Góc sân sau bếp giờ có rau ăn quanh năm."
+    ]
+   ],
+   "nhan_manh": [
+    3
+   ],
+   "chot": "Đủ bốn phần thì người đọc hiểu vì sao dùng câu đó",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Đọc từng phần, thử bỏ một phần xem đoạn văn còn rõ không."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Hai cách giải thích \"Có công mài sắt\"",
+   "hai": [
+    {
+     "ten": "Đủ",
+     "noi": [
+      "• Nghĩa đen: mài mãi, sắt thành kim",
+      "• Nghĩa bóng: kiên trì thì thành công",
+      "• Ví dụ: tập đàn mỗi ngày"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Chưa đủ",
+     "noi": [
+      "• “Phải mài sắt thì mới có kim”",
+      "• “Câu này khuyên ta điều hay”",
+      "• Thiếu: điều hay là gì?"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Nói rõ hình ảnh, bài học và một ví dụ",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Chọn câu thế nào?",
+   "cau": 4
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người đọc",
+     "noi": "Đọc to, ngắt nhịp, tìm vần."
+    },
+    {
+     "ten": "Bạn 2: Người giải nghĩa",
+     "noi": "Nói nghĩa đen rồi nghĩa bóng."
+    },
+    {
+     "ten": "Bạn 3: Người liên hệ",
+     "noi": "Kể một việc thật hợp với câu."
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Câu tục ngữ của nhà tôi",
+   "buoc": [
+    {
+     "ten": "Hỏi một người thân về câu tục ngữ họ hay dùng."
+    },
+    {
+     "ten": "Giải thích nghĩa đen và nghĩa bóng bằng lời của bạn."
+    },
+    {
+     "ten": "Kể một việc thật mà câu ấy được nhắc tới."
+    },
+    {
+     "ten": "Viết thành đoạn văn 6 đến 8 câu."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Mỗi nhà thường có một câu tục ngữ hay được nhắc. Hãy hỏi người lớn và viết một đoạn cho góc học tập của lớp."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Tục ngữ ngắn, có nhịp, thường có vần và hình ảnh",
+    "Nghĩa đen tả hình ảnh, nghĩa bóng nói bài học",
+    "Chọn câu đúng ý, giải thích và gắn với việc thật"
+   ],
+   "chot": "Câu ngắn, nghĩa sâu, dùng đúng chỗ",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Câu ngắn, nghĩa sâu",
+   "loi": "Gần mực thì đen, gần đèn thì rạng. Câu này chỉ có tám tiếng, không ai biết tác giả là ai. Vậy mà hàng trăm năm sau, chúng ta vẫn thuộc. Vì sao?",
+   "y": [
+    "Ngữ văn 7"
+   ]
+  },
+  {
+   "tieu_de": "Bốn điều dễ nhận ra",
+   "loi": "Tục ngữ ngắn gọn, có nhịp, thường có vần, và có hình ảnh gần gũi. Nhờ vậy, người xưa không cần giấy bút vẫn truyền được cho con cháu.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bon_dac_diem.png",
+    "mo_ta": "Bốn đặc điểm: ngắn gọn, có nhịp, có vần, có hình ảnh"
+   }
+  },
+  {
+   "tieu_de": "Nghe vần và nhịp",
+   "loi": "Hãy đọc chậm. Nhất nước, nhì phân, tam cần, tứ giống. Phân và cần bắt vần với nhau. Đêm tháng năm, chưa nằm đã sáng. Năm và nằm cũng bắt vần. Vần nối các vế lại.",
+   "bang": {
+    "cot": [
+     "Câu tục ngữ",
+     "Nhịp",
+     "Vần"
+    ],
+    "dong": [
+     [
+      "Nhất nước, nhì phân, tam cần, tứ giống",
+      "2/2/2/2",
+      "phân – cần"
+     ],
+     [
+      "Đêm tháng năm chưa nằm đã sáng",
+      "3/2/2",
+      "năm – nằm"
+     ],
+     [
+      "Gần mực thì đen, gần đèn thì rạng",
+      "4/4",
+      "đen – đèn"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Hai lớp nghĩa",
+   "loi": "Quay lại câu gần mực thì đen. Nghĩa đen nói về lọ mực và ngọn đèn. Nghĩa bóng nói về con người. Ở gần điều tốt, ta dễ tốt lên. Ở gần điều xấu, ta dễ bị ảnh hưởng.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/hai_lop_nghia.png",
+    "mo_ta": "Câu Gần mực thì đen, gần đèn thì rạng với nghĩa đen và nghĩa bóng"
+   }
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Bây giờ thử với câu ăn quả nhớ kẻ trồng cây. Nghĩa đen là gì? Nghĩa bóng là gì? Tạm dừng và nói thành lời nhé.",
+   "thu": "\"Ăn quả nhớ kẻ trồng cây\": nghĩa đen là gì, nghĩa bóng là gì?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Cùng kiểm tra",
+   "loi": "Nghĩa đen là ăn quả thì nhớ người trồng. Nghĩa bóng là biết ơn người đã giúp mình. Còn câu chuồn chuồn bay thấp thì mưa chỉ là kinh nghiệm thời tiết. Không phải câu nào cũng có nghĩa bóng.",
+   "bang": {
+    "cot": [
+     "Câu tục ngữ",
+     "Nghĩa đen",
+     "Nghĩa bóng"
+    ],
+    "dong": [
+     [
+      "Ăn quả nhớ kẻ trồng cây",
+      "Ăn quả thì nhớ người trồng",
+      "Biết ơn người đã giúp mình"
+     ],
+     [
+      "Có công mài sắt, có ngày nên kim",
+      "Mài mãi, sắt thành kim",
+      "Kiên trì thì thành công"
+     ],
+     [
+      "Chuồn chuồn bay thấp thì mưa",
+      "Thấy chuồn chuồn bay thấp, trời sắp mưa",
+      "Không có, chỉ là kinh nghiệm thời tiết"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Giải thích cho đủ",
+   "loi": "Nói câu này khuyên ta điều hay thì chưa đủ. Hãy nói rõ hình ảnh, bài học, rồi thêm một ví dụ của mình.",
+   "so_sanh": [
+    {
+     "ten": "Đủ",
+     "y": [
+      "Nghĩa đen: mài mãi, sắt thành kim",
+      "Nghĩa bóng: kiên trì thì thành công",
+      "Ví dụ: tập đàn mỗi ngày"
+     ]
+    },
+    {
+     "ten": "Chưa đủ",
+     "y": [
+      "“Phải mài sắt thì mới có kim”",
+      "“Câu này khuyên ta điều hay”",
+      "Thiếu: điều hay là gì?"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Đưa vào đoạn văn",
+   "loi": "Một đoạn văn có tục ngữ gồm bốn phần. Ý mình muốn nói. Câu tục ngữ phù hợp. Lời giải thích của mình. Và một việc thật.",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ý tôi muốn nói",
+     "Câu tục ngữ phù hợp",
+     "Giải thích bằng lời của tôi",
+     "Một việc thật"
+    ],
+    "mo_ta": "Ý tôi muốn nói → Câu tục ngữ phù hợp → Giải thích bằng lời của tôi → Một việc thật"
+   }
+  },
+  {
+   "tieu_de": "Đọc một đoạn mẫu",
+   "loi": "Bà tôi không để phí một mảnh đất nào. Bà hay nói, tấc đất tấc vàng. Mảnh đất nhỏ mà chăm thì nuôi được cả nhà. Góc sân sau bếp giờ có rau ăn quanh năm.",
+   "bang": {
+    "cot": [
+     "Phần",
+     "Câu trong đoạn"
+    ],
+    "dong": [
+     [
+      "Ý của tôi",
+      "Bà tôi không để phí một mảnh đất nào."
+     ],
+     [
+      "Dẫn tục ngữ",
+      "Bà hay nói: \"Tấc đất tấc vàng\"."
+     ],
+     [
+      "Giải thích",
+      "Mảnh đất nhỏ mà chăm thì nuôi được cả nhà."
+     ],
+     [
+      "Việc thật",
+      "Góc sân sau bếp giờ có rau ăn quanh năm."
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Tối nay, bạn hãy hỏi người lớn trong nhà một câu tục ngữ họ hay dùng. Rồi hỏi thêm: ngày xưa ai đã dạy câu ấy?",
+   "buoc": [
+    "Ngắn, có nhịp, thường có vần và hình ảnh",
+    "Nghĩa đen tả hình ảnh, nghĩa bóng nói bài học",
+    "Chọn câu đúng ý, giải thích, gắn việc thật"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Tục ngữ do ai sáng tác?",
+   "dung": "Nhân dân, truyền miệng qua nhiều đời",
+   "sai": [
+    "Một nhà thơ nổi tiếng",
+    "Các nhà khoa học",
+    "Học sinh trong trường"
+   ],
+   "giai": "Tục ngữ thuộc văn học dân gian."
+  },
+  {
+   "k": "mc",
+   "hoi": "Câu \"Gần mực thì đen, gần đèn thì rạng\" ngắt nhịp chính thế nào?",
+   "dung": "4/4",
+   "sai": [
+    "2/6",
+    "3/5",
+    "1/7"
+   ],
+   "giai": "Hai vế, mỗi vế bốn tiếng."
+  },
+  {
+   "k": "mc",
+   "hoi": "Trong \"Nhất nước, nhì phân, tam cần, tứ giống\", hai tiếng nào bắt vần?",
+   "dung": "phân – cần",
+   "sai": [
+    "nhất – nhì",
+    "nước – giống",
+    "tam – tứ"
+   ],
+   "giai": "Cùng vần \"ân\"."
+  },
+  {
+   "k": "mc",
+   "hoi": "Câu \"Nhất nước, nhì phân, tam cần, tứ giống\" đúc kết kinh nghiệm về việc gì?",
+   "dung": "Trồng lúa",
+   "sai": [
+    "Đánh cá",
+    "Dệt vải",
+    "Xem thời tiết"
+   ],
+   "giai": "Kể bốn yếu tố quan trọng khi trồng lúa."
+  },
+  {
+   "k": "mc",
+   "hoi": "Nghĩa bóng của \"Có công mài sắt, có ngày nên kim\" là gì?",
+   "dung": "Kiên trì sẽ thành công",
+   "sai": [
+    "Sắt quý hơn kim",
+    "Nên học nghề rèn",
+    "Kim làm từ sắt"
+   ],
+   "giai": "Hình ảnh mài sắt gợi sự bền bỉ."
+  },
+  {
+   "k": "mc",
+   "hoi": "Câu nào khuyên con người biết ơn?",
+   "dung": "Ăn quả nhớ kẻ trồng cây",
+   "sai": [
+    "Tấc đất tấc vàng",
+    "Gần mực thì đen, gần đèn thì rạng",
+    "Có công mài sắt, có ngày nên kim"
+   ],
+   "giai": "\"Nhớ kẻ trồng cây\" là nhớ ơn."
+  },
+  {
+   "k": "mc",
+   "hoi": "\"Tấc đất tấc vàng\" so sánh đất với vàng để nói điều gì?",
+   "dung": "Đất rất quý, đừng bỏ phí",
+   "sai": [
+    "Đất có màu vàng",
+    "Nên đổi đất lấy vàng",
+    "Vàng nằm dưới đất"
+   ],
+   "giai": "So sánh làm nổi bật giá trị của đất."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bạn Bình lười tập đàn vì thấy khó. Câu nào hợp để động viên?",
+   "dung": "Có công mài sắt, có ngày nên kim",
+   "sai": [
+    "Chuồn chuồn bay thấp thì mưa",
+    "Tấc đất tấc vàng",
+    "Gần mực thì đen, gần đèn thì rạng"
+   ],
+   "giai": "Câu này nói về sự kiên trì."
+  },
+  {
+   "k": "mc",
+   "hoi": "Khác nhau chính giữa tục ngữ và thành ngữ là gì?",
+   "dung": "Tục ngữ diễn đạt trọn một ý",
+   "sai": [
+    "Thành ngữ luôn dài hơn",
+    "Tục ngữ không có hình ảnh",
+    "Thành ngữ luôn có vần"
+   ],
+   "giai": "Thành ngữ là cụm từ, dùng làm một phần của câu."
+  },
+  {
+   "k": "mc",
+   "hoi": "Khi đưa tục ngữ vào đoạn văn, việc nào KHÔNG nên làm?",
+   "dung": "Dẫn liền bốn câu không giải thích",
+   "sai": [
+    "Giải thích bằng lời của mình",
+    "Nêu một việc thật",
+    "Đặt câu trong dấu ngoặc kép"
+   ],
+   "giai": "Nhiều câu mà không giải thích làm loãng ý."
+  },
+  {
+   "k": "ma",
+   "hoi": "Đặc điểm nào thường gặp ở tục ngữ?",
+   "dung": [
+    "Ngắn gọn",
+    "Có nhịp"
+   ],
+   "sai": [
+    "Có tên tác giả",
+    "Dài nhiều trang"
+   ],
+   "giai": "Tục ngữ truyền miệng, không rõ tác giả."
+  },
+  {
+   "k": "ma",
+   "hoi": "Câu nào có nghĩa bóng về con người?",
+   "dung": [
+    "Ăn quả nhớ kẻ trồng cây",
+    "Gần mực thì đen, gần đèn thì rạng"
+   ],
+   "sai": [
+    "Chuồn chuồn bay thấp thì mưa",
+    "Nhất nước, nhì phân, tam cần, tứ giống"
+   ],
+   "giai": "Hai câu sau là kinh nghiệm thời tiết và trồng lúa."
+  },
+  {
+   "k": "ma",
+   "hoi": "Muốn biết một câu tục ngữ có hợp hoàn cảnh không, cần xét điều gì?",
+   "dung": [
+    "Nói với ai",
+    "Nói để làm gì"
+   ],
+   "sai": [
+    "Câu dài hay ngắn",
+    "Có bao nhiêu chữ cái"
+   ],
+   "giai": "Hoàn cảnh quyết định cách dùng."
+  },
+  {
+   "k": "ma",
+   "hoi": "Câu nào giải thích đúng \"Gần đèn thì rạng\"?",
+   "dung": [
+    "Ở gần đèn thì được sáng",
+    "Gần người tốt, ta học được điều tốt"
+   ],
+   "sai": [
+    "Đèn càng to càng tốt",
+    "Không nên dùng mực"
+   ],
+   "giai": "Một câu là nghĩa đen, một câu là nghĩa bóng."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước giải nghĩa một câu tục ngữ.",
+   "buoc": [
+    "Tìm hình ảnh trong câu",
+    "Nói nghĩa đen",
+    "Tìm điểm giống với chuyện con người",
+    "Nêu bài học"
+   ],
+   "giai": "Từ hình ảnh đi tới bài học."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các phần của đoạn văn có tục ngữ.",
+   "buoc": [
+    "Nêu ý của tôi",
+    "Dẫn câu tục ngữ",
+    "Giải thích",
+    "Kể một việc thật"
+   ],
+   "giai": "Theo đoạn văn mẫu về bà."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Nghĩa {0} tả hình ảnh, nghĩa {1} nói bài học.",
+   "o": [
+    [
+     "đen",
+     "bóng",
+     "rộng"
+    ],
+    [
+     "bóng",
+     "đen",
+     "hẹp"
+    ]
+   ],
+   "giai": "Nghĩa bóng suy ra từ nghĩa đen."
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành câu tục ngữ.",
+   "mau": "Có công mài {0}, có ngày nên {1}.",
+   "o": [
+    [
+     "sắt",
+     "đá",
+     "gỗ"
+    ],
+    [
+     "kim",
+     "dao",
+     "vàng"
+    ]
+   ],
+   "giai": "Mài sắt lâu ngày thành kim."
+  },
+  {
+   "k": "ds",
+   "hoi": "Mọi câu tục ngữ đều có nghĩa bóng.",
+   "dung": false,
+   "giai": "Nhiều câu về thời tiết chỉ dùng nghĩa đen."
+  },
+  {
+   "k": "ds",
+   "hoi": "Vần và nhịp giúp tục ngữ dễ truyền miệng.",
+   "dung": true,
+   "giai": "Câu có vần, có nhịp thì dễ thuộc."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/bon_dac_diem.png",
+   "mo_ta": "Bốn đặc điểm: ngắn gọn, có nhịp, có vần, có hình ảnh"
+  },
+  "the": [
+   {
+    "ten": "Đặc điểm",
+    "noi": "Chỉ ra nhịp, vần, hình ảnh trong câu"
+   },
+   {
+    "ten": "Vận dụng",
+    "noi": "Chọn câu phù hợp hoàn cảnh, viết đoạn văn"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Thẻ ghi các câu tục ngữ trong bài.",
+  "Giấy nhỏ cho hoạt động thử trí nhớ.",
+  "Nhắc học sinh hỏi trước ở nhà một câu tục ngữ người lớn hay dùng."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng khung bốn phần có mẫu câu mở đầu."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Tìm hai câu tục ngữ có ý trái nhau và giải thích vì sao cả hai vẫn được dùng."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Câu tục ngữ của nhà tôi",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Mỗi nhà thường có một câu tục ngữ hay được nhắc. Hãy hỏi người lớn và viết một đoạn cho góc học tập của lớp.",
+  "nhiem_vu": [
+   "Hỏi một người thân về câu tục ngữ họ hay dùng.",
+   "Giải thích nghĩa đen và nghĩa bóng bằng lời của bạn.",
+   "Kể một việc thật mà câu ấy được nhắc tới.",
+   "Viết thành đoạn văn 6 đến 8 câu."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Giải nghĩa",
+    "ma": [
+     "K2",
+     "D1"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Nêu đúng nghĩa đen và nghĩa bóng bằng lời của mình."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Đúng nghĩa bóng nhưng thiếu nghĩa đen, hoặc ngược lại."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Chép lại câu tục ngữ hoặc giải nghĩa sai."
+     }
+    ]
+   },
+   {
+    "ten": "Dùng đúng hoàn cảnh",
+    "ma": [
+     "U2",
+     "D2"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Việc thật khớp với ý của câu, có chi tiết cụ thể."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Có việc thật nhưng chưa khớp hẳn với câu."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không có việc thật."
+     }
+    ]
+   },
+   {
+    "ten": "Diễn đạt",
+    "ma": [
+     "D2",
+     "U1"
+    ],
+    "diem": 2,
+    "muc": [
+     {
+      "diem": 2,
+      "mo_ta": "6 đến 8 câu, rõ ý, ít lỗi chính tả."
+     },
+     {
+      "diem": 1,
+      "mo_ta": "Đủ câu nhưng có câu lặp ý."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Chưa thành đoạn văn."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Hỏi thêm: ai dạy câu ấy, vào lúc nào?",
+   "Kể một chi tiết nhìn thấy được."
+  ],
+  "tu_kiem": [
+   "Có cả nghĩa đen và nghĩa bóng, nếu câu có.",
+   "Có một việc thật.",
+   "Đã đọc to và sửa câu khó đọc."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Viết theo khung bốn phần."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Thêm lời thoại của người thân."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "So sánh với một câu tục ngữ khác cùng ý."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Câu tục ngữ",
+   "cau": [
+    "Câu tôi chọn, ai hay dùng:",
+    "Vần và nhịp:"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Giải nghĩa",
+   "cau": [
+    "Nghĩa đen:",
+    "Nghĩa bóng:"
+   ],
+   "dong": 3
+  },
+  {
+   "ten": "Đoạn văn",
+   "cau": [
+    "Viết 6 đến 8 câu:"
+   ],
+   "dong": 10
+  }
+ ],
+ "so_tay": {
+  "ten": "Viết về câu \"Có công mài sắt, có ngày nên kim\"",
+  "gioi_thieu": "Ta đi từ câu tục ngữ tới đoạn văn, từng bước một.",
+  "phan": [
+   {
+    "ten": "Giải nghĩa",
+    "y": [
+     "Tìm hình ảnh, rồi tìm bài học"
+    ],
+    "ket_qua": "Mài sắt lâu ngày thành kim. Kiên trì thì việc khó cũng xong.",
+    "cua_ban": "Câu của bạn có hình ảnh gì?"
+   },
+   {
+    "ten": "Tìm việc thật",
+    "y": [
+     "Nhớ một lần bạn hoặc người thân đã bền bỉ"
+    ],
+    "ket_qua": "Anh tôi mất ba tháng mới bơi được 50 mét.",
+    "cua_ban": "Việc thật của bạn là gì?"
+   },
+   {
+    "ten": "Ghép bốn phần",
+    "y": [
+     "Ý của tôi, câu tục ngữ, giải thích, việc thật"
+    ],
+    "ket_qua": "Anh tôi từng sợ nước. Mẹ bảo: \"Có công mài sắt, có ngày nên kim\". Việc khó, làm mỗi ngày một ít rồi cũng được. Ba tháng sau, anh bơi hết 50 mét.",
+    "cua_ban": "Đánh số bốn phần trong bài của bạn."
+   },
+   {
+    "ten": "Đọc lại",
+    "y": [
+     "Đọc to, bỏ câu thừa"
+    ],
+    "ket_qua": "Đoạn văn có bốn câu, câu nào cũng có việc.",
+    "cua_ban": "Bạn bỏ được câu nào?"
+   }
+  ]
+ }
+}

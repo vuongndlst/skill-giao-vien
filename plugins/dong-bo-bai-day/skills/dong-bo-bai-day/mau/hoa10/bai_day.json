@@ -1,0 +1,1936 @@
+{
+ "ma": "HOA10",
+ "mon": "Hóa học",
+ "lop": "10",
+ "ten": "Tốc độ phản ứng và các yếu tố ảnh hưởng",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Vì sao thức ăn để tủ lạnh lâu hỏng hơn, còn củi chẻ nhỏ lại cháy nhanh hơn?",
+ "san_pham": "Cuối bài, bạn đề xuất được cách làm một phản ứng nhanh hơn hoặc chậm lại và giải thích bằng va chạm giữa các hạt.",
+ "muc_tieu": {
+  "K": [
+   "Nêu được tốc độ phản ứng cho biết phản ứng xảy ra nhanh hay chậm.",
+   "Kể được bốn yếu tố ảnh hưởng: nồng độ, nhiệt độ, diện tích bề mặt, chất xúc tác.",
+   "Nêu được cách làm một thí nghiệm so sánh công bằng."
+  ],
+  "U": {
+   "generalization": "Phản ứng xảy ra khi các hạt va chạm hiệu quả, nên điều kiện nào làm tăng số va chạm hiệu quả thì làm phản ứng nhanh hơn.",
+   "khai_niem": [
+    {
+     "ten": "Nguyên nhân và kết quả (Cause and effect)",
+     "cau_hoi": "Nghiền nhỏ đá vôi thì điều gì ở bề mặt thay đổi, và vì sao khí thoát ra nhanh hơn?"
+    },
+    {
+     "ten": "Kiểm soát biến (Control of variables)",
+     "cau_hoi": "Vì sao mỗi lần chỉ được đổi một yếu tố?"
+    }
+   ]
+  },
+  "D": [
+   "Tính tốc độ trung bình từ bảng thể tích khí theo thời gian.",
+   "Thiết kế một thí nghiệm so sánh tốc độ và giải thích kết quả."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Hóa học lớp 10",
+ "ds_lop": [
+  "10CTA1",
+  "10CTA2",
+  "10CTA3",
+  "10CTA4",
+  "10CTA5",
+  "10CTA6"
+ ],
+ "chang": [
+  {
+   "ten": "Nhanh, chậm và va chạm",
+   "phut": 25,
+   "y_chinh": "Tốc độ là lượng chất thay đổi chia cho thời gian",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Viên sủi nào tan trước?",
+     "tieu_de": "Dự đoán ba cốc viên sủi",
+     "mo_ta": "Đoán trước khi học, chưa cần đúng.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Ba cốc đều 100 mL nước. Cốc A: nước lạnh, viên nguyên. Cốc B: nước ấm, viên nguyên. Cốc C: nước ấm, viên bẻ nhỏ. Cốc nào tan xong trước?",
+     "buoc": [
+      "Mỗi bạn xếp thứ tự ba cốc.",
+      "Nói lý do cho từng cặp A – B và B – C.",
+      "Thống nhất một thứ tự của nhóm."
+     ],
+     "phan_viec": "Một bạn nói lý do, một bạn phản biện, một bạn ghi.",
+     "ket_qua": "Một thứ tự và hai lý do.",
+     "goi_y": [
+      "A và B khác nhau đúng một điều gì?",
+      "B và C khác nhau đúng một điều gì?"
+     ],
+     "mau_cau": [
+      "Nhóm mình xếp ... vì B ấm hơn A nên ..., còn C nhỏ hơn B nên ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Cặp so sánh",
+        "Khác nhau ở",
+        "Cốc nhanh hơn"
+       ],
+       "dong": [
+        [
+         "A và B",
+         "Nhiệt độ",
+         "B"
+        ],
+        [
+         "B và C",
+         "Kích thước viên",
+         "C"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Thứ tự thường gặp: C, B, A.",
+       "Không so A với C để nói về nhiệt độ, vì hai cốc khác nhau hai điều."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Vì sao phản ứng nhanh hơn?",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Tốc độ phản ứng và các yếu tố ảnh hưởng",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "So sánh cho công bằng",
+   "phut": 30,
+   "y_chinh": "Mỗi lần chỉ đổi một yếu tố, giữ nguyên phần còn lại",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Thí nghiệm này sai ở đâu?",
+     "tieu_de": "Sửa một thí nghiệm chưa công bằng",
+     "mo_ta": "Tìm lỗi và viết lại cách làm.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Một nhóm muốn biết acid đặc hơn có phản ứng nhanh hơn không. Họ làm như bảng dưới và kết luận: nồng độ không ảnh hưởng.",
+     "buoc": [
+      "Tìm yếu tố thứ hai bị thay đổi.",
+      "Giải thích vì sao hai cốc lại mất thời gian bằng nhau.",
+      "Viết lại thí nghiệm đúng."
+     ],
+     "phan_viec": "Mỗi bạn làm một bước, rồi ghép lại.",
+     "ket_qua": "Một lỗi, một lời giải thích, một bảng mới.",
+     "goi_y": [
+      "Bột làm phản ứng nhanh hay chậm?",
+      "Hai tác động có thể bù cho nhau không?"
+     ],
+     "mau_cau": [
+      "Lỗi là ... . Cốc 1 loãng nhưng dùng bột nên ..., cốc 2 ... . Nhóm mình sửa: ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Điều cần xem",
+        "Trả lời"
+       ],
+       "dong": [
+        [
+         "Lỗi",
+         "Kích thước đá vôi cũng khác"
+        ],
+        [
+         "Vì sao bằng nhau",
+         "Bột làm nhanh lên, bù cho acid loãng"
+        ],
+        [
+         "Sửa lại",
+         "Cùng dùng viên to, cùng khối lượng, cùng nhiệt độ"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Số liệu không sai. Kết luận sai vì có hai yếu tố thay đổi."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Yếu tố",
+       "Cốc 1",
+       "Cốc 2"
+      ],
+      "dong": [
+       [
+        "Nồng độ acid",
+        "Thấp",
+        "Cao"
+       ],
+       [
+        "Đá vôi",
+        "Bột",
+        "Viên to"
+       ],
+       [
+        "Thời gian ngừng sủi bọt",
+        "3 phút",
+        "3 phút"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Đề xuất cách làm của bạn",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn đề xuất được cách làm một phản ứng nhanh hơn hoặc chậm lại và giải thích bằng va chạm giữa các hạt.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Làm nhanh hơn hoặc chậm lại",
+     "mo_ta": "Chọn một phản ứng trong đời sống và đề xuất cách điều khiển nó.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Cho xem ba cốc viên sủi. Hỏi: cốc nào tan xong trước?",
+   "hs": "Dự đoán theo nhóm 3, đăng lên Canvas.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Cho tính tốc độ từ bảng. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Nối yếu tố với va chạm, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Làm mẫu bảng thiết kế thí nghiệm. Tổ chức nhóm 2.",
+   "hs": "Làm phiếu, sửa thí nghiệm chưa công bằng.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Giao bài đề xuất. Nhắc: không tự làm với acid ở nhà.",
+   "hs": "Viết thiết kế và lời giải thích.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Quay lại chuyện tủ lạnh và củi chẻ nhỏ.",
+   "hs": "Sửa câu đầu bài, trả lời hỏi nhanh.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Nhanh hay chậm, đo bằng gì?",
+   "ten_ngan": "Tốc độ",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Tính tốc độ trung bình từ số liệu",
+   "khoi_dong": "Viên sủi tan trong nước nóng và nước lạnh. Làm sao nói chính xác cốc nào nhanh hơn?",
+   "dinh_nghia": [
+    {
+     "ten": "Tốc độ phản ứng",
+     "html": "Cho biết lượng chất thay đổi <b>trong một đơn vị thời gian</b>."
+    },
+    {
+     "ten": "Tốc độ trung bình",
+     "html": "Lượng khí sinh ra <b>chia cho</b> thời gian, ví dụ mL/phút."
+    }
+   ],
+   "y": [
+    "Phản ứng có thể mất vài giây hoặc nhiều năm.",
+    "Có thể đo thể tích khí, khối lượng hoặc màu sắc theo thời gian.",
+    "Phản ứng thường nhanh lúc đầu rồi chậm dần."
+   ],
+   "nhan_manh": "Tốc độ trung bình = lượng khí sinh ra : thời gian",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ghi thể tích khí ban đầu",
+     "Bấm giờ",
+     "Ghi thể tích sau mỗi phút",
+     "Lấy phần tăng chia thời gian"
+    ],
+    "mo_ta": "Ghi thể tích khí ban đầu → Bấm giờ → Ghi thể tích sau mỗi phút → Lấy phần tăng chia thời gian"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: tốc độ giảm dần theo thời gian",
+    "de": "Cho đá vôi vào dung dịch acid, đo khí carbon dioxide (số ví dụ).",
+    "cot": [
+     "Khoảng thời gian",
+     "Thể tích khí tăng",
+     "Tốc độ trung bình"
+    ],
+    "dong": [
+     [
+      "Phút 0 – 1",
+      "20 mL",
+      "20 mL/phút"
+     ],
+     [
+      "Phút 1 – 2",
+      "12 mL",
+      "12 mL/phút"
+     ],
+     [
+      "Phút 2 – 3",
+      "7 mL",
+      "7 mL/phút"
+     ]
+    ],
+    "ket_luan": "Càng về sau, chất tham gia càng ít nên chậm lại"
+   },
+   "loi_hay_gap": [
+    "Nói phản ứng nào nhiều khí hơn thì nhanh hơn. Phải xét cả thời gian.",
+    "Nghĩ rằng phản ứng nhanh đều từ đầu đến cuối."
+   ],
+   "tom_tat": "Tốc độ là lượng chất thay đổi chia cho thời gian",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Sau 2 phút sinh ra 30 mL khí. Tốc độ trung bình là bao nhiêu?",
+     "dung": "15 mL/phút",
+     "sai": [
+      "30 mL/phút",
+      "60 mL/phút",
+      "28 mL/phút"
+     ],
+     "giai": "30 : 2 = 15.",
+     "goi_y": "Lấy lượng khí chia cho số phút."
+    },
+    {
+     "k": "mc",
+     "hoi": "Vì sao phản ứng thường chậm dần?",
+     "dung": "Chất tham gia còn ít dần",
+     "sai": [
+      "Bình phản ứng nhỏ lại",
+      "Khí nặng hơn không khí",
+      "Đồng hồ chạy chậm"
+     ],
+     "giai": "Ít hạt hơn thì ít va chạm hơn.",
+     "goi_y": "Điều gì xảy ra với nồng độ chất tham gia?"
+    }
+   ]
+  },
+  {
+   "ten": "Vì sao phản ứng nhanh hơn?",
+   "ten_ngan": "Va chạm",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Giải thích bằng va chạm giữa các hạt",
+   "khoi_dong": "Sân trường đông người thì hay va vào nhau hơn. Các hạt trong dung dịch thì sao?",
+   "dinh_nghia": [
+    {
+     "ten": "Va chạm hiệu quả",
+     "html": "Va chạm <b>đủ mạnh, đúng hướng</b> để tạo chất mới."
+    },
+    {
+     "ten": "Chất xúc tác",
+     "html": "Chất làm phản ứng nhanh hơn nhưng <b>không bị tiêu hao</b> sau phản ứng."
+    }
+   ],
+   "y": [
+    "Nồng độ cao: nhiều hạt hơn trong cùng thể tích.",
+    "Nhiệt độ cao: hạt chuyển động nhanh, va chạm mạnh hơn.",
+    "Nghiền nhỏ: nhiều hạt ở bề mặt được tiếp xúc hơn."
+   ],
+   "nhan_manh": "Nhiều va chạm hiệu quả hơn → phản ứng nhanh hơn",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/va_cham.png",
+    "mo_ta": "Hai bình cùng thể tích, bình nồng độ cao có nhiều hạt hơn"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: nối yếu tố với điều xảy ra ở các hạt",
+    "de": "Mỗi yếu tố làm va chạm thay đổi theo cách riêng.",
+    "cot": [
+     "Thay đổi",
+     "Ở mức hạt",
+     "Ví dụ quanh ta"
+    ],
+    "dong": [
+     [
+      "Tăng nồng độ",
+      "Nhiều hạt hơn",
+      "Than cháy mạnh hơn trong oxygen"
+     ],
+     [
+      "Tăng nhiệt độ",
+      "Va chạm nhiều và mạnh hơn",
+      "Nồi áp suất nấu nhanh"
+     ],
+     [
+      "Nghiền nhỏ",
+      "Bề mặt tiếp xúc lớn hơn",
+      "Củi chẻ nhỏ dễ cháy"
+     ],
+     [
+      "Thêm xúc tác",
+      "Dễ xảy ra hơn",
+      "Enzyme trong nước bọt"
+     ]
+    ],
+    "ket_luan": "Yếu tố nào cũng làm tăng va chạm hiệu quả"
+   },
+   "loi_hay_gap": [
+    "Nói chất xúc tác bị dùng hết sau phản ứng.",
+    "Nói nghiền nhỏ làm tăng khối lượng. Khối lượng giữ nguyên, bề mặt tăng."
+   ],
+   "tom_tat": "Nhiều va chạm hiệu quả hơn thì phản ứng nhanh hơn",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Cùng khối lượng, đá vôi dạng nào phản ứng với acid nhanh nhất?",
+     "dung": "Bột mịn",
+     "sai": [
+      "Viên to",
+      "Viên vừa",
+      "Nguyên khối"
+     ],
+     "giai": "Bột mịn có tổng diện tích bề mặt lớn nhất.",
+     "goi_y": "Dạng nào có nhiều chỗ tiếp xúc với acid nhất?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Tăng nhiệt độ làm các hạt thế nào?",
+     "dung": "Chuyển động nhanh hơn, va chạm mạnh hơn",
+     "sai": [
+      "Nặng hơn",
+      "To ra nhiều lần",
+      "Biến mất dần"
+     ],
+     "giai": "Va chạm mạnh dễ tạo chất mới hơn.",
+     "goi_y": "Nghĩ tới tốc độ di chuyển của hạt."
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Đang thay đổi yếu tố nào?",
+     "huong_dan": "Chọn yếu tố chính trong mỗi việc làm.",
+     "nhom": [
+      "Nhiệt độ",
+      "Diện tích bề mặt",
+      "Nồng độ"
+     ],
+     "goi_y": "Hỏi: nóng lạnh, to nhỏ, hay đặc loãng?",
+     "muc": [
+      {
+       "cau": "Cất thịt trong tủ lạnh",
+       "nhom": "Nhiệt độ",
+       "vi_sao": "Nhiệt độ thấp làm phản ứng phân hủy chậm lại."
+      },
+      {
+       "cau": "Giã nhỏ viên thuốc sủi",
+       "nhom": "Diện tích bề mặt",
+       "vi_sao": "Bột có bề mặt tiếp xúc lớn hơn."
+      },
+      {
+       "cau": "Pha acid loãng ra",
+       "nhom": "Nồng độ",
+       "vi_sao": "Số hạt acid trong cùng thể tích giảm."
+      },
+      {
+       "cau": "Chẻ nhỏ khúc củi",
+       "nhom": "Diện tích bề mặt",
+       "vi_sao": "Nhiều gỗ tiếp xúc với oxygen hơn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "So sánh cho công bằng",
+   "ten_ngan": "Thí nghiệm",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Chỉ ra yếu tố thay đổi và yếu tố giữ nguyên",
+   "khoi_dong": "Một bạn đổi cả nhiệt độ và kích thước viên sủi cùng lúc. Bạn ấy kết luận được gì?",
+   "dinh_nghia": [
+    {
+     "ten": "Biến thay đổi",
+     "html": "Yếu tố <b>duy nhất</b> ta cố ý làm khác."
+    },
+    {
+     "ten": "Biến giữ nguyên",
+     "html": "Mọi yếu tố còn lại phải <b>như nhau</b> ở các cốc."
+    }
+   ],
+   "y": [
+    "Mỗi lần chỉ đổi một yếu tố.",
+    "Chọn trước đại lượng để đo: thời gian hoặc thể tích khí.",
+    "Làm ít nhất hai lần để tin vào kết quả."
+   ],
+   "nhan_manh": "Một thay đổi, một phép đo, còn lại giữ nguyên",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bot_va_vien.png",
+    "mo_ta": "Đá vôi bột cho khí nhanh hơn đá vôi viên nhưng thể tích khí cuối cùng gần bằng nhau (số ví dụ)"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: thiết kế thí nghiệm viên sủi",
+    "de": "Câu hỏi: nước nóng có làm viên sủi tan nhanh hơn không?",
+    "cot": [
+     "Yếu tố",
+     "Cốc 1",
+     "Cốc 2"
+    ],
+    "dong": [
+     [
+      "Nhiệt độ nước",
+      "20 °C",
+      "50 °C"
+     ],
+     [
+      "Lượng nước",
+      "100 mL",
+      "100 mL"
+     ],
+     [
+      "Viên sủi",
+      "1 viên nguyên",
+      "1 viên nguyên"
+     ],
+     [
+      "Đo gì",
+      "Thời gian tan hết",
+      "Thời gian tan hết"
+     ]
+    ],
+    "ket_luan": "Chỉ nhiệt độ khác nhau"
+   },
+   "loi_hay_gap": [
+    "Đổi hai yếu tố cùng lúc rồi kết luận về một yếu tố.",
+    "Nói bột cho nhiều khí hơn viên. Cùng khối lượng, dư acid thì lượng khí như nhau, chỉ nhanh hơn."
+   ],
+   "tom_tat": "Mỗi lần chỉ đổi một yếu tố, giữ nguyên phần còn lại",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Muốn biết nồng độ acid ảnh hưởng thế nào, cần giữ nguyên gì?",
+     "dung": "Nhiệt độ và kích thước đá vôi",
+     "sai": [
+      "Nồng độ acid",
+      "Thời gian phản ứng",
+      "Không cần giữ gì"
+     ],
+     "giai": "Chỉ nồng độ được khác nhau.",
+     "goi_y": "Yếu tố đang nghiên cứu thì phải thay đổi."
+    },
+    {
+     "k": "mc",
+     "hoi": "Trên đồ thị, đường của đá vôi bột dốc hơn lúc đầu. Điều đó nghĩa là gì?",
+     "dung": "Bột phản ứng nhanh hơn",
+     "sai": [
+      "Bột nặng hơn",
+      "Bột cho nhiều khí hơn khi kết thúc",
+      "Bột không phản ứng"
+     ],
+     "giai": "Dốc hơn là nhiều khí hơn trong mỗi phút.",
+     "goi_y": "Nhìn lượng khí trong phút đầu tiên."
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Tính tốc độ trung bình trong từng khoảng (số ví dụ). Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Khoảng cuối dài 2 phút nên lấy 12 : 2 = 6.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Khoảng thời gian",
+     "Thể tích đầu",
+     "Thể tích cuối",
+     "Tốc độ (mL/phút)"
+    ],
+    "hang": [
+     [
+      "Phút 0 – 1 (mẫu)",
+      "0 mL",
+      "24 mL",
+      "24"
+     ],
+     [
+      "Phút 1 – 2",
+      "24 mL",
+      "38 mL",
+      ""
+     ],
+     [
+      "Phút 2 – 4",
+      "38 mL",
+      "50 mL",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Phút 0 – 1 (mẫu)",
+      "0 mL",
+      "24 mL",
+      "24"
+     ],
+     [
+      "Phút 1 – 2",
+      "24 mL",
+      "38 mL",
+      "14"
+     ],
+     [
+      "Phút 2 – 4",
+      "38 mL",
+      "50 mL",
+      "6"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Vì sao tốc độ giảm dần? Dùng từ va chạm trong câu trả lời.",
+   "ma": [
+    "U1"
+   ],
+   "dong": 3,
+   "dap_an": "Chất tham gia bị dùng dần, còn ít hạt hơn nên số va chạm hiệu quả trong mỗi giây giảm.",
+   "goi_y": "Chất tham gia còn nhiều hay ít?"
+  },
+  {
+   "cau": "Thiết kế thí nghiệm: bẻ nhỏ viên sủi có làm tan nhanh hơn không?",
+   "ma": [
+    "K3",
+    "D2",
+    "U2"
+   ],
+   "dong": 0,
+   "dap_an": "Chỉ kích thước khác nhau. Lượng thuốc trong hai cốc phải bằng nhau.",
+   "phan": "Phần B. Vận dụng",
+   "bang": {
+    "dau": [
+     "Yếu tố",
+     "Cốc 1",
+     "Cốc 2"
+    ],
+    "hang": [
+     [
+      "Kích thước viên",
+      "",
+      ""
+     ],
+     [
+      "Nhiệt độ nước",
+      "",
+      ""
+     ],
+     [
+      "Lượng nước",
+      "",
+      ""
+     ],
+     [
+      "Đo gì",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Kích thước viên",
+      "1 viên nguyên",
+      "1 viên bẻ nhỏ"
+     ],
+     [
+      "Nhiệt độ nước",
+      "như nhau",
+      "như nhau"
+     ],
+     [
+      "Lượng nước",
+      "như nhau",
+      "như nhau"
+     ],
+     [
+      "Đo gì",
+      "thời gian tan hết",
+      "thời gian tan hết"
+     ]
+    ]
+   }
+  },
+  {
+   "cau": "Vẽ dạng hai đường thể tích khí theo thời gian: acid đặc và acid loãng, cùng khối lượng đá vôi, đều dư acid.",
+   "ma": [
+    "U1",
+    "D2"
+   ],
+   "dong": 4,
+   "dap_an": "Acid đặc dốc hơn. Hai đường kết thúc ở cùng một mức vì cùng lượng đá vôi.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Đường nào dốc hơn lúc đầu?",
+    "Hai đường kết thúc ở mức nào?",
+    "Viết một câu giải thích."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Tốc độ phản ứng cho biết điều gì?",
+   "dung": "Phản ứng xảy ra nhanh hay chậm",
+   "sai": [
+    "Phản ứng tỏa nhiều nhiệt",
+    "Chất nào nặng hơn",
+    "Màu của sản phẩm"
+   ],
+   "giai": "Đó là lượng chất thay đổi theo thời gian."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Yếu tố nào KHÔNG thuộc bốn yếu tố đã học?",
+   "dung": "Màu của bình chứa",
+   "sai": [
+    "Nồng độ",
+    "Nhiệt độ",
+    "Chất xúc tác"
+   ],
+   "giai": "Bốn yếu tố: nồng độ, nhiệt độ, bề mặt, xúc tác."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Chất làm phản ứng nhanh hơn mà không bị tiêu hao gọi là gì?",
+   "dung": "Chất xúc tác",
+   "sai": [
+    "Chất tham gia",
+    "Sản phẩm",
+    "Dung môi"
+   ],
+   "giai": "Đó là định nghĩa chất xúc tác."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Trong một thí nghiệm so sánh, nên thay đổi mấy yếu tố mỗi lần?",
+   "dung": "Một",
+   "sai": [
+    "Hai",
+    "Ba",
+    "Càng nhiều càng tốt"
+   ],
+   "giai": "Đổi một yếu tố thì mới biết nguyên nhân."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Đơn vị nào phù hợp với tốc độ sinh khí?",
+   "dung": "mL/phút",
+   "sai": [
+    "mL",
+    "phút",
+    "gam"
+   ],
+   "giai": "Lượng khí chia cho thời gian."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Vì sao bột sắt phản ứng với acid nhanh hơn đinh sắt cùng khối lượng?",
+   "dung": "Bề mặt tiếp xúc lớn hơn",
+   "sai": [
+    "Bột nặng hơn",
+    "Bột nóng hơn",
+    "Bột là chất xúc tác"
+   ],
+   "giai": "Nhiều nguyên tử sắt tiếp xúc với acid hơn."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Từ phút 1 đến phút 3, thể tích khí tăng từ 20 mL lên 44 mL. Tốc độ trung bình?",
+   "dung": "12 mL/phút",
+   "sai": [
+    "24 mL/phút",
+    "22 mL/phút",
+    "44 mL/phút"
+   ],
+   "giai": "24 mL trong 2 phút."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2",
+    "D2"
+   ],
+   "hoi": "Cốc 1: viên nguyên, nước lạnh. Cốc 2: bột, nước nóng. Vì sao chưa kết luận được về nhiệt độ?",
+   "dung": "Kích thước cũng khác nhau",
+   "sai": [
+    "Nước quá ít",
+    "Phải dùng ba cốc",
+    "Nước nóng không an toàn"
+   ],
+   "giai": "Có hai yếu tố cùng thay đổi."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Pha loãng acid làm phản ứng chậm lại vì sao?",
+   "dung": "Ít hạt acid hơn trong cùng thể tích",
+   "sai": [
+    "Acid nặng hơn",
+    "Đá vôi nhỏ lại",
+    "Nước là chất xúc tác"
+   ],
+   "giai": "Số va chạm giảm."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "hoi": "Nhai kĩ cơm giúp tiêu hóa nhanh hơn chủ yếu vì sao?",
+   "dung": "Tăng bề mặt tiếp xúc với enzyme",
+   "sai": [
+    "Làm khối lượng cơm tăng lên",
+    "Làm nhiệt độ cơm giảm đi",
+    "Giảm số enzyme trong miệng"
+   ],
+   "giai": "Hạt cơm nhỏ hơn, bề mặt lớn hơn."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Sau 5 phút thu 60 mL khí. Tốc độ trung bình bao nhiêu mL/phút?",
+   "so": 12,
+   "giai": "60 : 5 = 12."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Phút 2 có 26 mL, phút 6 có 50 mL. Tốc độ trung bình trong khoảng này là bao nhiêu mL/phút?",
+   "so": 6,
+   "giai": "24 : 4 = 6."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2",
+    "U2"
+   ],
+   "hoi": "Muốn kiểm tra ảnh hưởng của chất xúc tác, cặp cốc nào phù hợp?",
+   "dung": "Giống hệt nhau, chỉ khác có hay không có xúc tác",
+   "sai": [
+    "Một cốc nóng có xúc tác, một cốc lạnh không có",
+    "Hai cốc cùng có xúc tác",
+    "Hai cốc khác chất tham gia"
+   ],
+   "giai": "Chỉ xúc tác được khác."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Bình nào phản ứng nhanh hơn?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/va_cham.png",
+    "mo_ta": "Hai bình cùng thể tích, bình nồng độ cao có nhiều hạt hơn"
+   },
+   "hoi": "Viên sủi tan trong nước nóng và nước lạnh. Làm sao nói chính xác cốc nào nhanh hơn?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Bình nào hạt dễ va vào nhau hơn?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn bước đo tốc độ",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ghi thể tích khí ban đầu",
+     "Bấm giờ",
+     "Ghi thể tích sau mỗi phút",
+     "Lấy phần tăng chia thời gian"
+    ],
+    "mo_ta": "Ghi thể tích khí ban đầu → Bấm giờ → Ghi thể tích sau mỗi phút → Lấy phần tăng chia thời gian"
+   },
+   "the": [
+    {
+     "ten": "Tốc độ phản ứng",
+     "noi": "Cho biết lượng chất thay đổi trong một đơn vị thời gian."
+    },
+    {
+     "ten": "Tốc độ trung bình",
+     "noi": "Lượng khí sinh ra chia cho thời gian, ví dụ mL/phút."
+    }
+   ],
+   "chot": "Tốc độ là lượng chất thay đổi chia cho thời gian",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nói phản ứng nào nhiều khí hơn thì nhanh hơn. Phải xét cả thời gian."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Tốc độ giảm dần theo thời gian",
+   "cot": [
+    "Khoảng thời gian",
+    "Thể tích khí tăng",
+    "Tốc độ trung bình"
+   ],
+   "dong": [
+    [
+     "Phút 0 – 1",
+     "20 mL",
+     "20 mL/phút"
+    ],
+    [
+     "Phút 1 – 2",
+     "12 mL",
+     "12 mL/phút"
+    ],
+    [
+     "Phút 2 – 3",
+     "7 mL",
+     "7 mL/phút"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Càng về sau, chất tham gia càng ít nên chậm lại",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Cho đá vôi vào dung dịch acid, đo khí carbon dioxide (số ví dụ)."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Tốc độ cho biết gì?",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bình nào có nhiều va chạm hơn?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/va_cham.png",
+    "mo_ta": "Hai bình cùng thể tích, bình nồng độ cao có nhiều hạt hơn"
+   },
+   "the": [
+    {
+     "ten": "Va chạm hiệu quả",
+     "noi": "Va chạm đủ mạnh, đúng hướng để tạo chất mới."
+    },
+    {
+     "ten": "Chất xúc tác",
+     "noi": "Chất làm phản ứng nhanh hơn nhưng không bị tiêu hao sau phản ứng."
+    }
+   ],
+   "chot": "Nhiều va chạm hiệu quả hơn thì phản ứng nhanh hơn",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nói chất xúc tác bị dùng hết sau phản ứng."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Nối yếu tố với điều xảy ra ở các hạt",
+   "cot": [
+    "Thay đổi",
+    "Ở mức hạt",
+    "Ví dụ quanh ta"
+   ],
+   "dong": [
+    [
+     "Tăng nồng độ",
+     "Nhiều hạt hơn",
+     "Than cháy mạnh hơn trong oxygen"
+    ],
+    [
+     "Tăng nhiệt độ",
+     "Va chạm nhiều và mạnh hơn",
+     "Nồi áp suất nấu nhanh"
+    ],
+    [
+     "Nghiền nhỏ",
+     "Bề mặt tiếp xúc lớn hơn",
+     "Củi chẻ nhỏ dễ cháy"
+    ],
+    [
+     "Thêm xúc tác",
+     "Dễ xảy ra hơn",
+     "Enzyme trong nước bọt"
+    ]
+   ],
+   "nhan_manh": [
+    3
+   ],
+   "chot": "Yếu tố nào cũng làm tăng va chạm hiệu quả",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Mỗi yếu tố làm va chạm thay đổi theo cách riêng."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Vì sao phản ứng nhanh hơn?",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Yếu tố nào không có mặt?",
+   "cau": 2
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bột và viên: khác gì, giống gì?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bot_va_vien.png",
+    "mo_ta": "Đá vôi bột cho khí nhanh hơn đá vôi viên nhưng thể tích khí cuối cùng gần bằng nhau (số ví dụ)"
+   },
+   "the": [
+    {
+     "ten": "Biến thay đổi",
+     "noi": "Yếu tố duy nhất ta cố ý làm khác."
+    },
+    {
+     "ten": "Biến giữ nguyên",
+     "noi": "Mọi yếu tố còn lại phải như nhau ở các cốc."
+    }
+   ],
+   "chot": "Mỗi lần chỉ đổi một yếu tố, giữ nguyên phần còn lại",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Đổi hai yếu tố cùng lúc rồi kết luận về một yếu tố."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Thiết kế thí nghiệm viên sủi",
+   "cot": [
+    "Yếu tố",
+    "Cốc 1",
+    "Cốc 2"
+   ],
+   "dong": [
+    [
+     "Nhiệt độ nước",
+     "20 °C",
+     "50 °C"
+    ],
+    [
+     "Lượng nước",
+     "100 mL",
+     "100 mL"
+    ],
+    [
+     "Viên sủi",
+     "1 viên nguyên",
+     "1 viên nguyên"
+    ],
+    [
+     "Đo gì",
+     "Thời gian tan hết",
+     "Thời gian tan hết"
+    ]
+   ],
+   "nhan_manh": [
+    3
+   ],
+   "chot": "Chỉ nhiệt độ khác nhau",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Câu hỏi: nước nóng có làm viên sủi tan nhanh hơn không?"
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Hai lời giải thích, câu nào đủ hơn?",
+   "hai": [
+    {
+     "ten": "Đủ ý",
+     "noi": [
+      "• Nghiền nhỏ, bề mặt lớn hơn",
+      "• Nhiều hạt va chạm với acid hơn",
+      "• Nên khí thoát ra nhanh hơn"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Chưa đủ",
+     "noi": [
+      "• “Vì bột nhỏ hơn”",
+      "• “Vì bột mạnh hơn”",
+      "• Thiếu: các hạt gặp nhau thế nào?"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Nối ba ý: thay đổi, va chạm, tốc độ",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Đổi mấy yếu tố?",
+   "cau": 4
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người đo",
+     "noi": "Đọc số liệu, tính tốc độ."
+    },
+    {
+     "ten": "Bạn 2: Người giải thích",
+     "noi": "Nói điều xảy ra ở các hạt."
+    },
+    {
+     "ten": "Bạn 3: Người soát",
+     "noi": "Hỏi: có mấy yếu tố đang thay đổi?"
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Làm nhanh hơn hoặc chậm lại",
+   "buoc": [
+    {
+     "ten": "Chọn một phản ứng và nói bạn muốn nhanh hay chậm."
+    },
+    {
+     "ten": "Chọn một yếu tố để thay đổi."
+    },
+    {
+     "ten": "Vẽ hoặc viết điều xảy ra với các hạt."
+    },
+    {
+     "ten": "Lập bảng thí nghiệm để kiểm tra đề xuất, chưa cần làm thật."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Quả táo cắt ra bị thâm, đinh sắt bị gỉ, cơm nguội bị thiu, viên sủi tan chậm. Hãy chọn một chuyện và đề xuất cách làm nó nhanh hơn hoặc chậm lại."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Tốc độ là lượng chất thay đổi chia cho thời gian",
+    "Nhiều va chạm hiệu quả hơn thì phản ứng nhanh hơn",
+    "Mỗi lần chỉ đổi một yếu tố, giữ nguyên phần còn lại"
+   ],
+   "chot": "Muốn nhanh hơn, hãy tăng va chạm hiệu quả",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Vì sao phản ứng nhanh hơn?",
+   "loi": "Củi chẻ nhỏ cháy nhanh hơn khúc củi to. Thức ăn trong tủ lạnh lâu hỏng hơn để ngoài. Hai chuyện này có chung một lời giải thích.",
+   "y": [
+    "Hóa học 10"
+   ]
+  },
+  {
+   "tieu_de": "Đo nhanh hay chậm",
+   "loi": "Trước hết, ta cần đo. Đây là số ví dụ của một phản ứng tạo khí. Phút đầu có hai mươi mi li lít. Phút thứ hai chỉ thêm mười hai. Phản ứng chậm dần, vì chất tham gia còn ít dần.",
+   "bang": {
+    "cot": [
+     "Khoảng thời gian",
+     "Thể tích khí tăng",
+     "Tốc độ trung bình"
+    ],
+    "dong": [
+     [
+      "Phút 0 – 1",
+      "20 mL",
+      "20 mL/phút"
+     ],
+     [
+      "Phút 1 – 2",
+      "12 mL",
+      "12 mL/phút"
+     ],
+     [
+      "Phút 2 – 3",
+      "7 mL",
+      "7 mL/phút"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Tốc độ trung bình",
+   "loi": "Lấy lượng khí sinh ra, chia cho thời gian, ta được tốc độ trung bình. Nhiều khí hơn chưa chắc đã nhanh hơn. Phải xem mất bao lâu.",
+   "cong_thuc": "Tốc độ = lượng khí : thời gian"
+  },
+  {
+   "tieu_de": "Các hạt phải gặp nhau",
+   "loi": "Phản ứng chỉ xảy ra khi các hạt va chạm đủ mạnh và đúng hướng. Bình bên phải có nhiều hạt hơn trong cùng thể tích. Các hạt gặp nhau nhiều hơn, nên phản ứng nhanh hơn.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/va_cham.png",
+    "mo_ta": "Hai bình cùng thể tích, bình nồng độ cao có nhiều hạt hơn"
+   }
+  },
+  {
+   "tieu_de": "Bốn cách làm nhanh hơn",
+   "loi": "Tăng nồng độ thì có nhiều hạt hơn. Tăng nhiệt độ thì hạt va chạm mạnh hơn. Nghiền nhỏ thì bề mặt tiếp xúc lớn hơn. Chất xúc tác giúp phản ứng dễ xảy ra hơn, và không bị tiêu hao.",
+   "bang": {
+    "cot": [
+     "Thay đổi",
+     "Ở mức hạt",
+     "Ví dụ quanh ta"
+    ],
+    "dong": [
+     [
+      "Tăng nồng độ",
+      "Nhiều hạt hơn",
+      "Than cháy mạnh hơn trong oxygen"
+     ],
+     [
+      "Tăng nhiệt độ",
+      "Va chạm nhiều và mạnh hơn",
+      "Nồi áp suất nấu nhanh"
+     ],
+     [
+      "Nghiền nhỏ",
+      "Bề mặt tiếp xúc lớn hơn",
+      "Củi chẻ nhỏ dễ cháy"
+     ],
+     [
+      "Thêm xúc tác",
+      "Dễ xảy ra hơn",
+      "Enzyme trong nước bọt"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Lấy cùng khối lượng đá vôi, một phần nghiền bột, một phần để viên. Phần nào cho khí nhanh hơn? Và cuối cùng, phần nào cho nhiều khí hơn? Tạm dừng để đoán nhé.",
+   "thu": "Cùng khối lượng: đá vôi bột hay viên cho khí nhanh hơn? Cuối cùng loại nào nhiều khí hơn?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Kết quả",
+   "loi": "Đường của bột dốc hơn, nên bột nhanh hơn. Nhưng hai đường lên tới gần cùng một mức. Cùng lượng đá vôi thì cho cùng lượng khí. Nghiền nhỏ chỉ làm nhanh hơn, không làm nhiều hơn.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/bot_va_vien.png",
+    "mo_ta": "Đá vôi bột cho khí nhanh hơn đá vôi viên nhưng thể tích khí cuối cùng gần bằng nhau (số ví dụ)"
+   }
+  },
+  {
+   "tieu_de": "So sánh cho công bằng",
+   "loi": "Muốn kết luận về nhiệt độ, chỉ được đổi nhiệt độ. Lượng nước và viên sủi phải như nhau. Đổi hai thứ cùng lúc thì không biết nguyên nhân là gì.",
+   "bang": {
+    "cot": [
+     "Yếu tố",
+     "Cốc 1",
+     "Cốc 2"
+    ],
+    "dong": [
+     [
+      "Nhiệt độ nước",
+      "20 °C",
+      "50 °C"
+     ],
+     [
+      "Lượng nước",
+      "100 mL",
+      "100 mL"
+     ],
+     [
+      "Viên sủi",
+      "1 viên nguyên",
+      "1 viên nguyên"
+     ],
+     [
+      "Đo gì",
+      "Thời gian tan hết",
+      "Thời gian tan hết"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Giải thích cho đủ",
+   "loi": "Khi giải thích, hãy nối ba ý. Ta đã thay đổi điều gì. Các hạt va chạm khác đi thế nào. Và vì vậy tốc độ thay đổi ra sao.",
+   "so_sanh": [
+    {
+     "ten": "Đủ ý",
+     "y": [
+      "Nghiền nhỏ, bề mặt lớn hơn",
+      "Nhiều hạt va chạm với acid hơn",
+      "Nên khí thoát ra nhanh hơn"
+     ]
+    },
+    {
+     "ten": "Chưa đủ",
+     "y": [
+      "“Vì bột nhỏ hơn”",
+      "“Vì bột mạnh hơn”",
+      "Thiếu: các hạt gặp nhau thế nào?"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Vậy củi chẻ nhỏ có bề mặt lớn hơn. Tủ lạnh làm va chạm yếu đi. Cả hai đều là chuyện va chạm. Bạn hãy tìm thêm một ví dụ trong bếp nhà mình nhé.",
+   "buoc": [
+    "Tốc độ là lượng thay đổi chia thời gian",
+    "Nhiều va chạm hiệu quả hơn thì nhanh hơn",
+    "Mỗi lần chỉ đổi một yếu tố"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Phản ứng nào xảy ra chậm nhất?",
+   "dung": "Sắt gỉ ngoài trời",
+   "sai": [
+    "Đốt cháy khí gas",
+    "Pháo hoa nổ",
+    "Viên sủi tan trong nước"
+   ],
+   "giai": "Sắt gỉ mất nhiều ngày tới nhiều năm."
+  },
+  {
+   "k": "mc",
+   "hoi": "Trong 4 phút thu được 48 mL khí. Tốc độ trung bình là bao nhiêu?",
+   "dung": "12 mL/phút",
+   "sai": [
+    "44 mL/phút",
+    "192 mL/phút",
+    "52 mL/phút"
+   ],
+   "giai": "48 : 4 = 12."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vì sao thức ăn để tủ lạnh lâu hỏng?",
+   "dung": "Nhiệt độ thấp làm phản ứng chậm lại",
+   "sai": [
+    "Tủ lạnh không có không khí",
+    "Thức ăn nhẹ đi",
+    "Ánh sáng mạnh hơn"
+   ],
+   "giai": "Nhiệt độ giảm thì va chạm hiệu quả giảm."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vì sao than tổ ong có nhiều lỗ?",
+   "dung": "Tăng diện tích tiếp xúc với oxygen",
+   "sai": [
+    "Giảm nhiệt độ cháy",
+    "Làm than nặng hơn",
+    "Tăng nồng độ than"
+   ],
+   "giai": "Bề mặt lớn hơn nên cháy tốt hơn."
+  },
+  {
+   "k": "mc",
+   "hoi": "Chất xúc tác có đặc điểm nào?",
+   "dung": "Làm phản ứng nhanh hơn, không bị tiêu hao",
+   "sai": [
+    "Bị dùng hết đầu tiên",
+    "Làm tăng lượng sản phẩm vô hạn",
+    "Luôn là chất khí"
+   ],
+   "giai": "Sau phản ứng vẫn thu lại được."
+  },
+  {
+   "k": "mc",
+   "hoi": "MnO₂ được thêm vào H₂O₂ để khí thoát ra nhanh hơn. MnO₂ đóng vai trò gì?",
+   "dung": "Chất xúc tác",
+   "sai": [
+    "Chất tham gia",
+    "Sản phẩm",
+    "Dung môi"
+   ],
+   "giai": "MnO₂ làm H₂O₂ phân hủy nhanh hơn."
+  },
+  {
+   "k": "mc",
+   "hoi": "Tăng nồng độ acid thì phản ứng với đá vôi nhanh hơn vì sao?",
+   "dung": "Nhiều hạt acid va chạm với bề mặt hơn",
+   "sai": [
+    "Đá vôi to ra",
+    "Nhiệt độ luôn giảm",
+    "Acid trở thành xúc tác"
+   ],
+   "giai": "Số va chạm tăng."
+  },
+  {
+   "k": "mc",
+   "hoi": "Cùng khối lượng đá vôi, dư acid. Bột so với viên thì thể tích khí cuối cùng thế nào?",
+   "dung": "Bằng nhau",
+   "sai": [
+    "Bột nhiều hơn",
+    "Viên nhiều hơn",
+    "Bột không có khí"
+   ],
+   "giai": "Cùng lượng đá vôi tạo cùng lượng khí."
+  },
+  {
+   "k": "mc",
+   "hoi": "Phút đầu thu 18 mL, phút thứ hai thu thêm 10 mL. Nhận xét nào đúng?",
+   "dung": "Phản ứng đang chậm dần",
+   "sai": [
+    "Phản ứng đang nhanh dần",
+    "Tốc độ không đổi",
+    "Phản ứng đã dừng"
+   ],
+   "giai": "10 mL/phút nhỏ hơn 18 mL/phút."
+  },
+  {
+   "k": "mc",
+   "hoi": "Quạt vào bếp than làm than cháy mạnh hơn chủ yếu vì sao?",
+   "dung": "Đưa thêm oxygen tới than",
+   "sai": [
+    "Làm than lạnh đi",
+    "Giảm diện tích bề mặt",
+    "Quạt là chất xúc tác"
+   ],
+   "giai": "Nồng độ oxygen quanh than được giữ cao."
+  },
+  {
+   "k": "ma",
+   "hoi": "Cách nào làm phản ứng nhanh hơn?",
+   "dung": [
+    "Đun nóng",
+    "Nghiền nhỏ chất rắn"
+   ],
+   "sai": [
+    "Pha loãng",
+    "Làm lạnh"
+   ],
+   "giai": "Cả hai làm tăng va chạm hiệu quả."
+  },
+  {
+   "k": "ma",
+   "hoi": "Có thể theo dõi đại lượng nào để đo tốc độ phản ứng tạo khí?",
+   "dung": [
+    "Thể tích khí",
+    "Khối lượng bình hở"
+   ],
+   "sai": [
+    "Tên của chất",
+    "Hình dạng ống nghiệm"
+   ],
+   "giai": "Đó là những thứ thay đổi theo thời gian."
+  },
+  {
+   "k": "ma",
+   "hoi": "So sánh viên sủi trong nước nóng và lạnh. Hai yếu tố nào phải giữ nguyên?",
+   "dung": [
+    "Lượng nước",
+    "Kích thước viên sủi"
+   ],
+   "sai": [
+    "Nhiệt độ nước",
+    "Thời gian tan"
+   ],
+   "giai": "Nhiệt độ là biến thay đổi, thời gian là thứ đo được."
+  },
+  {
+   "k": "ma",
+   "hoi": "Việc nào trong đời sống làm chậm phản ứng?",
+   "dung": [
+    "Cất sữa trong tủ lạnh",
+    "Hút chân không gói thực phẩm"
+   ],
+   "sai": [
+    "Thái nhỏ thịt",
+    "Bật lửa to"
+   ],
+   "giai": "Giảm nhiệt độ hoặc giảm oxygen."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước làm thí nghiệm so sánh.",
+   "buoc": [
+    "Đặt câu hỏi",
+    "Chọn một yếu tố thay đổi",
+    "Giữ nguyên các yếu tố khác",
+    "Đo và ghi số liệu",
+    "Kết luận"
+   ],
+   "giai": "Có câu hỏi thì mới biết cần đổi gì."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp chuỗi giải thích khi tăng nhiệt độ.",
+   "buoc": [
+    "Nhiệt độ tăng",
+    "Hạt chuyển động nhanh hơn",
+    "Nhiều va chạm hiệu quả hơn",
+    "Phản ứng nhanh hơn"
+   ],
+   "giai": "Đi từ nguyên nhân tới kết quả."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Nghiền nhỏ làm tăng {0}, còn đun nóng làm tăng {1}.",
+   "o": [
+    [
+     "diện tích bề mặt",
+     "nồng độ",
+     "khối lượng"
+    ],
+    [
+     "nhiệt độ",
+     "khối lượng",
+     "nồng độ"
+    ]
+   ],
+   "giai": "Khối lượng chất rắn không đổi khi nghiền."
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành câu.",
+   "mau": "Chất xúc tác làm phản ứng {0} và {1} sau phản ứng.",
+   "o": [
+    [
+     "nhanh hơn",
+     "dừng lại",
+     "lạnh đi"
+    ],
+    [
+     "không bị tiêu hao",
+     "biến mất",
+     "thành khí"
+    ]
+   ],
+   "giai": "Đó là hai đặc điểm của chất xúc tác."
+  },
+  {
+   "k": "ds",
+   "hoi": "Phản ứng nào cho nhiều sản phẩm hơn thì chắc chắn nhanh hơn.",
+   "dung": false,
+   "giai": "Phải xét thời gian."
+  },
+  {
+   "k": "ds",
+   "hoi": "Va chạm giữa các hạt nào cũng tạo ra chất mới.",
+   "dung": false,
+   "giai": "Chỉ va chạm hiệu quả mới tạo chất mới."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/va_cham.png",
+   "mo_ta": "Hai bình cùng thể tích, bình nồng độ cao có nhiều hạt hơn"
+  },
+  "the": [
+   {
+    "ten": "Tốc độ",
+    "noi": "Tính tốc độ trung bình từ số liệu"
+   },
+   {
+    "ten": "Thí nghiệm",
+    "noi": "Chỉ ra yếu tố thay đổi và yếu tố giữ nguyên"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Viên sủi vitamin, ba cốc trong, nước lạnh và nước ấm khoảng 50 °C.",
+  "Nếu làm với acid: chỉ làm trong phòng thí nghiệm, có kính và găng tay, giáo viên pha sẵn dung dịch loãng.",
+  "Đồng hồ bấm giây."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng hình các hạt và khung câu: thay đổi, va chạm, tốc độ."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Vẽ dạng đồ thị khi đổi hai yếu tố và nói vì sao khó kết luận."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Làm nhanh hơn hoặc chậm lại",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Quả táo cắt ra bị thâm, đinh sắt bị gỉ, cơm nguội bị thiu, viên sủi tan chậm. Hãy chọn một chuyện và đề xuất cách làm nó nhanh hơn hoặc chậm lại.",
+  "nhiem_vu": [
+   "Chọn một phản ứng và nói bạn muốn nhanh hay chậm.",
+   "Chọn một yếu tố để thay đổi.",
+   "Vẽ hoặc viết điều xảy ra với các hạt.",
+   "Lập bảng thí nghiệm để kiểm tra đề xuất, chưa cần làm thật."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Chọn yếu tố phù hợp",
+    "ma": [
+     "K2",
+     "U1"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Yếu tố phù hợp với phản ứng và mục đích."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Yếu tố đúng nhưng chưa rõ mục đích."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Yếu tố không liên quan."
+     }
+    ]
+   },
+   {
+    "ten": "Giải thích bằng va chạm",
+    "ma": [
+     "U1"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Nối đủ ba ý: thay đổi, va chạm, tốc độ."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Có nhắc va chạm nhưng thiếu một ý."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Chỉ nói nhanh hơn hoặc chậm hơn."
+     }
+    ]
+   },
+   {
+    "ten": "Thiết kế thí nghiệm",
+    "ma": [
+     "D2",
+     "U2"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Chỉ một yếu tố thay đổi, nói rõ đo gì."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Còn thiếu một yếu tố cần giữ nguyên."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Đổi nhiều yếu tố cùng lúc."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Bắt đầu từ chuyện trong bếp.",
+   "Viết câu: Khi ..., các hạt ..., nên ..."
+  ],
+  "tu_kiem": [
+   "Có đủ ba ý trong lời giải thích.",
+   "Bảng có một yếu tố khác nhau.",
+   "Không dùng hóa chất nguy hiểm ở nhà."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Dùng viên sủi hoặc đường trong nước."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Thêm hình vẽ các hạt trước và sau."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "Đề xuất hai cách và so sánh cách nào dễ làm hơn."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Phản ứng tôi chọn",
+   "cau": [
+    "Tên phản ứng, tôi muốn nhanh hay chậm:",
+    "Yếu tố tôi thay đổi:"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Giải thích",
+   "cau": [
+    "Hình các hạt trước và sau:",
+    "Khi ..., các hạt ..., nên ..."
+   ],
+   "dong": 4
+  },
+  {
+   "ten": "Thí nghiệm kiểm tra",
+   "cau": [
+    "Thay đổi:",
+    "Giữ nguyên:",
+    "Đo:"
+   ],
+   "dong": 2
+  }
+ ],
+ "so_tay": {
+  "ten": "Giữ quả táo cắt không bị thâm",
+  "gioi_thieu": "Táo cắt ra bị thâm vì một số chất trong táo phản ứng với oxygen. Ta tìm cách làm chậm lại.",
+  "phan": [
+   {
+    "ten": "Nói rõ mục đích",
+    "y": [
+     "Muốn phản ứng nhanh hay chậm?"
+    ],
+    "ket_qua": "Muốn phản ứng chậm lại.",
+    "cua_ban": "Bạn muốn phản ứng của mình nhanh hay chậm?"
+   },
+   {
+    "ten": "Chọn yếu tố",
+    "y": [
+     "Nhìn bốn yếu tố, chọn một"
+    ],
+    "ket_qua": "Giảm nhiệt độ: cất táo trong tủ lạnh.",
+    "cua_ban": "Bạn chọn yếu tố nào?"
+   },
+   {
+    "ten": "Nối với va chạm",
+    "y": [
+     "Viết đủ ba ý"
+    ],
+    "ket_qua": "Lạnh hơn, các hạt chuyển động chậm, ít va chạm hiệu quả hơn nên táo thâm chậm hơn.",
+    "cua_ban": "Viết câu ba ý của bạn."
+   },
+   {
+    "ten": "Lập bảng kiểm tra",
+    "y": [
+     "Chỉ đổi một yếu tố"
+    ],
+    "ket_qua": "Hai miếng cùng quả, cùng kích thước: một miếng để ngoài, một miếng trong tủ lạnh, chụp ảnh sau 1 giờ.",
+    "cua_ban": "Bạn giữ nguyên những gì?"
+   }
+  ]
+ }
+}

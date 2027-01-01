@@ -1,0 +1,1889 @@
+{
+ "ma": "TOAN8",
+ "mon": "Toán",
+ "lop": "8",
+ "ten": "Định lí Pythagore",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Không trèo lên đo, làm sao biết thang chạm tường ở độ cao bao nhiêu?",
+ "san_pham": "Cuối bài, bạn tính được một khoảng cách không đo trực tiếp được và giải thích cách tính.",
+ "muc_tieu": {
+  "K": [
+   "Nhận ra cạnh huyền và phát biểu định lí Pythagore.",
+   "Viết được phép tính tìm một cạnh khi biết hai cạnh của tam giác vuông.",
+   "Phát biểu định lí Pythagore đảo."
+  ],
+  "U": {
+   "generalization": "Trong tam giác vuông, độ dài ba cạnh ràng buộc nhau, nên biết hai cạnh thì suy ra được cạnh còn lại mà không cần đo.",
+   "khai_niem": [
+    {
+     "ten": "Mối quan hệ (Relationship)",
+     "cau_hoi": "Vì sao biết hai cạnh của tam giác vuông thì cạnh thứ ba không thể tùy ý?"
+    },
+    {
+     "ten": "Lập luận (Reasoning)",
+     "cau_hoi": "Chỉ có thước dây, làm sao khẳng định một góc là góc vuông?"
+    }
+   ]
+  },
+  "D": [
+   "Tính độ dài một cạnh của tam giác vuông trong tình huống thật.",
+   "Kiểm tra một tam giác có vuông không và viết lập luận."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Toán lớp 8",
+ "ds_lop": [
+  "8A1",
+  "8A2",
+  "8A3",
+  "8A4",
+  "8A5",
+  "8A6"
+ ],
+ "chang": [
+  {
+   "ten": "Ba cạnh nói chuyện với nhau",
+   "phut": 25,
+   "y_chinh": "Cạnh huyền bình phương bằng tổng bình phương hai cạnh góc vuông",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Đi tắt qua sân được bao nhiêu?",
+     "tieu_de": "Đi tắt có lợi bao nhiêu?",
+     "mo_ta": "Đoán trước khi học, chưa cần đúng.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Sân trường hình chữ nhật dài 40 m, rộng 30 m. An đi dọc hai cạnh, Bình đi thẳng qua sân tới góc đối diện. Bình đi ngắn hơn khoảng bao nhiêu mét?",
+     "buoc": [
+      "Vẽ sân, vẽ hai đường đi.",
+      "Mỗi bạn đoán một số, ghi lý do.",
+      "Vẽ theo tỉ lệ 1 cm ứng với 10 m, đo đường chéo và so với số đã đoán."
+     ],
+     "phan_viec": "Một bạn vẽ, một bạn đo, một bạn ghi.",
+     "ket_qua": "Một hình vẽ có số đo và một câu trả lời.",
+     "goi_y": [
+      "An đi tất cả bao nhiêu mét?",
+      "Trên hình vẽ, đường chéo dài mấy xăng-ti-mét?"
+     ],
+     "mau_cau": [
+      "Nhóm mình đo đường chéo được ... cm, tức là ... m. Bình đi ngắn hơn ... m."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Đường đi",
+        "Độ dài"
+       ],
+       "dong": [
+        [
+         "An đi hai cạnh",
+         "40 + 30 = 70 m"
+        ],
+        [
+         "Bình đi thẳng",
+         "đo được 5 cm, tức 50 m"
+        ],
+        [
+         "Ngắn hơn",
+         "20 m"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Đo trên hình chỉ gần đúng. Định lí Pythagore cho kết quả chính xác."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Thang cao tới đâu?",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Định lí Pythagore",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Dùng định lí để tính và kiểm tra",
+   "phut": 30,
+   "y_chinh": "Thử cạnh dài nhất: hai vế bằng nhau thì tam giác vuông",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Góc tủ đã vuông chưa?",
+     "tieu_de": "Kiểm tra góc bằng thước dây",
+     "mo_ta": "Tìm lỗi trong lập luận của bạn khác.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Một bạn đo ba điểm ở góc tủ sách được ba khoảng cách 30 cm, 40 cm, 52 cm. Bạn ấy viết: 30 + 40 lớn hơn 52 nên góc tủ vuông.",
+     "buoc": [
+      "Chỉ ra lập luận sai ở đâu.",
+      "Tính lại bằng định lí đảo.",
+      "Nói góc tủ vuông hay chưa. Muốn vuông thì khoảng cách phải là bao nhiêu?"
+     ],
+     "phan_viec": "Mỗi bạn làm một bước, sau đó đọc cho nhau nghe.",
+     "ket_qua": "Một lỗi, một phép tính, một kết luận.",
+     "goi_y": [
+      "30 + 40 lớn hơn 52 chỉ cho biết ba độ dài tạo thành tam giác.",
+      "So 52² với tổng hai bình phương."
+     ],
+     "mau_cau": [
+      "Lập luận sai vì ... . Ta có 30² + 40² = ..., còn 52² = ..., nên ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Phép tính",
+        "Kết quả"
+       ],
+       "dong": [
+        [
+         "30² + 40²",
+         "2500"
+        ],
+        [
+         "52²",
+         "2704"
+        ],
+        [
+         "Kết luận",
+         "Chưa vuông, cần 50 cm"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Khoảng cách lớn hơn 50 cm nên góc đang mở rộng hơn góc vuông."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Đại lượng",
+       "Số đo"
+      ],
+      "dong": [
+       [
+        "Cạnh 1",
+        "30 cm"
+       ],
+       [
+        "Cạnh 2",
+        "40 cm"
+       ],
+       [
+        "Khoảng cách hai đầu",
+        "52 cm"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Đo một khoảng cách khó đo",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn tính được một khoảng cách không đo trực tiếp được và giải thích cách tính.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Đo một khoảng cách khó đo",
+     "mo_ta": "Chọn một vật quanh bạn, tính một độ dài không đo trực tiếp.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Chiếu hình sân trường. Hỏi: đi tắt ngắn hơn bao nhiêu?",
+   "hs": "Vẽ theo tỉ lệ, đo, đăng kết quả lên Canvas.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Cho đếm diện tích ba hình vuông. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Phát biểu định lí, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Phát phiếu, làm mẫu dòng đầu. Tổ chức nhóm 2.",
+   "hs": "Làm phiếu theo vai, tìm lỗi trong lập luận góc tủ.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Giao bài đo khoảng cách. Hỗ trợ bạn chưa vẽ được hình.",
+   "hs": "Chọn vật, đo, tính, viết lập luận.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Mời hai bạn nói lại vì sao cạnh thứ ba không tùy ý.",
+   "hs": "Sửa câu đầu bài, trả lời hỏi nhanh.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Ba cạnh của tam giác vuông",
+   "ten_ngan": "Định lí",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Chỉ đúng cạnh huyền, phát biểu được định lí",
+   "khoi_dong": "Ba hình vuông dựng trên ba cạnh tam giác vuông: hình lớn nhất có liên quan gì tới hai hình kia?",
+   "dinh_nghia": [
+    {
+     "ten": "Cạnh huyền",
+     "html": "Cạnh <b>đối diện góc vuông</b>, luôn là cạnh dài nhất."
+    },
+    {
+     "ten": "Định lí Pythagore",
+     "html": "Bình phương cạnh huyền bằng <b>tổng các bình phương</b> hai cạnh góc vuông."
+    }
+   ],
+   "y": [
+    "Tìm góc vuông trước, cạnh đối diện là cạnh huyền.",
+    "Tam giác ABC vuông tại A thì BC² = AB² + AC².",
+    "Định lí chỉ dùng cho tam giác vuông."
+   ],
+   "nhan_manh": "BC² = AB² + AC² (vuông tại A)",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_hinh_vuong.png",
+    "mo_ta": "Ba hình vuông dựng trên ba cạnh 3, 4, 5: 9 + 16 = 25"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: đếm diện tích ba hình vuông",
+    "de": "Tam giác vuông có hai cạnh góc vuông a, b và cạnh huyền c.",
+    "cot": [
+     "a",
+     "b",
+     "c",
+     "a² + b²",
+     "c²"
+    ],
+    "dong": [
+     [
+      "3",
+      "4",
+      "5",
+      "9 + 16 = 25",
+      "25"
+     ],
+     [
+      "6",
+      "8",
+      "10",
+      "36 + 64 = 100",
+      "100"
+     ],
+     [
+      "5",
+      "12",
+      "13",
+      "25 + 144 = 169",
+      "169"
+     ]
+    ],
+    "ket_luan": "Hai cột cuối luôn bằng nhau"
+   },
+   "loi_hay_gap": [
+    "Cộng thẳng hai cạnh: 3 + 4 = 7. Phải cộng các bình phương.",
+    "Chọn cạnh nằm nghiêng trên hình làm cạnh huyền mà không nhìn góc vuông."
+   ],
+   "tom_tat": "Cạnh huyền bình phương bằng tổng bình phương hai cạnh góc vuông",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Tam giác ABC vuông tại B. Cạnh nào là cạnh huyền?",
+     "dung": "AC",
+     "sai": [
+      "AB",
+      "BC",
+      "Không xác định được"
+     ],
+     "giai": "AC đối diện góc B vuông.",
+     "goi_y": "Tìm cạnh không đi qua đỉnh góc vuông."
+    },
+    {
+     "k": "mc",
+     "hoi": "Tam giác DEF vuông tại D. Hệ thức nào đúng?",
+     "dung": "EF² = DE² + DF²",
+     "sai": [
+      "DE² = EF² + DF²",
+      "EF = DE + DF",
+      "DF² = DE² + EF²"
+     ],
+     "giai": "EF là cạnh huyền.",
+     "goi_y": "Viết bình phương cạnh dài nhất ở một vế."
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Cạnh huyền hay cạnh góc vuông?",
+     "huong_dan": "Tam giác MNP vuông tại N, tam giác DEF vuông tại D.",
+     "nhom": [
+      "Cạnh huyền",
+      "Cạnh góc vuông"
+     ],
+     "goi_y": "Cạnh huyền không chứa đỉnh góc vuông.",
+     "muc": [
+      {
+       "cau": "MP",
+       "nhom": "Cạnh huyền",
+       "vi_sao": "MP đối diện góc N vuông."
+      },
+      {
+       "cau": "MN",
+       "nhom": "Cạnh góc vuông",
+       "vi_sao": "MN đi qua đỉnh N."
+      },
+      {
+       "cau": "EF",
+       "nhom": "Cạnh huyền",
+       "vi_sao": "EF đối diện góc D vuông."
+      },
+      {
+       "cau": "DF",
+       "nhom": "Cạnh góc vuông",
+       "vi_sao": "DF đi qua đỉnh D."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tìm cạnh còn thiếu",
+   "ten_ngan": "Tính cạnh",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Tính được một cạnh khi biết hai cạnh",
+   "khoi_dong": "Thang dài 2,5 m, chân thang cách tường 1,5 m. Thang chạm tường ở độ cao nào?",
+   "dinh_nghia": [
+    {
+     "ten": "Tìm cạnh huyền",
+     "html": "<b>Cộng</b> hai bình phương, rồi lấy căn bậc hai."
+    },
+    {
+     "ten": "Tìm cạnh góc vuông",
+     "html": "Lấy bình phương cạnh huyền <b>trừ</b> bình phương cạnh kia, rồi lấy căn bậc hai."
+    }
+   ],
+   "y": [
+    "Vẽ hình, đánh dấu góc vuông.",
+    "Hỏi: đang tìm cạnh huyền hay cạnh góc vuông?",
+    "Kết quả phải nhỏ hơn cạnh huyền nếu tìm cạnh góc vuông."
+   ],
+   "nhan_manh": "Tìm cạnh góc vuông: b² = c² − a²",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/cai_thang.png",
+    "mo_ta": "Thang 2,5 m tựa tường, chân thang cách tường 1,5 m"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: tính độ cao thang chạm tường",
+    "de": "Thang là cạnh huyền 2,5 m. Khoảng cách tới tường là cạnh góc vuông 1,5 m.",
+    "cot": [
+     "Bước",
+     "Viết",
+     "Kết quả"
+    ],
+    "dong": [
+     [
+      "Hệ thức",
+      "2,5² = 1,5² + h²",
+      "h là độ cao"
+     ],
+     [
+      "Chuyển vế",
+      "h² = 6,25 − 2,25",
+      "h² = 4"
+     ],
+     [
+      "Lấy căn",
+      "h = √4",
+      "h = 2 (m)"
+     ]
+    ],
+    "ket_luan": "Thang chạm tường ở độ cao 2 m"
+   },
+   "loi_hay_gap": [
+    "Tìm cạnh góc vuông mà vẫn cộng: 2,5² + 1,5². Kết quả lớn hơn cả cạnh huyền là sai.",
+    "Quên lấy căn, trả lời h = 4 m."
+   ],
+   "tom_tat": "Tìm cạnh huyền thì cộng, tìm cạnh góc vuông thì trừ",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Hai cạnh góc vuông dài 6 cm và 8 cm. Cạnh huyền dài bao nhiêu?",
+     "dung": "10 cm",
+     "sai": [
+      "14 cm",
+      "100 cm",
+      "28 cm"
+     ],
+     "giai": "36 + 64 = 100, căn bậc hai của 100 là 10.",
+     "goi_y": "Tính tổng hai bình phương, rồi lấy căn."
+    },
+    {
+     "k": "mc",
+     "hoi": "Cạnh huyền 13 cm, một cạnh góc vuông 5 cm. Cạnh còn lại dài bao nhiêu?",
+     "dung": "12 cm",
+     "sai": [
+      "8 cm",
+      "18 cm",
+      "144 cm"
+     ],
+     "giai": "169 − 25 = 144, căn bậc hai là 12.",
+     "goi_y": "Tìm cạnh góc vuông thì làm phép trừ."
+    }
+   ]
+  },
+  {
+   "ten": "Tam giác này có vuông không?",
+   "ten_ngan": "Định lí đảo",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Kiểm tra tam giác vuông bằng ba độ dài",
+   "khoi_dong": "Thợ xây chỉ có thước dây. Làm sao biết góc tường đã vuông?",
+   "dinh_nghia": [
+    {
+     "ten": "Định lí Pythagore đảo",
+     "html": "Nếu bình phương một cạnh bằng tổng bình phương hai cạnh kia thì tam giác đó <b>vuông</b>."
+    },
+    {
+     "ten": "Cạnh cần thử",
+     "html": "Luôn thử với <b>cạnh dài nhất</b>."
+    }
+   ],
+   "y": [
+    "Chọn cạnh dài nhất.",
+    "Tính riêng hai vế, đừng viết dấu bằng trước.",
+    "Hai vế bằng nhau: vuông. Khác nhau: không vuông."
+   ],
+   "nhan_manh": "Cạnh dài nhất² = tổng hai bình phương còn lại ⇒ tam giác vuông",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/vuong_hay_khong.png",
+    "mo_ta": "Tam giác 6, 8, 10 vuông; tam giác 5, 6, 8 không vuông"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: kiểm tra ba tam giác",
+    "de": "Tính bình phương cạnh dài nhất rồi so với tổng hai bình phương kia.",
+    "cot": [
+     "Ba cạnh (cm)",
+     "Cạnh dài nhất²",
+     "Tổng hai bình phương",
+     "Kết luận"
+    ],
+    "dong": [
+     [
+      "6, 8, 10",
+      "100",
+      "36 + 64 = 100",
+      "Vuông"
+     ],
+     [
+      "5, 6, 8",
+      "64",
+      "25 + 36 = 61",
+      "Không vuông"
+     ],
+     [
+      "9, 12, 15",
+      "225",
+      "81 + 144 = 225",
+      "Vuông"
+     ]
+    ],
+    "ket_luan": "Hai số bằng nhau mới kết luận vuông"
+   },
+   "loi_hay_gap": [
+    "Thử với cạnh bất kì thay vì cạnh dài nhất.",
+    "Nhìn hình thấy vuông rồi kết luận, không tính."
+   ],
+   "tom_tat": "Thử cạnh dài nhất: hai vế bằng nhau thì tam giác vuông",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Muốn kiểm tra tam giác có vuông không, ta tính bình phương cạnh nào trước?",
+     "dung": "Cạnh dài nhất",
+     "sai": [
+      "Cạnh ngắn nhất",
+      "Cạnh nằm ngang",
+      "Cạnh bất kì"
+     ],
+     "giai": "Nếu tam giác vuông thì cạnh huyền là cạnh lớn nhất.",
+     "goi_y": "Cạnh huyền có gì đặc biệt so với hai cạnh kia?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Tam giác có ba cạnh 7, 24, 25 (cm) là tam giác gì?",
+     "dung": "Tam giác vuông",
+     "sai": [
+      "Tam giác đều",
+      "Tam giác cân",
+      "Không tồn tại"
+     ],
+     "giai": "49 + 576 = 625 = 25².",
+     "goi_y": "Tính 7² + 24² rồi so với 25²."
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Điền hệ thức và kết quả. Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Hai dòng cuối tìm cạnh góc vuông nên làm phép trừ.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Tam giác vuông",
+     "Đang tìm",
+     "Hệ thức",
+     "Kết quả"
+    ],
+    "hang": [
+     [
+      "a = 3, b = 4 (mẫu)",
+      "cạnh huyền",
+      "c² = 9 + 16",
+      "5"
+     ],
+     [
+      "a = 6, b = 8",
+      "",
+      "",
+      ""
+     ],
+     [
+      "c = 13, a = 12",
+      "",
+      "",
+      ""
+     ],
+     [
+      "c = 17, b = 8",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "a = 3, b = 4 (mẫu)",
+      "cạnh huyền",
+      "c² = 9 + 16",
+      "5"
+     ],
+     [
+      "a = 6, b = 8",
+      "cạnh huyền",
+      "c² = 36 + 64",
+      "10"
+     ],
+     [
+      "c = 13, a = 12",
+      "cạnh góc vuông",
+      "b² = 169 − 144",
+      "5"
+     ],
+     [
+      "c = 17, b = 8",
+      "cạnh góc vuông",
+      "a² = 289 − 64",
+      "15"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Tam giác có ba cạnh 12, 16, 20 (cm) có vuông không? Viết đủ hai vế.",
+   "ma": [
+    "D2"
+   ],
+   "dong": 3,
+   "dap_an": "20² = 400; 12² + 16² = 144 + 256 = 400. Hai vế bằng nhau nên tam giác vuông.",
+   "goi_y": "Cạnh dài nhất là cạnh nào?"
+  },
+  {
+   "cau": "Dây cáp nối đỉnh cột cao 8 m với một điểm trên mặt đất cách chân cột 6 m. Dây dài ít nhất bao nhiêu? Vẽ hình.",
+   "ma": [
+    "D1",
+    "U1"
+   ],
+   "dong": 4,
+   "dap_an": "Dây là cạnh huyền: 64 + 36 = 100, dây dài 10 m.",
+   "phan": "Phần B. Vận dụng"
+  },
+  {
+   "cau": "Hộp dài 4 dm, rộng 3 dm, cao 12 dm. Cây gậy dài nhất đặt vừa trong hộp là bao nhiêu?",
+   "ma": [
+    "D1",
+    "U1"
+   ],
+   "dong": 3,
+   "dap_an": "Đường chéo đáy 5 dm. Cây gậy: 25 + 144 = 169, dài 13 dm.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Tính đường chéo đáy hộp.",
+    "Tìm tam giác vuông gồm đường chéo đáy, chiều cao và cây gậy.",
+    "Tính cây gậy."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Tam giác ABC vuông tại C. Cạnh huyền là cạnh nào?",
+   "dung": "AB",
+   "sai": [
+    "AC",
+    "BC",
+    "Cạnh nằm ngang"
+   ],
+   "giai": "AB đối diện góc C."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Phát biểu nào đúng về tam giác vuông?",
+   "dung": "Bình phương cạnh huyền bằng tổng bình phương hai cạnh kia",
+   "sai": [
+    "Cạnh huyền bằng tổng hai cạnh kia",
+    "Ba cạnh bằng nhau",
+    "Bình phương cạnh ngắn nhất bằng tổng hai bình phương kia"
+   ],
+   "giai": "Đó là định lí Pythagore."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Biết cạnh huyền c và cạnh góc vuông a. Tìm b bằng cách nào?",
+   "dung": "b² = c² − a²",
+   "sai": [
+    "b² = c² + a²",
+    "b = c − a",
+    "b² = a² − c²"
+   ],
+   "giai": "Chuyển vế từ c² = a² + b²."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Tam giác có AB² + AC² = BC². Kết luận nào đúng?",
+   "dung": "Tam giác vuông tại A",
+   "sai": [
+    "Tam giác vuông tại B",
+    "Tam giác vuông tại C",
+    "Tam giác đều"
+   ],
+   "giai": "BC là cạnh huyền nên góc vuông ở A."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Kiểm tra tam giác vuông cần biết gì?",
+   "dung": "Độ dài ba cạnh",
+   "sai": [
+    "Chu vi",
+    "Diện tích",
+    "Độ dài một cạnh"
+   ],
+   "giai": "Phải so bình phương của cả ba cạnh."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K2",
+    "D1"
+   ],
+   "hoi": "Hai cạnh góc vuông 8 cm và 15 cm. Cạnh huyền là bao nhiêu?",
+   "dung": "17 cm",
+   "sai": [
+    "23 cm",
+    "7 cm",
+    "289 cm"
+   ],
+   "giai": "64 + 225 = 289, căn là 17."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K2",
+    "D1"
+   ],
+   "hoi": "Cạnh huyền 25 cm, một cạnh góc vuông 7 cm. Cạnh kia là bao nhiêu?",
+   "dung": "24 cm",
+   "sai": [
+    "18 cm",
+    "32 cm",
+    "26 cm"
+   ],
+   "giai": "625 − 49 = 576, căn là 24."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D2"
+   ],
+   "hoi": "Bộ ba nào KHÔNG là ba cạnh tam giác vuông?",
+   "dung": "6, 7, 9",
+   "sai": [
+    "9, 12, 15",
+    "10, 24, 26",
+    "7, 24, 25"
+   ],
+   "giai": "36 + 49 = 85, khác 81."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Hai cạnh góc vuông là 3 và 4. Bạn Bình nói cạnh huyền có thể bằng 6. Vì sao sai?",
+   "dung": "Cạnh huyền chỉ có thể là 5",
+   "sai": [
+    "Cạnh huyền phải bằng 7",
+    "Cạnh huyền phải nhỏ hơn 4",
+    "Thiếu số đo góc nhọn"
+   ],
+   "giai": "Ba cạnh bị ràng buộc: 9 + 16 = 25."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2",
+    "D2"
+   ],
+   "hoi": "Đo ba cạnh góc sân: 60 cm, 80 cm, 100 cm. Kết luận nào đúng?",
+   "dung": "Góc đó vuông",
+   "sai": [
+    "Góc đó nhọn",
+    "Góc đó tù",
+    "Chưa đủ dữ kiện"
+   ],
+   "giai": "3600 + 6400 = 10000 = 100²."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Màn hình chữ nhật dài 40 cm, rộng 30 cm. Đường chéo dài bao nhiêu cm?",
+   "so": 50,
+   "giai": "1600 + 900 = 2500, căn là 50."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Thang dài 6,5 m, chân thang cách tường 2,5 m. Thang chạm tường ở độ cao bao nhiêu mét?",
+   "so": 6,
+   "giai": "42,25 − 6,25 = 36, căn là 6."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1",
+    "U1"
+   ],
+   "hoi": "Từ góc sân này tới góc đối diện của sân 12 m × 16 m, đi thẳng ngắn hơn đi dọc hai cạnh bao nhiêu mét?",
+   "so": 8,
+   "giai": "Đường chéo 20 m, đi hai cạnh 28 m."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Ba hình vuông này có liên quan gì?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_hinh_vuong.png",
+    "mo_ta": "Ba hình vuông dựng trên ba cạnh 3, 4, 5: 9 + 16 = 25"
+   },
+   "hoi": "Ba hình vuông dựng trên ba cạnh tam giác vuông: hình lớn nhất có liên quan gì tới hai hình kia?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "9 + 16 bằng bao nhiêu?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Diện tích ba hình vuông nói gì?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_hinh_vuong.png",
+    "mo_ta": "Ba hình vuông dựng trên ba cạnh 3, 4, 5: 9 + 16 = 25"
+   },
+   "the": [
+    {
+     "ten": "Cạnh huyền",
+     "noi": "Cạnh đối diện góc vuông, luôn là cạnh dài nhất."
+    },
+    {
+     "ten": "Định lí Pythagore",
+     "noi": "Bình phương cạnh huyền bằng tổng các bình phương hai cạnh góc vuông."
+    }
+   ],
+   "chot": "Cạnh huyền bình phương bằng tổng bình phương hai cạnh góc vuông",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Cộng thẳng hai cạnh: 3 + 4 = 7. Phải cộng các bình phương."
+  },
+  {
+   "kieu": "cong_thuc",
+   "nhan": "Khái niệm",
+   "tieu_de": "Hệ thức của tam giác vuông tại A",
+   "o": [
+    {
+     "ky": "BC²",
+     "ten": "Cạnh huyền",
+     "phu": "Đối diện góc A"
+    },
+    {
+     "ky": "AB²",
+     "ten": "Cạnh góc vuông",
+     "phu": "Đi qua A"
+    },
+    {
+     "ky": "AC²",
+     "ten": "Cạnh góc vuông",
+     "phu": "Đi qua A"
+    }
+   ],
+   "dau": [
+    "=",
+    "+"
+   ],
+   "the": [
+    {
+     "ten": "Đọc thành lời",
+     "noi": "Bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông."
+    }
+   ],
+   "chot": "Chỉ dùng khi có góc vuông",
+   "ghi_chu": "Mời một bạn đọc thành lời."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Đếm diện tích ba hình vuông",
+   "cot": [
+    "a",
+    "b",
+    "c",
+    "a² + b²",
+    "c²"
+   ],
+   "dong": [
+    [
+     "3",
+     "4",
+     "5",
+     "9 + 16 = 25",
+     "25"
+    ],
+    [
+     "6",
+     "8",
+     "10",
+     "36 + 64 = 100",
+     "100"
+    ],
+    [
+     "5",
+     "12",
+     "13",
+     "25 + 144 = 169",
+     "169"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Hai cột cuối luôn bằng nhau",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Tam giác vuông có hai cạnh góc vuông a, b và cạnh huyền c."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Cạnh nào là cạnh huyền?",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Đưa cái thang về tam giác vuông",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/cai_thang.png",
+    "mo_ta": "Thang 2,5 m tựa tường, chân thang cách tường 1,5 m"
+   },
+   "the": [
+    {
+     "ten": "Tìm cạnh huyền",
+     "noi": "Cộng hai bình phương, rồi lấy căn bậc hai."
+    },
+    {
+     "ten": "Tìm cạnh góc vuông",
+     "noi": "Lấy bình phương cạnh huyền trừ bình phương cạnh kia, rồi lấy căn bậc hai."
+    }
+   ],
+   "chot": "Tìm cạnh huyền thì cộng, tìm cạnh góc vuông thì trừ",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Tìm cạnh góc vuông mà vẫn cộng: 2,5² + 1,5². Kết quả lớn hơn cả cạnh huyền là sai."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Tính độ cao thang chạm tường",
+   "cot": [
+    "Bước",
+    "Viết",
+    "Kết quả"
+   ],
+   "dong": [
+    [
+     "Hệ thức",
+     "2,5² = 1,5² + h²",
+     "h là độ cao"
+    ],
+    [
+     "Chuyển vế",
+     "h² = 6,25 − 2,25",
+     "h² = 4"
+    ],
+    [
+     "Lấy căn",
+     "h = √4",
+     "h = 2 (m)"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Thang chạm tường ở độ cao 2 m",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Thang là cạnh huyền 2,5 m. Khoảng cách tới tường là cạnh góc vuông 1,5 m."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Thang cao tới đâu?",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Cộng hay trừ?",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Cùng cách thử, hai kết luận khác nhau",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/vuong_hay_khong.png",
+    "mo_ta": "Tam giác 6, 8, 10 vuông; tam giác 5, 6, 8 không vuông"
+   },
+   "the": [
+    {
+     "ten": "Định lí Pythagore đảo",
+     "noi": "Nếu bình phương một cạnh bằng tổng bình phương hai cạnh kia thì tam giác đó vuông."
+    },
+    {
+     "ten": "Cạnh cần thử",
+     "noi": "Luôn thử với cạnh dài nhất."
+    }
+   ],
+   "chot": "Thử cạnh dài nhất: hai vế bằng nhau thì tam giác vuông",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Thử với cạnh bất kì thay vì cạnh dài nhất."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Kiểm tra ba tam giác",
+   "cot": [
+    "Ba cạnh (cm)",
+    "Cạnh dài nhất²",
+    "Tổng hai bình phương",
+    "Kết luận"
+   ],
+   "dong": [
+    [
+     "6, 8, 10",
+     "100",
+     "36 + 64 = 100",
+     "Vuông"
+    ],
+    [
+     "5, 6, 8",
+     "64",
+     "25 + 36 = 61",
+     "Không vuông"
+    ],
+    [
+     "9, 12, 15",
+     "225",
+     "81 + 144 = 225",
+     "Vuông"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Hai số bằng nhau mới kết luận vuông",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Tính bình phương cạnh dài nhất rồi so với tổng hai bình phương kia."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Tìm cạnh góc vuông, lời giải nào đúng?",
+   "hai": [
+    {
+     "ten": "Đúng",
+     "noi": [
+      "• h² = 2,5² − 1,5²",
+      "• h² = 4",
+      "• h = 2 m, nhỏ hơn 2,5 m"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Sai",
+     "noi": [
+      "• h² = 2,5² + 1,5²",
+      "• h² = 8,5",
+      "• h lớn hơn cả cái thang"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "So kết quả với cạnh huyền để tự bắt lỗi",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Kết luận từ hệ thức",
+   "cau": 4
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người vẽ",
+     "noi": "Vẽ hình, đánh dấu góc vuông và số đã biết."
+    },
+    {
+     "ten": "Bạn 2: Người tính",
+     "noi": "Viết hệ thức, tính từng dòng."
+    },
+    {
+     "ten": "Bạn 3: Người soát",
+     "noi": "Hỏi: kết quả có hợp lý không? Đơn vị là gì?"
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Đo một khoảng cách khó đo",
+   "buoc": [
+    {
+     "ten": "Chọn vật có góc vuông, chụp ảnh hoặc vẽ hình."
+    },
+    {
+     "ten": "Đo hai cạnh, ghi số đo và đơn vị."
+    },
+    {
+     "ten": "Tính độ dài còn lại, viết đủ các bước."
+    },
+    {
+     "ten": "Giải thích vì sao dùng được định lí ở đây."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Đường chéo tivi, chiều cao thang tựa tường, đường tắt qua sân: có những độ dài khó đo bằng thước. Hãy chọn một độ dài như vậy và tính nó."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Cạnh huyền bình phương bằng tổng bình phương hai cạnh góc vuông",
+    "Tìm cạnh huyền thì cộng, tìm cạnh góc vuông thì trừ",
+    "Thử cạnh dài nhất: hai vế bằng nhau thì tam giác vuông"
+   ],
+   "chot": "Biết hai cạnh, suy ra cạnh thứ ba",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Thang cao tới đâu?",
+   "loi": "Một cái thang tựa vào tường. Ta biết thang dài bao nhiêu, và chân thang cách tường bao xa. Không cần trèo lên đo, ta vẫn biết thang chạm tường ở độ cao nào.",
+   "y": [
+    "Toán 8"
+   ]
+  },
+  {
+   "tieu_de": "Ba hình vuông",
+   "loi": "Hãy nhìn tam giác vuông có hai cạnh ngắn là ba và bốn. Dựng một hình vuông trên mỗi cạnh. Hai hình nhỏ có diện tích chín và mười sáu. Cộng lại được hai mươi lăm, đúng bằng diện tích hình lớn nhất.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_hinh_vuong.png",
+    "mo_ta": "Ba hình vuông dựng trên ba cạnh 3, 4, 5: 9 + 16 = 25"
+   }
+  },
+  {
+   "tieu_de": "Định lí Pythagore",
+   "loi": "Cạnh dài nhất, nằm đối diện góc vuông, gọi là cạnh huyền. Bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông. Đó là định lí <en>Pythagore</en>.",
+   "cong_thuc": "c² = a² + b²"
+  },
+  {
+   "tieu_de": "Đưa về tam giác vuông",
+   "loi": "Bây giờ quay lại cái thang. Tường và mặt đất vuông góc với nhau. Cái thang đối diện góc vuông, nên thang là cạnh huyền, dài hai phẩy năm mét.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/cai_thang.png",
+    "mo_ta": "Thang 2,5 m tựa tường, chân thang cách tường 1,5 m"
+   }
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Ta cần tìm độ cao, tức là một cạnh góc vuông. Theo bạn, phải cộng hay trừ hai bình phương? Tạm dừng và thử nhé.",
+   "thu": "Tìm độ cao h thì cộng hay trừ hai bình phương?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Tính từng bước",
+   "loi": "Phải trừ. Hai phẩy năm bình phương là sáu phẩy hai mươi lăm. Một phẩy năm bình phương là hai phẩy hai mươi lăm. Trừ đi còn bốn. Căn bậc hai của bốn là hai. Thang chạm tường ở độ cao hai mét.",
+   "bang": {
+    "cot": [
+     "Bước",
+     "Viết",
+     "Kết quả"
+    ],
+    "dong": [
+     [
+      "Hệ thức",
+      "2,5² = 1,5² + h²",
+      "h là độ cao"
+     ],
+     [
+      "Chuyển vế",
+      "h² = 6,25 − 2,25",
+      "h² = 4"
+     ],
+     [
+      "Lấy căn",
+      "h = √4",
+      "h = 2 (m)"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Tự bắt lỗi",
+   "loi": "Nếu lỡ cộng, ta được một độ cao lớn hơn cả chiều dài thang. Điều đó không thể xảy ra. Vì vậy, hãy luôn so kết quả với cạnh huyền.",
+   "so_sanh": [
+    {
+     "ten": "Đúng",
+     "y": [
+      "h² = 2,5² − 1,5²",
+      "h² = 4",
+      "h = 2 m, nhỏ hơn 2,5 m"
+     ]
+    },
+    {
+     "ten": "Sai",
+     "y": [
+      "h² = 2,5² + 1,5²",
+      "h² = 8,5",
+      "h lớn hơn cả cái thang"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Tam giác này có vuông không?",
+   "loi": "Định lí còn dùng theo chiều ngược lại. Tam giác sáu, tám, mười có hai vế cùng bằng một trăm, nên vuông. Tam giác năm, sáu, tám có hai vế là sáu mươi mốt và sáu mươi tư, nên không vuông.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/vuong_hay_khong.png",
+    "mo_ta": "Tam giác 6, 8, 10 vuông; tam giác 5, 6, 8 không vuông"
+   }
+  },
+  {
+   "tieu_de": "Luôn thử cạnh dài nhất",
+   "loi": "Khi kiểm tra, luôn chọn cạnh dài nhất. Tính riêng hai vế rồi mới so sánh. Thợ xây dùng đúng cách này để kiểm tra góc tường.",
+   "bang": {
+    "cot": [
+     "Ba cạnh (cm)",
+     "Cạnh dài nhất²",
+     "Tổng hai bình phương",
+     "Kết luận"
+    ],
+    "dong": [
+     [
+      "6, 8, 10",
+      "100",
+      "36 + 64 = 100",
+      "Vuông"
+     ],
+     [
+      "5, 6, 8",
+      "64",
+      "25 + 36 = 61",
+      "Không vuông"
+     ],
+     [
+      "9, 12, 15",
+      "225",
+      "81 + 144 = 225",
+      "Vuông"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Vậy là chỉ cần hai độ dài, ta tính được độ dài thứ ba. Bạn hãy thử tính đường chéo của cái bàn học nhé.",
+   "buoc": [
+    "Cạnh huyền đối diện góc vuông",
+    "Tìm cạnh huyền: cộng. Tìm cạnh góc vuông: trừ",
+    "Thử cạnh dài nhất để biết có vuông không"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Trong tam giác vuông, cạnh dài nhất tên là gì?",
+   "dung": "Cạnh huyền",
+   "sai": [
+    "Cạnh đáy",
+    "Cạnh bên",
+    "Đường cao"
+   ],
+   "giai": "Cạnh huyền đối diện góc vuông."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hai cạnh góc vuông 9 cm và 12 cm. Cạnh huyền là bao nhiêu?",
+   "dung": "15 cm",
+   "sai": [
+    "21 cm",
+    "3 cm",
+    "225 cm"
+   ],
+   "giai": "81 + 144 = 225, căn là 15."
+  },
+  {
+   "k": "mc",
+   "hoi": "Cạnh huyền 10 cm, một cạnh góc vuông 6 cm. Cạnh kia là bao nhiêu?",
+   "dung": "8 cm",
+   "sai": [
+    "4 cm",
+    "16 cm",
+    "64 cm"
+   ],
+   "giai": "100 − 36 = 64, căn là 8."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bộ ba nào là ba cạnh của tam giác vuông?",
+   "dung": "8, 15, 17",
+   "sai": [
+    "4, 5, 6",
+    "7, 8, 9",
+    "2, 3, 4"
+   ],
+   "giai": "64 + 225 = 289 = 17²."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hình chữ nhật dài 8 cm, rộng 6 cm. Đường chéo dài bao nhiêu?",
+   "dung": "10 cm",
+   "sai": [
+    "14 cm",
+    "48 cm",
+    "7 cm"
+   ],
+   "giai": "Đường chéo là cạnh huyền của tam giác có cạnh 6 và 8."
+  },
+  {
+   "k": "mc",
+   "hoi": "Tam giác MNP vuông tại P. Biết MP = 5, NP = 12. MN bằng bao nhiêu?",
+   "dung": "13",
+   "sai": [
+    "17",
+    "7",
+    "169"
+   ],
+   "giai": "25 + 144 = 169, căn là 13."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bạn An viết: cạnh huyền = 3 + 4 = 7. An sai ở đâu?",
+   "dung": "Cộng độ dài thay vì cộng bình phương",
+   "sai": [
+    "Phải lấy 4 − 3",
+    "Phải nhân 3 với 4",
+    "Không sai"
+   ],
+   "giai": "Phải tính 9 + 16 = 25, cạnh huyền là 5."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hình vuông có cạnh 1 cm. Đường chéo dài bao nhiêu?",
+   "dung": "√2 cm",
+   "sai": [
+    "2 cm",
+    "1 cm",
+    "4 cm"
+   ],
+   "giai": "1 + 1 = 2, đường chéo là √2."
+  },
+  {
+   "k": "mc",
+   "hoi": "Tam giác có ba cạnh 4, 5, 6 không vuông vì sao?",
+   "dung": "16 + 25 = 41, khác 36",
+   "sai": [
+    "4 + 5 = 9, khác 6",
+    "Ba cạnh khác nhau",
+    "Không có cạnh 3"
+   ],
+   "giai": "Phải so tổng hai bình phương với 6² = 36."
+  },
+  {
+   "k": "mc",
+   "hoi": "Thang dài 5 m, chân thang cách tường 3 m. Thang chạm tường ở độ cao nào?",
+   "dung": "4 m",
+   "sai": [
+    "2 m",
+    "8 m",
+    "16 m"
+   ],
+   "giai": "25 − 9 = 16, căn là 4."
+  },
+  {
+   "k": "ma",
+   "hoi": "Những phép tính nào đúng khi tam giác vuông có hai cạnh góc vuông a, b và cạnh huyền c?",
+   "dung": [
+    "c² = a² + b²",
+    "a² = c² − b²"
+   ],
+   "sai": [
+    "c = a + b",
+    "b² = a² + c²"
+   ],
+   "giai": "Chuyển vế từ hệ thức c² = a² + b²."
+  },
+  {
+   "k": "ma",
+   "hoi": "Bộ ba nào tạo thành tam giác vuông?",
+   "dung": [
+    "3, 4, 5",
+    "5, 12, 13"
+   ],
+   "sai": [
+    "2, 3, 4",
+    "5, 5, 5"
+   ],
+   "giai": "9 + 16 = 25 và 25 + 144 = 169."
+  },
+  {
+   "k": "ma",
+   "hoi": "Điều nào luôn đúng với cạnh huyền?",
+   "dung": [
+    "Là cạnh dài nhất",
+    "Đối diện góc vuông"
+   ],
+   "sai": [
+    "Luôn nằm nghiêng",
+    "Luôn nằm dưới"
+   ],
+   "giai": "Vị trí trên hình không quan trọng."
+  },
+  {
+   "k": "ma",
+   "hoi": "Tình huống nào dùng được định lí Pythagore?",
+   "dung": [
+    "Đường chéo sân chữ nhật",
+    "Thang tựa tường thẳng đứng"
+   ],
+   "sai": [
+    "Chu vi hình tròn",
+    "Diện tích hình bình hành"
+   ],
+   "giai": "Hai tình huống đầu có góc vuông."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước tìm cạnh huyền.",
+   "buoc": [
+    "Tìm góc vuông trên hình",
+    "Viết hệ thức",
+    "Cộng hai bình phương",
+    "Lấy căn bậc hai"
+   ],
+   "giai": "Phải biết cạnh huyền trước khi viết hệ thức."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước kiểm tra tam giác vuông.",
+   "buoc": [
+    "Chọn cạnh dài nhất",
+    "Tính bình phương cạnh đó",
+    "Tính tổng hai bình phương còn lại",
+    "So sánh rồi kết luận"
+   ],
+   "giai": "Tính riêng hai vế rồi mới so sánh."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Tìm cạnh huyền thì {0} hai bình phương, tìm cạnh góc vuông thì {1}.",
+   "o": [
+    [
+     "cộng",
+     "nhân",
+     "chia"
+    ],
+    [
+     "trừ",
+     "cộng",
+     "nhân"
+    ]
+   ],
+   "giai": "Cạnh huyền lớn nhất nên phải cộng."
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành hệ thức của tam giác GHK vuông tại H.",
+   "mau": "{0}² = GH² + {1}²",
+   "o": [
+    [
+     "GK",
+     "GH",
+     "HK"
+    ],
+    [
+     "HK",
+     "GK",
+     "GH"
+    ]
+   ],
+   "giai": "GK đối diện góc H."
+  },
+  {
+   "k": "ds",
+   "hoi": "Định lí Pythagore dùng được cho mọi tam giác.",
+   "dung": false,
+   "giai": "Chỉ dùng cho tam giác vuông."
+  },
+  {
+   "k": "ds",
+   "hoi": "Tam giác có ba cạnh 6, 8, 10 là tam giác vuông.",
+   "dung": true,
+   "giai": "36 + 64 = 100 = 10²."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/ba_hinh_vuong.png",
+   "mo_ta": "Ba hình vuông dựng trên ba cạnh 3, 4, 5: 9 + 16 = 25"
+  },
+  "the": [
+   {
+    "ten": "Định lí",
+    "noi": "Chỉ đúng cạnh huyền, phát biểu được định lí"
+   },
+   {
+    "ten": "Định lí đảo",
+    "noi": "Kiểm tra tam giác vuông bằng ba độ dài"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Thước dây hoặc thước kẻ cho mỗi nhóm.",
+  "Giấy kẻ ô để vẽ ba hình vuông.",
+  "Máy tính cầm tay để lấy căn bậc hai."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng giấy kẻ ô đếm diện tích, làm các bộ số 3-4-5 và 6-8-10."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Làm phần nâng cao: đường chéo của hình hộp."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Đo một khoảng cách khó đo",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Đường chéo tivi, chiều cao thang tựa tường, đường tắt qua sân: có những độ dài khó đo bằng thước. Hãy chọn một độ dài như vậy và tính nó.",
+  "nhiem_vu": [
+   "Chọn vật có góc vuông, chụp ảnh hoặc vẽ hình.",
+   "Đo hai cạnh, ghi số đo và đơn vị.",
+   "Tính độ dài còn lại, viết đủ các bước.",
+   "Giải thích vì sao dùng được định lí ở đây."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Hình vẽ và số đo",
+    "ma": [
+     "D1"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Hình có góc vuông, đủ hai số đo và đơn vị."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Có hình nhưng thiếu góc vuông hoặc đơn vị."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không có hình hoặc số đo."
+     }
+    ]
+   },
+   {
+    "ten": "Tính đúng",
+    "ma": [
+     "D1",
+     "U1"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Hệ thức đúng, tính đúng, kết quả hợp lý."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Hệ thức đúng nhưng tính sai một bước."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Hệ thức sai hoặc chỉ ghi kết quả."
+     }
+    ]
+   },
+   {
+    "ten": "Lập luận",
+    "ma": [
+     "U2",
+     "D2"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Nói rõ góc nào vuông và vì sao biết."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Có nhắc góc vuông nhưng chưa nói vì sao biết."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không giải thích được cách làm."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Bắt đầu với vật có hình chữ nhật.",
+   "Đường chéo luôn là cạnh huyền."
+  ],
+  "tu_kiem": [
+   "Hình có đánh dấu góc vuông.",
+   "Có đơn vị đo.",
+   "Kết quả lớn hơn mỗi cạnh góc vuông, nếu tìm cạnh huyền."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Tính đường chéo của một vật hình chữ nhật."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Đo lại bằng thước, so với số đã tính."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "Tính đường chéo trong lòng một cái hộp."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Hình vẽ và số đo",
+   "cau": [
+    "Vật tôi chọn:",
+    "Hình vẽ, có đánh dấu góc vuông:"
+   ],
+   "dong": 5
+  },
+  {
+   "ten": "Phép tính",
+   "cau": [
+    "Hệ thức:",
+    "Kết quả và đơn vị:"
+   ],
+   "dong": 4
+  },
+  {
+   "ten": "Lập luận",
+   "cau": [
+    "Tôi dùng được định lí vì:",
+    "Kết quả hợp lý vì:"
+   ],
+   "dong": 3
+  }
+ ],
+ "so_tay": {
+  "ten": "Tính đường chéo màn hình 24 cm × 18 cm",
+  "gioi_thieu": "Một máy tính bảng có màn hình dài 24 cm, rộng 18 cm. Ta tính đường chéo từng bước.",
+  "phan": [
+   {
+    "ten": "Vẽ và đánh dấu",
+    "y": [
+     "Vẽ hình chữ nhật, kẻ một đường chéo",
+     "Đánh dấu góc vuông"
+    ],
+    "ket_qua": "Tam giác vuông có hai cạnh góc vuông 24 cm và 18 cm.",
+    "cua_ban": "Vật của bạn có góc vuông ở đâu?"
+   },
+   {
+    "ten": "Viết hệ thức",
+    "y": [
+     "Đường chéo đối diện góc vuông nên là cạnh huyền"
+    ],
+    "ket_qua": "c² = 24² + 18²",
+    "cua_ban": "Độ dài bạn cần tìm là cạnh huyền hay cạnh góc vuông?"
+   },
+   {
+    "ten": "Tính",
+    "y": [
+     "24² = 576, 18² = 324"
+    ],
+    "ket_qua": "c² = 900, vậy c = 30 cm.",
+    "cua_ban": "Ghi từng bình phương của bạn."
+   },
+   {
+    "ten": "Soát lại",
+    "y": [
+     "Đường chéo phải dài hơn 24 cm và ngắn hơn 24 + 18 = 42 cm"
+    ],
+    "ket_qua": "30 cm nằm giữa 24 và 42, hợp lý.",
+    "cua_ban": "Kết quả của bạn nằm giữa hai số nào?"
+   }
+  ]
+ }
+}

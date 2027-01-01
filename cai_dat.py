@@ -7,6 +7,7 @@ import json, os, shutil, subprocess, sys, time
 
 sys.stdout.reconfigure(encoding="utf-8")
 if sys.version_info < (3, 10): sys.exit(f"Cần Python 3.10 trở lên, máy đang chạy {sys.version.split()[0]}. Tải ở https://www.python.org/downloads/")
+if {"-h", "--help"} & set(sys.argv): print(__doc__); sys.exit()
 G = os.path.dirname(os.path.abspath(__file__)); NHA = os.path.expanduser("~"); D = os.path.join(NHA, *((".agents", "skills") if "--codex" in sys.argv else (".gemini", "config", "skills") if "--antigravity" in sys.argv else (".claude", "skills"))); DAU = ".tu-kho-skill-giao-vien"
 xong, thieu = [], []
 os.makedirs(D, exist_ok=True)

@@ -34,7 +34,10 @@ def chuan(t):
     return "".join(p if p.startswith("<en>") else ngoai(p) for p in re.split(r"(<en>.*?</en>)", t))
 
 
-def cau(t): return [x.strip() for x in re.split(r"(?<=[.!?])\s+", t.strip()) if x.strip()]
+def cau(t):
+    """Tách câu. Một thẻ <en> chứa nhiều câu thì mỗi câu mang thẻ riêng, để số câu đọc luôn bằng số câu phụ đề."""
+    t = re.sub(r"<en>(.*?)</en>", lambda m: " ".join(f"<en>{x}</en>" for x in re.split(r"(?<=[.!?])\s+", m[1].strip()) if x), t.strip())
+    return [x.strip() for x in re.split(r"(?<=[.!?])\s+|(?<=[.!?]</en>)\s+", t) if x.strip()]
 
 
 def doc(ds, kho):
@@ -43,7 +46,7 @@ def doc(ds, kho):
     os.makedirs(kho, exist_ok=True); viec, ra = [], []
     for l in ds:
         f = os.path.join(kho, hashlib.md5(f"vieneu{BAN}|{GIONG}|{l}".encode()).hexdigest() + ".wav"); ra.append(f)
-        if not (os.path.exists(f) and os.path.exists(f + ".json")): viec.append({"cau": [chuan(c) for c in cau(l)], "ra": f})
+        if not (os.path.exists(f) and os.path.exists(f + ".json") and len(json.load(open(f + ".json", encoding="utf-8"))) == len(cau(l))): viec.append({"cau": [chuan(c) for c in cau(l)], "ra": f})
     if viec:
         v = os.path.join(kho, "viec.json"); json.dump({"giong": GIONG, "viec": viec}, open(v, "w", encoding="utf-8"), ensure_ascii=False)
         r = subprocess.run([PY, os.path.abspath(__file__), "--may-doc", v], capture_output=True, text=True, encoding="utf-8", errors="ignore", env={**os.environ, "PYTHONIOENCODING": "utf-8", "HF_HUB_DISABLE_SYMLINKS_WARNING": "1"})

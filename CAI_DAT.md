@@ -36,9 +36,12 @@ macOS: có Homebrew thì `brew install python@3.12 git gh` và `brew install --c
 Tải kho về thư mục nhà của thầy cô rồi chạy bộ cài. Đã có thư mục này thì `git pull` thay cho `git clone`.
 
 ```
-git clone --depth 1 https://github.com/vuongndlst/skill-giao-vien "<thư mục nhà>/.dong-bo-bai-day/kho"
+git clone --depth 1 --filter=blob:none --sparse https://github.com/vuongndlst/skill-giao-vien "<thư mục nhà>/.dong-bo-bai-day/kho"
+git -C "<thư mục nhà>/.dong-bo-bai-day/kho" sparse-checkout set plugins
 python "<thư mục nhà>/.dong-bo-bai-day/kho/cai_dat.py"
 ```
+
+Hai lệnh đầu chỉ tải phần cần cài, bỏ qua trang web và bài mẫu cho nhanh.
 
 Bộ cài chép skill vào `~/.claude/skills`, cài thư viện và giọng đọc, rồi tự dựng một video thử khoảng 15 giây. Bước này tải khoảng 1,5 GB nên chạy nền và báo tiến độ. Không có Git thì tải file zip của kho từ GitHub rồi giải nén.
 
@@ -63,6 +66,7 @@ Thầy cô muốn xem từng bước có video: https://vuongndlst.github.io/ski
 
 ## Tùy chọn, cài khi thầy cô cần
 
+- **Canva**: thầy cô muốn slide trên canva.com. Thầy cô tự mở Settings, Connectors, Canva, đăng nhập và cho phép, rồi mở phiên mới. Xem `references/slide-canva.md` trong skill.
 - **Node.js 18 trở lên**: `winget install -e --id OpenJS.NodeJS.LTS`. Cần cho hai mục dưới.
 - **explainer-video**: video hoạt hình, 3D, bản đồ. Xem `references/video-theo-mon.md` trong skill.
 - **find-skills**: tìm thêm skill cho môn. Xem `references/tim-skill.md` trong skill.

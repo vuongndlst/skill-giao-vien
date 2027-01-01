@@ -1,0 +1,1902 @@
+{
+ "ma": "LY10",
+ "mon": "Vật lí",
+ "lop": "10",
+ "ten": "Đồ thị độ dịch chuyển – thời gian",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Chỉ nhìn một đường kẻ trên giấy, làm sao kể lại được một chuyến đi?",
+ "san_pham": "Cuối bài, bạn đọc được đồ thị của một chuyến đi và tự vẽ đồ thị cho chuyển động của mình.",
+ "muc_tieu": {
+  "K": [
+   "Đọc được độ dịch chuyển tại một thời điểm trên đồ thị.",
+   "Nêu được: độ dốc của đồ thị cho biết vận tốc.",
+   "Nhận ra vật đứng yên, đi tới, quay lại, gặp nhau trên đồ thị."
+  ],
+  "U": {
+   "generalization": "Đồ thị độ dịch chuyển – thời gian biến chuyển động thành hình dạng, nên đọc độ dốc là đọc được vật đi nhanh hay chậm và theo chiều nào.",
+   "khai_niem": [
+    {
+     "ten": "Biểu diễn (Representation)",
+     "cau_hoi": "Vì sao đường nằm ngang lại có nghĩa là vật đứng yên?"
+    },
+    {
+     "ten": "Tốc độ thay đổi (Rate of change)",
+     "cau_hoi": "Hai đường cùng đi lên, làm sao biết vật nào nhanh hơn?"
+    }
+   ]
+  },
+  "D": [
+   "Tính vận tốc từ độ dốc của một đoạn đồ thị.",
+   "Vẽ đồ thị cho một chuyển động được kể bằng lời."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Vật lí lớp 10",
+ "ds_lop": [
+  "10CTA1",
+  "10CTA2",
+  "10CTA3",
+  "10CTA4",
+  "10CTA5",
+  "10CTA6"
+ ],
+ "chang": [
+  {
+   "ten": "Đường kẻ biết kể chuyện",
+   "phut": 25,
+   "y_chinh": "Lên là đi tới, ngang là đứng yên, xuống là quay lại",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Đồ thị này kể chuyện gì?",
+     "tieu_de": "Kể chuyện từ một đường kẻ",
+     "mo_ta": "Đoán trước khi học, chưa cần đúng.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Một bạn đi từ cửa lớp ra căng tin. Đồ thị d – t đi lên, nằm ngang một lúc, rồi đi xuống tới 0. Bạn ấy đã làm gì?",
+     "buoc": [
+      "Mỗi bạn viết một câu cho mỗi đoạn.",
+      "So ba câu chuyện, tìm chỗ khác nhau.",
+      "Chọn một câu chuyện của nhóm."
+     ],
+     "phan_viec": "Mỗi bạn kể một đoạn.",
+     "ket_qua": "Ba câu, mỗi câu ứng với một đoạn.",
+     "goi_y": [
+      "Khi đứng xếp hàng, khoảng cách tới lớp có đổi không?",
+      "d trở về 0 nghĩa là đang ở đâu?"
+     ],
+     "mau_cau": [
+      "Đoạn 1, bạn ấy ... . Đoạn 2, bạn ấy ... . Đoạn 3, bạn ấy ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Đoạn",
+        "Chuyện gì xảy ra"
+       ],
+       "dong": [
+        [
+         "Đi lên",
+         "Đi từ lớp tới căng tin"
+        ],
+        [
+         "Nằm ngang",
+         "Đứng mua đồ ăn"
+        ],
+        [
+         "Đi xuống tới 0",
+         "Quay về lớp"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Đoạn nằm ngang là đứng yên, không phải đi trên đường phẳng."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Đường kẻ kể chuyến đi",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Đồ thị độ dịch chuyển – thời gian",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Đi theo đồ thị",
+   "phut": 30,
+   "y_chinh": "Hai đường cắt nhau: hai vật gặp nhau",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Diễn lại đồ thị",
+     "tieu_de": "Đi theo đồ thị",
+     "mo_ta": "Dùng chính bước chân để kiểm tra cách đọc.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Dán băng dính vạch 0 đến 6 m trên sàn. Một bạn đi theo bảng, hai bạn còn lại vẽ đồ thị và soát.",
+     "buoc": [
+      "Tính vận tốc cần đi ở mỗi đoạn.",
+      "Một bạn đi, một bạn đếm giây.",
+      "Vẽ đồ thị, đổi vai và làm lại."
+     ],
+     "phan_viec": "Người đi, người đếm giây, người vẽ.",
+     "ket_qua": "Một đồ thị ba đoạn, có vận tốc ghi trên từng đoạn.",
+     "goi_y": [
+      "Đoạn đầu mỗi giây đi mấy mét?",
+      "Lùi lại thì v mang dấu gì?"
+     ],
+     "mau_cau": [
+      "Đoạn 1 có v = ..., đoạn 2 có v = ..., đoạn 3 có v = ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Đoạn",
+        "Δd : Δt",
+        "Vận tốc"
+       ],
+       "dong": [
+        [
+         "0 – 3 s",
+         "6 : 3",
+         "2 m/s"
+        ],
+        [
+         "3 – 5 s",
+         "0 : 2",
+         "0 m/s"
+        ],
+        [
+         "5 – 8 s",
+         "−3 : 3",
+         "−1 m/s"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Đoạn 3 thoải hơn đoạn 1 vì đi chậm hơn.",
+       "Bước chân thật không đều như đoạn thẳng. Đồ thị là mô hình đơn giản hóa."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Khoảng thời gian",
+       "Cần làm"
+      ],
+      "dong": [
+       [
+        "0 – 3 s",
+        "Đi từ 0 tới 6 m"
+       ],
+       [
+        "3 – 5 s",
+        "Đứng yên"
+       ],
+       [
+        "5 – 8 s",
+        "Lùi về 3 m"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Vẽ chuyến đi của bạn",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn đọc được đồ thị của một chuyến đi và tự vẽ đồ thị cho chuyển động của mình.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Đồ thị chuyến đi của tôi",
+     "mo_ta": "Vẽ đồ thị d – t cho một lần đi thật của bạn.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Chiếu đồ thị ba đoạn, chưa giải thích. Hỏi: vật đã làm gì?",
+   "hs": "Kể chuyện theo nhóm 3, đăng lên Canvas.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Cho đọc từng điểm. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Tính độ dốc, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Dán vạch trên sàn. Đi cùng một nhóm làm mẫu.",
+   "hs": "Đi theo bảng, vẽ đồ thị, làm phiếu.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Giao bài vẽ chuyến đi. Nhắc ghi đơn vị trên trục.",
+   "hs": "Lập bảng, vẽ đồ thị, tính vận tốc.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Hỏi lại: vì sao đường ngang là đứng yên?",
+   "hs": "Sửa câu đầu bài, trả lời hỏi nhanh.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Đọc đồ thị như đọc truyện",
+   "ten_ngan": "Đọc đồ thị",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Kể lại chuyến đi từ đồ thị",
+   "khoi_dong": "Đường trên đồ thị đi lên, nằm ngang, rồi đi xuống. Vật đã leo dốc hay đã làm gì?",
+   "dinh_nghia": [
+    {
+     "ten": "Trục ngang",
+     "html": "<b>Thời gian t</b>, luôn tăng từ trái sang phải."
+    },
+    {
+     "ten": "Trục đứng",
+     "html": "<b>Độ dịch chuyển d</b> so với điểm xuất phát, theo chiều dương đã chọn."
+    }
+   ],
+   "y": [
+    "Dốc lên: vật đi theo chiều dương.",
+    "Nằm ngang: vật đứng yên.",
+    "Dốc xuống: vật đi ngược chiều dương."
+   ],
+   "nhan_manh": "Hình dạng của đường cho biết vật đang làm gì",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_doan.png",
+    "mo_ta": "Đồ thị gồm ba đoạn: dốc lên 0 đến 4 s, nằm ngang 4 đến 7 s, dốc xuống 7 đến 10 s"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: kể lại chuyến đi từ đồ thị",
+    "de": "Đọc từng đoạn trên hình ba đoạn.",
+    "cot": [
+     "Đoạn",
+     "Từ d đến d",
+     "Vật làm gì"
+    ],
+    "dong": [
+     [
+      "0 – 4 s",
+      "0 → 8 m",
+      "Đi theo chiều dương"
+     ],
+     [
+      "4 – 7 s",
+      "8 → 8 m",
+      "Đứng yên"
+     ],
+     [
+      "7 – 10 s",
+      "8 → 2 m",
+      "Quay lại 6 m"
+     ]
+    ],
+    "ket_luan": "Cuối chuyến, vật cách điểm đầu 2 m"
+   },
+   "loi_hay_gap": [
+    "Nghĩ đồ thị là hình vẽ con đường: thấy dốc lên thì nói vật leo dốc.",
+    "Thấy đường nằm ngang thì nói vật đi thẳng đều."
+   ],
+   "tom_tat": "Lên là đi tới, ngang là đứng yên, xuống là quay lại",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Đồ thị d – t là đường nằm ngang. Vật đang thế nào?",
+     "dung": "Đứng yên",
+     "sai": [
+      "Đi thẳng đều",
+      "Đi nhanh dần",
+      "Leo dốc"
+     ],
+     "giai": "Độ dịch chuyển không đổi theo thời gian.",
+     "goi_y": "Đọc d tại hai thời điểm khác nhau."
+    },
+    {
+     "k": "mc",
+     "hoi": "Trên hình ba đoạn, lúc t = 7 s vật ở đâu?",
+     "dung": "Cách điểm đầu 8 m",
+     "sai": [
+      "Cách điểm đầu 7 m",
+      "Ở điểm đầu",
+      "Cách điểm đầu 2 m"
+     ],
+     "giai": "Tại t = 7 s, đường ở mức d = 8 m.",
+     "goi_y": "Từ số 7 trên trục t, dóng thẳng lên."
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Vật đang làm gì?",
+     "huong_dan": "Chọn chuyển động phù hợp với từng đoạn.",
+     "nhom": [
+      "Đứng yên",
+      "Đang chuyển động"
+     ],
+     "goi_y": "Hỏi: d có đổi khi t tăng không?",
+     "muc": [
+      {
+       "cau": "d giữ nguyên 5 m từ 2 s đến 6 s",
+       "nhom": "Đứng yên",
+       "vi_sao": "d không đổi nên vật đứng yên."
+      },
+      {
+       "cau": "d tăng từ 0 đến 6 m trong 3 s",
+       "nhom": "Đang chuyển động",
+       "vi_sao": "d thay đổi nên vật chuyển động."
+      },
+      {
+       "cau": "Đường dốc xuống",
+       "nhom": "Đang chuyển động",
+       "vi_sao": "Vật đi ngược chiều dương."
+      },
+      {
+       "cau": "Đường song song với trục t",
+       "nhom": "Đứng yên",
+       "vi_sao": "d không đổi theo thời gian."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Độ dốc là vận tốc",
+   "ten_ngan": "Độ dốc",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Tính vận tốc từ độ dốc",
+   "khoi_dong": "Hai bạn cùng đi về phía trước. Trên đồ thị, đường của bạn đi nhanh trông khác thế nào?",
+   "dinh_nghia": [
+    {
+     "ten": "Độ dốc",
+     "html": "Tỉ số <b>Δd : Δt</b> giữa hai điểm trên cùng một đoạn thẳng."
+    },
+    {
+     "ten": "Vận tốc",
+     "html": "v = Δd/Δt. Dấu của v cho biết <b>chiều</b> chuyển động."
+    }
+   ],
+   "y": [
+    "Chọn hai điểm dễ đọc trên đoạn thẳng.",
+    "Lấy d sau trừ d trước, t sau trừ t trước.",
+    "Dốc hơn thì nhanh hơn. Dốc xuống thì v âm."
+   ],
+   "nhan_manh": "v = Δd : Δt = (d₂ − d₁) : (t₂ − t₁)",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/do_doc.png",
+    "mo_ta": "Lấy hai điểm (1 s, 2 m) và (4 s, 8 m) để tính độ dốc"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: tính vận tốc từng đoạn",
+    "de": "Dùng đồ thị ba đoạn ở chặng 1.",
+    "cot": [
+     "Đoạn",
+     "Δd",
+     "Δt",
+     "v = Δd : Δt"
+    ],
+    "dong": [
+     [
+      "0 – 4 s",
+      "8 − 0 = 8 m",
+      "4 s",
+      "2 m/s"
+     ],
+     [
+      "4 – 7 s",
+      "8 − 8 = 0 m",
+      "3 s",
+      "0 m/s"
+     ],
+     [
+      "7 – 10 s",
+      "2 − 8 = −6 m",
+      "3 s",
+      "−2 m/s"
+     ]
+    ],
+    "ket_luan": "Dấu trừ nghĩa là đi ngược chiều dương"
+   },
+   "loi_hay_gap": [
+    "Lấy d chia t tại một điểm. Ở đoạn 7 – 10 s, 2 : 10 không phải là vận tốc.",
+    "Bỏ mất dấu trừ khi đường dốc xuống."
+   ],
+   "tom_tat": "Độ dốc bằng Δd chia Δt, đó là vận tốc",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Vật đi từ d = 3 m lúc 1 s đến d = 15 m lúc 5 s. Vận tốc là bao nhiêu?",
+     "dung": "3 m/s",
+     "sai": [
+      "4 m/s",
+      "2,5 m/s",
+      "12 m/s"
+     ],
+     "giai": "(15 − 3) : (5 − 1) = 12 : 4 = 3.",
+     "goi_y": "Tính Δd trước, rồi chia cho Δt."
+    },
+    {
+     "k": "mc",
+     "hoi": "Đường nào ứng với vật nhanh nhất (cùng thang đo)?",
+     "dung": "Đường dốc nhất",
+     "sai": [
+      "Đường dài nhất",
+      "Đường nằm ngang",
+      "Đường bắt đầu cao nhất"
+     ],
+     "giai": "Độ dốc lớn thì vận tốc lớn.",
+     "goi_y": "Trong cùng 1 giây, đường nào thay đổi d nhiều hơn?"
+    }
+   ]
+  },
+  {
+   "ten": "Hai vật trên một đồ thị",
+   "ten_ngan": "Gặp nhau",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Tìm lúc gặp nhau, so sánh vận tốc",
+   "khoi_dong": "Bạn A xuất phát sau nhưng đi nhanh hơn. Trên đồ thị, chỗ nào cho biết A đuổi kịp B?",
+   "dinh_nghia": [
+    {
+     "ten": "Điểm cắt nhau",
+     "html": "Hai vật có <b>cùng d tại cùng t</b>: chúng gặp nhau."
+    },
+    {
+     "ten": "Điểm bắt đầu",
+     "html": "Giá trị d lúc <b>t = 0</b> cho biết vật xuất phát ở đâu."
+    }
+   ],
+   "y": [
+    "Điểm cắt cho biết gặp lúc nào, ở đâu.",
+    "So độ dốc để biết ai nhanh hơn.",
+    "Bắt đầu cao hơn chỉ là xuất phát phía trước, không phải nhanh hơn."
+   ],
+   "nhan_manh": "Cắt nhau: cùng nơi, cùng lúc",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/gap_nhau.png",
+    "mo_ta": "Đường của bạn A và bạn B cắt nhau tại 4 s, 8 m"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: kiểm tra điểm gặp nhau bằng phép tính",
+    "de": "A: bắt đầu ở 0 m, 2 m/s. B: bắt đầu ở 6 m, 0,5 m/s.",
+    "cot": [
+     "t (s)",
+     "d của A (m)",
+     "d của B (m)",
+     "Khoảng cách (m)"
+    ],
+    "dong": [
+     [
+      "0",
+      "0",
+      "6",
+      "6"
+     ],
+     [
+      "2",
+      "4",
+      "7",
+      "3"
+     ],
+     [
+      "4",
+      "8",
+      "8",
+      "0"
+     ]
+    ],
+    "ket_luan": "Khoảng cách bằng 0: gặp nhau lúc 4 s"
+   },
+   "loi_hay_gap": [
+    "Nói B nhanh hơn vì đường B cao hơn lúc đầu.",
+    "Nói tại điểm cắt hai vật có cùng vận tốc. Độ dốc hai đường khác nhau."
+   ],
+   "tom_tat": "Hai đường cắt nhau: hai vật gặp nhau",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Tại điểm hai đồ thị d – t cắt nhau, hai vật có gì giống nhau?",
+     "dung": "Vị trí và thời điểm",
+     "sai": [
+      "Vận tốc",
+      "Quãng đường đã đi",
+      "Điểm xuất phát"
+     ],
+     "giai": "Cùng d, cùng t.",
+     "goi_y": "Đọc tọa độ của điểm cắt."
+    },
+    {
+     "k": "mc",
+     "hoi": "A: d = 3t. B: d = 4 + t (m, s). Hai bạn gặp nhau lúc nào?",
+     "dung": "2 s",
+     "sai": [
+      "1 s",
+      "4 s",
+      "6 s"
+     ],
+     "giai": "3t = 4 + t nên t = 2.",
+     "goi_y": "Cho hai độ dịch chuyển bằng nhau."
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Đọc đồ thị ba đoạn trên slide. Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Đoạn cuối có dấu trừ vì vật đi ngược chiều dương.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Đoạn",
+     "Δd",
+     "Δt",
+     "v"
+    ],
+    "hang": [
+     [
+      "0 – 4 s (mẫu)",
+      "8 m",
+      "4 s",
+      "2 m/s"
+     ],
+     [
+      "4 – 7 s",
+      "",
+      "",
+      ""
+     ],
+     [
+      "7 – 10 s",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "0 – 4 s (mẫu)",
+      "8 m",
+      "4 s",
+      "2 m/s"
+     ],
+     [
+      "4 – 7 s",
+      "0 m",
+      "3 s",
+      "0 m/s"
+     ],
+     [
+      "7 – 10 s",
+      "−6 m",
+      "3 s",
+      "−2 m/s"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Bạn An nói: đoạn 4 – 7 s vật đi trên đường bằng phẳng. Bạn sửa lại thế nào?",
+   "ma": [
+    "U1",
+    "K3"
+   ],
+   "dong": 2,
+   "dap_an": "d giữ nguyên 8 m nên vật đứng yên. Đồ thị không vẽ hình con đường.",
+   "goi_y": "d có thay đổi không?"
+  },
+  {
+   "cau": "Một bạn đi 10 m trong 5 s, đứng 3 s, quay lại 4 m trong 4 s. Lập bảng và vẽ đồ thị ra giấy kẻ ô.",
+   "ma": [
+    "D2"
+   ],
+   "dong": 0,
+   "dap_an": "Bốn điểm: (0; 0), (5; 10), (8; 10), (12; 6). Vận tốc: 2; 0; −1 m/s.",
+   "phan": "Phần B. Vận dụng",
+   "bang": {
+    "dau": [
+     "Thời điểm t (s)",
+     "0",
+     "5",
+     "8",
+     "12"
+    ],
+    "hang": [
+     [
+      "Độ dịch chuyển d (m)",
+      "0",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Độ dịch chuyển d (m)",
+      "0",
+      "10",
+      "10",
+      "6"
+     ]
+    ]
+   }
+  },
+  {
+   "cau": "Xe A: 3 m/s, xuất phát từ 0 m. Xe B: 1 m/s, xuất phát từ 8 m. Hai xe gặp nhau lúc nào, ở đâu?",
+   "ma": [
+    "U2",
+    "D1"
+   ],
+   "dong": 3,
+   "dap_an": "3t = 8 + t nên t = 4 s, tại d = 12 m.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Vẽ hai đường trên cùng một hệ trục.",
+    "Đọc điểm cắt.",
+    "Kiểm tra bằng phép tính."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Trục đứng của đồ thị d – t biểu diễn gì?",
+   "dung": "Độ dịch chuyển",
+   "sai": [
+    "Thời gian",
+    "Vận tốc",
+    "Khối lượng"
+   ],
+   "giai": "d nằm trên trục đứng."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Trên đồ thị, điểm (3 s, 5 m) cho biết gì?",
+   "dung": "Lúc 3 s, vật có d = 5 m",
+   "sai": [
+    "Vật đi 3 m trong 5 s",
+    "Vận tốc là 5 m/s",
+    "Vật đi trong 8 s"
+   ],
+   "giai": "Đọc t trước, d sau."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Độ dốc của đồ thị d – t cho biết đại lượng nào?",
+   "dung": "Vận tốc",
+   "sai": [
+    "Quãng đường",
+    "Thời gian",
+    "Độ cao"
+   ],
+   "giai": "v = Δd : Δt."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Hai đồ thị cắt nhau nghĩa là gì?",
+   "dung": "Hai vật gặp nhau",
+   "sai": [
+    "Hai vật cùng dừng",
+    "Hai vật cùng vận tốc",
+    "Hai vật quay lại"
+   ],
+   "giai": "Cùng d, cùng t."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Đoạn nào cho biết vật đứng yên?",
+   "dung": "Đoạn nằm ngang",
+   "sai": [
+    "Đoạn dốc lên",
+    "Đoạn dốc xuống",
+    "Đoạn dài nhất"
+   ],
+   "giai": "d không đổi."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "d đi từ 10 m xuống 4 m trong 3 s. Vận tốc là bao nhiêu?",
+   "dung": "−2 m/s",
+   "sai": [
+    "2 m/s",
+    "−6 m/s",
+    "14/3 m/s"
+   ],
+   "giai": "(4 − 10) : 3 = −2."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Bạn An nhìn đường dốc lên và nói vật đang leo dốc. Nhận xét nào đúng?",
+   "dung": "Sai, đồ thị không vẽ con đường",
+   "sai": [
+    "Đúng, vì d tăng",
+    "Đúng nếu vật là xe đạp",
+    "Sai, vật đang đứng yên"
+   ],
+   "giai": "Dốc lên chỉ cho biết d tăng."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2"
+   ],
+   "hoi": "A: từ 0 m tới 12 m trong 4 s. B: từ 5 m tới 13 m trong 4 s. Ai nhanh hơn?",
+   "dung": "A, vì 3 m/s lớn hơn 2 m/s",
+   "sai": [
+    "B, vì đi tới 13 m",
+    "B, vì bắt đầu cao hơn",
+    "Bằng nhau"
+   ],
+   "giai": "So Δd trong cùng 4 s."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K2",
+    "D1"
+   ],
+   "hoi": "Vật có v = 0 trong 5 s. Độ dịch chuyển thay đổi bao nhiêu?",
+   "dung": "0 m",
+   "sai": [
+    "5 m",
+    "1 m",
+    "Không biết được"
+   ],
+   "giai": "Δd = 0 × 5."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D2"
+   ],
+   "hoi": "Lời kể: đi tới 6 m trong 3 s, nghỉ 2 s. Đồ thị gồm những đoạn nào?",
+   "dung": "Dốc lên rồi nằm ngang",
+   "sai": [
+    "Nằm ngang rồi dốc lên",
+    "Dốc lên rồi dốc xuống",
+    "Chỉ một đoạn dốc"
+   ],
+   "giai": "Nghỉ thì d không đổi."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Xe đi từ d = 20 m lúc 2 s đến d = 80 m lúc 6 s. Vận tốc bao nhiêu m/s?",
+   "so": 15,
+   "giai": "60 : 4 = 15."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1",
+    "U2"
+   ],
+   "hoi": "A: d = 5t. B: d = 12 + 2t (m, s). Hai xe gặp nhau sau bao nhiêu giây?",
+   "so": 4,
+   "giai": "5t = 12 + 2t nên t = 4."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2"
+   ],
+   "hoi": "Đi tới 8 m, quay lại 3 m. Độ dịch chuyển cuối cùng là bao nhiêu mét?",
+   "so": 5,
+   "giai": "8 − 3 = 5."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Vật này đã đi như thế nào?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_doan.png",
+    "mo_ta": "Đồ thị gồm ba đoạn: dốc lên 0 đến 4 s, nằm ngang 4 đến 7 s, dốc xuống 7 đến 10 s"
+   },
+   "hoi": "Đường trên đồ thị đi lên, nằm ngang, rồi đi xuống. Vật đã leo dốc hay đã làm gì?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Vật có leo dốc không?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Một đường, ba câu chuyện",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_doan.png",
+    "mo_ta": "Đồ thị gồm ba đoạn: dốc lên 0 đến 4 s, nằm ngang 4 đến 7 s, dốc xuống 7 đến 10 s"
+   },
+   "the": [
+    {
+     "ten": "Trục ngang",
+     "noi": "Thời gian t, luôn tăng từ trái sang phải."
+    },
+    {
+     "ten": "Trục đứng",
+     "noi": "Độ dịch chuyển d so với điểm xuất phát, theo chiều dương đã chọn."
+    }
+   ],
+   "chot": "Lên là đi tới, ngang là đứng yên, xuống là quay lại",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nghĩ đồ thị là hình vẽ con đường: thấy dốc lên thì nói vật leo dốc."
+  },
+  {
+   "kieu": "cong_thuc",
+   "nhan": "Khái niệm",
+   "tieu_de": "Vận tốc từ đồ thị",
+   "o": [
+    {
+     "ky": "v",
+     "ten": "Vận tốc",
+     "phu": "m/s"
+    },
+    {
+     "ky": "Δd",
+     "ten": "Đổi bao nhiêu mét",
+     "phu": "d₂ − d₁"
+    },
+    {
+     "ky": "Δt",
+     "ten": "Trong mấy giây",
+     "phu": "t₂ − t₁"
+    }
+   ],
+   "dau": [
+    "=",
+    ":"
+   ],
+   "the": [
+    {
+     "ten": "Đọc thành lời",
+     "noi": "Vận tốc cho biết mỗi giây độ dịch chuyển thay đổi bao nhiêu mét."
+    }
+   ],
+   "chot": "Dốc xuống thì v âm",
+   "ghi_chu": "Mời một bạn đọc thành lời."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Kể lại chuyến đi từ đồ thị",
+   "cot": [
+    "Đoạn",
+    "Từ d đến d",
+    "Vật làm gì"
+   ],
+   "dong": [
+    [
+     "0 – 4 s",
+     "0 → 8 m",
+     "Đi theo chiều dương"
+    ],
+    [
+     "4 – 7 s",
+     "8 → 8 m",
+     "Đứng yên"
+    ],
+    [
+     "7 – 10 s",
+     "8 → 2 m",
+     "Quay lại 6 m"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Cuối chuyến, vật cách điểm đầu 2 m",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Đọc từng đoạn trên hình ba đoạn."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Đọc một điểm trên đồ thị",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Chọn hai điểm, tính độ dốc",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/do_doc.png",
+    "mo_ta": "Lấy hai điểm (1 s, 2 m) và (4 s, 8 m) để tính độ dốc"
+   },
+   "the": [
+    {
+     "ten": "Độ dốc",
+     "noi": "Tỉ số Δd : Δt giữa hai điểm trên cùng một đoạn thẳng."
+    },
+    {
+     "ten": "Vận tốc",
+     "noi": "v = Δd/Δt. Dấu của v cho biết chiều chuyển động."
+    }
+   ],
+   "chot": "Độ dốc bằng Δd chia Δt, đó là vận tốc",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Lấy d chia t tại một điểm. Ở đoạn 7 – 10 s, 2 : 10 không phải là vận tốc."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Tính vận tốc từng đoạn",
+   "cot": [
+    "Đoạn",
+    "Δd",
+    "Δt",
+    "v = Δd : Δt"
+   ],
+   "dong": [
+    [
+     "0 – 4 s",
+     "8 − 0 = 8 m",
+     "4 s",
+     "2 m/s"
+    ],
+    [
+     "4 – 7 s",
+     "8 − 8 = 0 m",
+     "3 s",
+     "0 m/s"
+    ],
+    [
+     "7 – 10 s",
+     "2 − 8 = −6 m",
+     "3 s",
+     "−2 m/s"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Dấu trừ nghĩa là đi ngược chiều dương",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Dùng đồ thị ba đoạn ở chặng 1."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Đường kẻ kể chuyến đi",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Độ dốc nói gì?",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Hai đường cắt nhau ở đâu?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/gap_nhau.png",
+    "mo_ta": "Đường của bạn A và bạn B cắt nhau tại 4 s, 8 m"
+   },
+   "the": [
+    {
+     "ten": "Điểm cắt nhau",
+     "noi": "Hai vật có cùng d tại cùng t: chúng gặp nhau."
+    },
+    {
+     "ten": "Điểm bắt đầu",
+     "noi": "Giá trị d lúc t = 0 cho biết vật xuất phát ở đâu."
+    }
+   ],
+   "chot": "Hai đường cắt nhau: hai vật gặp nhau",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nói B nhanh hơn vì đường B cao hơn lúc đầu."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Kiểm tra điểm gặp nhau bằng phép tính",
+   "cot": [
+    "t (s)",
+    "d của A (m)",
+    "d của B (m)",
+    "Khoảng cách (m)"
+   ],
+   "dong": [
+    [
+     "0",
+     "0",
+     "6",
+     "6"
+    ],
+    [
+     "2",
+     "4",
+     "7",
+     "3"
+    ],
+    [
+     "4",
+     "8",
+     "8",
+     "0"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Khoảng cách bằng 0: gặp nhau lúc 4 s",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. A: bắt đầu ở 0 m, 2 m/s. B: bắt đầu ở 6 m, 0,5 m/s."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Tính v đoạn 7 – 10 s, cách nào đúng?",
+   "hai": [
+    {
+     "ten": "Đúng",
+     "noi": [
+      "• Δd = 2 − 8 = −6 m",
+      "• Δt = 10 − 7 = 3 s",
+      "• v = −2 m/s"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Sai",
+     "noi": [
+      "• Đọc điểm cuối: 2 m, 10 s",
+      "• v = 2 : 10",
+      "• v = 0,2 m/s"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Dùng hai điểm của đoạn, không dùng một điểm",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Hai đường gặp nhau",
+   "cau": 4
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người đọc",
+     "noi": "Đọc tọa độ hai điểm, nói thành câu."
+    },
+    {
+     "ten": "Bạn 2: Người tính",
+     "noi": "Tính Δd, Δt rồi vận tốc."
+    },
+    {
+     "ten": "Bạn 3: Người kể",
+     "noi": "Kể lại bằng lời, soát dấu và đơn vị."
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Đồ thị chuyến đi của tôi",
+   "buoc": [
+    {
+     "ten": "Đo quãng đường và thời gian ít nhất 3 đoạn, có một đoạn đứng yên."
+    },
+    {
+     "ten": "Lập bảng t và d, vẽ đồ thị có tên trục và đơn vị."
+    },
+    {
+     "ten": "Tính vận tốc từng đoạn, ghi ngay trên hình."
+    },
+    {
+     "ten": "Viết 3 câu kể lại chuyến đi."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Bạn đi từ bàn học ra cửa, đứng lại, rồi quay về. Hãy đo và vẽ chuyến đi ấy để một bạn khác đọc được mà không cần nghe kể."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Lên là đi tới, ngang là đứng yên, xuống là quay lại",
+    "Độ dốc bằng Δd chia Δt, đó là vận tốc",
+    "Hai đường cắt nhau: hai vật gặp nhau"
+   ],
+   "chot": "Đọc độ dốc là đọc vận tốc",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Đường kẻ kể chuyến đi",
+   "loi": "Đây là một đường gấp khúc trên giấy. Nó kể lại trọn một chuyến đi. Nếu biết cách đọc, bạn sẽ biết vật đi nhanh lúc nào, và dừng lại lúc nào.",
+   "y": [
+    "Vật lí 10"
+   ]
+  },
+  {
+   "tieu_de": "Ba đoạn, ba câu chuyện",
+   "loi": "Trục ngang là thời gian. Trục đứng là độ dịch chuyển. Đoạn đầu dốc lên, vật đi xa dần điểm đầu. Đoạn giữa nằm ngang, vật đứng yên. Đoạn cuối dốc xuống, vật quay lại.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_doan.png",
+    "mo_ta": "Đồ thị gồm ba đoạn: dốc lên 0 đến 4 s, nằm ngang 4 đến 7 s, dốc xuống 7 đến 10 s"
+   }
+  },
+  {
+   "tieu_de": "Đừng nhầm với con đường",
+   "loi": "Dốc lên không có nghĩa là leo dốc. Đồ thị không vẽ con đường. Nó chỉ cho biết vật ở đâu, vào lúc nào. Vì vậy ta phải đọc bằng số.",
+   "so_sanh": [
+    {
+     "ten": "Đúng",
+     "y": [
+      "Δd = 2 − 8 = −6 m",
+      "Δt = 10 − 7 = 3 s",
+      "v = −2 m/s"
+     ]
+    },
+    {
+     "ten": "Sai",
+     "y": [
+      "Đọc điểm cuối: 2 m, 10 s",
+      "v = 2 : 10",
+      "v = 0,2 m/s"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Độ dốc là vận tốc",
+   "loi": "Lấy hai điểm trên đoạn thẳng. Từ giây thứ nhất đến giây thứ tư là ba giây. Độ dịch chuyển tăng từ hai mét lên tám mét, tức là sáu mét. Sáu chia ba bằng hai mét mỗi giây.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/do_doc.png",
+    "mo_ta": "Lấy hai điểm (1 s, 2 m) và (4 s, 8 m) để tính độ dốc"
+   }
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Bây giờ nhìn đoạn cuối. Trong ba giây, độ dịch chuyển giảm từ tám mét xuống hai mét. Vận tốc là bao nhiêu? Tạm dừng và thử tính nhé.",
+   "thu": "Đoạn 7 – 10 s: d từ 8 m xuống 2 m. v = ?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "So ba đoạn",
+   "loi": "Đoạn cuối có vận tốc âm hai mét mỗi giây. Dấu trừ cho biết vật đi ngược chiều dương. Đoạn đầu là hai mét mỗi giây. Đoạn giữa bằng không, vì vật đứng yên.",
+   "bang": {
+    "cot": [
+     "Đoạn",
+     "Δd",
+     "Δt",
+     "v = Δd : Δt"
+    ],
+    "dong": [
+     [
+      "0 – 4 s",
+      "8 − 0 = 8 m",
+      "4 s",
+      "2 m/s"
+     ],
+     [
+      "4 – 7 s",
+      "8 − 8 = 0 m",
+      "3 s",
+      "0 m/s"
+     ],
+     [
+      "7 – 10 s",
+      "2 − 8 = −6 m",
+      "3 s",
+      "−2 m/s"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Hai bạn trên một đồ thị",
+   "loi": "Bạn B xuất phát trước bạn A sáu mét. Nhưng đường của bạn A dốc hơn, nên A nhanh hơn. Hai đường cắt nhau ở giây thứ tư. Đó là lúc A đuổi kịp B.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/gap_nhau.png",
+    "mo_ta": "Đường của bạn A và bạn B cắt nhau tại 4 s, 8 m"
+   }
+  },
+  {
+   "tieu_de": "Kiểm tra bằng số",
+   "loi": "Bảng này cho thấy khoảng cách giảm dần, từ sáu mét, còn ba mét, rồi bằng không. Phép tính và đồ thị cho cùng một kết quả.",
+   "bang": {
+    "cot": [
+     "t (s)",
+     "d của A (m)",
+     "d của B (m)",
+     "Khoảng cách (m)"
+    ],
+    "dong": [
+     [
+      "0",
+      "0",
+      "6",
+      "6"
+     ],
+     [
+      "2",
+      "4",
+      "7",
+      "3"
+     ],
+     [
+      "4",
+      "8",
+      "8",
+      "0"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Một công thức để nhớ",
+   "loi": "Muốn có vận tốc, hãy lấy phần thay đổi của độ dịch chuyển, chia cho khoảng thời gian. Luôn dùng hai điểm của cùng một đoạn.",
+   "cong_thuc": "v = Δd : Δt"
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Lần tới khi thấy một đồ thị, bạn hãy thử kể lại nó bằng lời. Kể được, nghĩa là bạn đã đọc đúng.",
+   "buoc": [
+    "Lên: đi tới. Ngang: đứng yên. Xuống: quay lại",
+    "Độ dốc là vận tốc",
+    "Cắt nhau là gặp nhau"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Trục ngang của đồ thị d – t biểu diễn đại lượng nào?",
+   "dung": "Thời gian",
+   "sai": [
+    "Vận tốc",
+    "Quãng đường",
+    "Độ cao"
+   ],
+   "giai": "t luôn nằm trên trục ngang."
+  },
+  {
+   "k": "mc",
+   "hoi": "Đoạn dốc xuống trên đồ thị cho biết điều gì?",
+   "dung": "Vật đi ngược chiều dương",
+   "sai": [
+    "Vật xuống dốc",
+    "Vật chậm dần",
+    "Vật đứng yên"
+   ],
+   "giai": "d giảm khi t tăng."
+  },
+  {
+   "k": "mc",
+   "hoi": "Từ 2 s đến 6 s, d tăng từ 1 m đến 9 m. Vận tốc là bao nhiêu?",
+   "dung": "2 m/s",
+   "sai": [
+    "1,5 m/s",
+    "8 m/s",
+    "4 m/s"
+   ],
+   "giai": "8 : 4 = 2."
+  },
+  {
+   "k": "mc",
+   "hoi": "v = −3 m/s nghĩa là gì?",
+   "dung": "Vật đi ngược chiều dương, mỗi giây 3 m",
+   "sai": [
+    "Vật chậm lại",
+    "Vật đi 3 giây",
+    "Tính sai vì vận tốc không âm"
+   ],
+   "giai": "Dấu trừ chỉ chiều."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vật có v = 4 m/s, bắt đầu ở d = 0. Sau 5 s, d bằng bao nhiêu?",
+   "dung": "20 m",
+   "sai": [
+    "9 m",
+    "1,25 m",
+    "4 m"
+   ],
+   "giai": "d = 4 × 5."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hai đường song song trên đồ thị d – t cho biết gì?",
+   "dung": "Hai vật cùng vận tốc",
+   "sai": [
+    "Hai vật gặp nhau",
+    "Hai vật đứng yên",
+    "Hai vật ngược chiều"
+   ],
+   "giai": "Cùng độ dốc."
+  },
+  {
+   "k": "mc",
+   "hoi": "Đường của P dốc gấp đôi đường của Q. Kết luận nào đúng?",
+   "dung": "P nhanh gấp đôi Q",
+   "sai": [
+    "P đi lâu gấp đôi Q",
+    "Q nhanh gấp đôi P",
+    "P xuất phát trước Q"
+   ],
+   "giai": "Độ dốc là vận tốc."
+  },
+  {
+   "k": "mc",
+   "hoi": "Lúc t = 0, đồ thị bắt đầu ở d = 5 m. Điều đó nghĩa là gì?",
+   "dung": "Vật xuất phát cách mốc 5 m",
+   "sai": [
+    "Vật có vận tốc 5 m/s",
+    "Vật đã đi 5 giây",
+    "Vật đứng yên"
+   ],
+   "giai": "Đọc d tại t = 0."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bạn Bình tính v = d : t tại điểm cuối của đoạn 7 – 10 s. Vì sao sai?",
+   "dung": "Phải lấy Δd chia Δt của đoạn đó",
+   "sai": [
+    "Phải nhân d với t",
+    "Phải lấy t chia d",
+    "Không sai"
+   ],
+   "giai": "Vận tốc của đoạn là độ dốc của đoạn."
+  },
+  {
+   "k": "mc",
+   "hoi": "Đồ thị d – t của vật đứng yên ở d = 4 m là đường nào?",
+   "dung": "Nằm ngang ở mức 4",
+   "sai": [
+    "Thẳng đứng tại 4",
+    "Dốc lên từ 4",
+    "Dốc xuống từ 4"
+   ],
+   "giai": "d luôn bằng 4 m."
+  },
+  {
+   "k": "ma",
+   "hoi": "Đọc đồ thị d – t trực tiếp thì biết được gì?",
+   "dung": [
+    "Vật ở đâu tại một thời điểm",
+    "Vật đứng yên lúc nào"
+   ],
+   "sai": [
+    "Khối lượng của vật",
+    "Hình dạng con đường"
+   ],
+   "giai": "Đồ thị không vẽ con đường."
+  },
+  {
+   "k": "ma",
+   "hoi": "Đoạn nào có vận tốc dương?",
+   "dung": [
+    "d từ 2 m lên 6 m",
+    "d từ −3 m lên 0 m"
+   ],
+   "sai": [
+    "d từ 6 m xuống 2 m",
+    "d giữ nguyên 4 m"
+   ],
+   "giai": "d tăng thì v dương."
+  },
+  {
+   "k": "ma",
+   "hoi": "Hai đường cắt nhau tại (3 s, 6 m). Điều nào đúng?",
+   "dung": [
+    "Hai vật gặp nhau lúc 3 s",
+    "Lúc đó cả hai có d = 6 m"
+   ],
+   "sai": [
+    "Hai vật có cùng vận tốc",
+    "Hai vật xuất phát cùng chỗ"
+   ],
+   "giai": "Chỉ biết cùng nơi, cùng lúc."
+  },
+  {
+   "k": "ma",
+   "hoi": "Việc nào cần làm khi tính độ dốc?",
+   "dung": [
+    "Chọn hai điểm trên cùng một đoạn thẳng",
+    "Lấy Δd chia Δt"
+   ],
+   "sai": [
+    "Đo góc bằng thước đo độ",
+    "Lấy Δt chia Δd"
+   ],
+   "giai": "Độ dốc ở đây là tỉ số có đơn vị m/s."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước tính vận tốc từ đồ thị.",
+   "buoc": [
+    "Chọn hai điểm trên đoạn thẳng",
+    "Đọc tọa độ hai điểm",
+    "Tính Δd và Δt",
+    "Lấy Δd chia Δt"
+   ],
+   "giai": "Phải đọc tọa độ trước khi tính."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước vẽ đồ thị từ lời kể.",
+   "buoc": [
+    "Lập bảng t và d",
+    "Vẽ hai trục có đơn vị",
+    "Chấm các điểm",
+    "Nối các điểm"
+   ],
+   "giai": "Có bảng rồi mới chấm điểm."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Đường nằm ngang: vật {0}. Đường dốc xuống: vật {1}.",
+   "o": [
+    [
+     "đứng yên",
+     "đi đều",
+     "nhanh dần"
+    ],
+    [
+     "đi ngược chiều dương",
+     "xuống dốc",
+     "đứng yên"
+    ]
+   ],
+   "giai": "Đồ thị không phải hình con đường."
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành công thức.",
+   "mau": "Vận tốc bằng {0} chia cho {1}.",
+   "o": [
+    [
+     "Δd",
+     "Δt",
+     "d"
+    ],
+    [
+     "Δt",
+     "Δd",
+     "v"
+    ]
+   ],
+   "giai": "Thay đổi vị trí chia cho khoảng thời gian."
+  },
+  {
+   "k": "ds",
+   "hoi": "Đường d – t càng dốc thì vật càng nhanh.",
+   "dung": true,
+   "giai": "Độ dốc là vận tốc."
+  },
+  {
+   "k": "ds",
+   "hoi": "Tại điểm hai đồ thị cắt nhau, hai vật luôn cùng vận tốc.",
+   "dung": false,
+   "giai": "Chỉ cùng vị trí và thời điểm."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/ba_doan.png",
+   "mo_ta": "Đồ thị gồm ba đoạn: dốc lên 0 đến 4 s, nằm ngang 4 đến 7 s, dốc xuống 7 đến 10 s"
+  },
+  "the": [
+   {
+    "ten": "Đọc đồ thị",
+    "noi": "Kể lại chuyến đi từ đồ thị"
+   },
+   {
+    "ten": "Gặp nhau",
+    "noi": "Tìm lúc gặp nhau, so sánh vận tốc"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Băng dính và thước dây để vạch 0 đến 6 m trên sàn.",
+  "Đồng hồ bấm giây hoặc điện thoại của giáo viên.",
+  "Giấy kẻ ô cho mỗi nhóm."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng bảng t và d có sẵn, chỉ cần chấm điểm và nối."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Tìm lúc gặp nhau bằng phương trình, rồi đối chiếu với đồ thị."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Đồ thị chuyến đi của tôi",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Bạn đi từ bàn học ra cửa, đứng lại, rồi quay về. Hãy đo và vẽ chuyến đi ấy để một bạn khác đọc được mà không cần nghe kể.",
+  "nhiem_vu": [
+   "Đo quãng đường và thời gian ít nhất 3 đoạn, có một đoạn đứng yên.",
+   "Lập bảng t và d, vẽ đồ thị có tên trục và đơn vị.",
+   "Tính vận tốc từng đoạn, ghi ngay trên hình.",
+   "Viết 3 câu kể lại chuyến đi."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Bảng và đồ thị",
+    "ma": [
+     "D2"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Đủ 3 đoạn, đúng điểm, có tên trục và đơn vị."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Đúng dạng nhưng thiếu đơn vị hoặc sai một điểm."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Đồ thị không khớp với bảng."
+     }
+    ]
+   },
+   {
+    "ten": "Tính vận tốc",
+    "ma": [
+     "D1"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Đúng cả ba đoạn, đúng dấu."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Đúng độ lớn nhưng sai dấu, hoặc sai một đoạn."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Lấy d chia t tại một điểm."
+     }
+    ]
+   },
+   {
+    "ten": "Lời kể",
+    "ma": [
+     "U1",
+     "U2"
+    ],
+    "diem": 2,
+    "muc": [
+     {
+      "diem": 2,
+      "mo_ta": "Mỗi câu khớp với một đoạn và nói được nhanh hay chậm."
+     },
+     {
+      "diem": 1,
+      "mo_ta": "Có kể nhưng chưa khớp một đoạn."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Mô tả hình dạng con đường."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Đếm gạch lát sàn để đo quãng đường.",
+   "Nhờ một bạn bấm giờ."
+  ],
+  "tu_kiem": [
+   "Trục ngang là t, trục đứng là d.",
+   "Đoạn đứng yên nằm ngang.",
+   "Đoạn quay lại có v âm."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Ba đoạn, số đo tròn."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Thêm một đoạn đi nhanh hơn đoạn đầu."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "Vẽ thêm một bạn khác xuất phát sau và đuổi kịp bạn."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Số đo",
+   "cau": [
+    "Tôi đo ở đâu, bằng cách nào:",
+    "Bảng t và d:"
+   ],
+   "dong": 4
+  },
+  {
+   "ten": "Đồ thị",
+   "cau": [
+    "Vẽ hoặc dán đồ thị, ghi vận tốc từng đoạn:"
+   ],
+   "dong": 7
+  },
+  {
+   "ten": "Kể lại chuyến đi",
+   "cau": [
+    "Đoạn 1:",
+    "Đoạn 2:",
+    "Đoạn 3:"
+   ],
+   "dong": 2
+  }
+ ],
+ "so_tay": {
+  "ten": "Chuyến đi lấy nước",
+  "gioi_thieu": "Lan đi 9 m tới bình nước trong 6 s, đứng 4 s, rồi về chỗ trong 9 s. Ta vẽ và tính từng bước.",
+  "phan": [
+   {
+    "ten": "Lập bảng",
+    "y": [
+     "Ghi t và d ở mỗi lần đổi chuyển động"
+    ],
+    "ket_qua": "(0; 0), (6; 9), (10; 9), (19; 0).",
+    "cua_ban": "Bạn đổi chuyển động ở những giây nào?"
+   },
+   {
+    "ten": "Vẽ",
+    "y": [
+     "Trục ngang là t, trục đứng là d",
+     "Chấm 4 điểm rồi nối"
+    ],
+    "ket_qua": "Dốc lên, nằm ngang, dốc xuống về 0.",
+    "cua_ban": "Đoạn nào của bạn nằm ngang?"
+   },
+   {
+    "ten": "Tính vận tốc",
+    "y": [
+     "Lấy Δd chia Δt của từng đoạn"
+    ],
+    "ket_qua": "1,5 m/s; 0 m/s; −1 m/s.",
+    "cua_ban": "Đoạn nào của bạn có v âm?"
+   },
+   {
+    "ten": "Kể lại",
+    "y": [
+     "Mỗi đoạn một câu"
+    ],
+    "ket_qua": "Lan đi nhanh ra bình nước, đứng lấy nước, rồi về chậm hơn.",
+    "cua_ban": "Bạn của bạn có đoán đúng chuyến đi không?"
+   }
+  ]
+ }
+}

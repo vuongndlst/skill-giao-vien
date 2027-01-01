@@ -1,0 +1,1913 @@
+{
+ "ma": "ANH6",
+ "mon": "Tiếng Anh",
+ "lop": "6",
+ "ten": "Asking the way: Hỏi và chỉ đường",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Một du khách hỏi đường, bạn nói thế nào để họ tới đúng nơi?",
+ "san_pham": "Cuối bài, bạn hỏi và chỉ đường được bằng tiếng Anh, người nghe đi đúng trên bản đồ.",
+ "muc_tieu": {
+  "K": [
+   "Dùng đúng next to, opposite, between.",
+   "Dùng đúng mẫu câu chỉ đường: go straight, turn left, take the second turning.",
+   "Hỏi đường lịch sự với Excuse me và Could you tell me the way to...?"
+  ],
+  "U": {
+   "generalization": "Khi chỉ đường, từng câu ngắn theo đúng thứ tự và có mốc rõ ràng giúp người nghe hình dung được đường đi.",
+   "khai_niem": [
+    {
+     "ten": "Sự rõ ràng (Clarity)",
+     "cau_hoi": "Vì sao nói một lần sáu chỉ dẫn lại làm người nghe lạc?"
+    },
+    {
+     "ten": "Phép lịch sự (Politeness)",
+     "cau_hoi": "Hỏi người lạ khác hỏi bạn thân ở chỗ nào?"
+    }
+   ]
+  },
+  "D": [
+   "Nghe hoặc đọc chỉ dẫn và tìm đúng nơi trên bản đồ.",
+   "Nói một đoạn hội thoại hỏi và chỉ đường."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Tiếng Anh lớp 6",
+ "ds_lop": [
+  "6A1",
+  "6A2",
+  "6A3",
+  "6A4",
+  "6A5",
+  "6A6"
+ ],
+ "chang": [
+  {
+   "ten": "Nói vị trí và chỉ đường",
+   "phut": 25,
+   "y_chinh": "next to: bên cạnh; opposite: đối diện; between: ở giữa",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Bịt mắt đi đường",
+     "tieu_de": "Dẫn bạn qua lớp học",
+     "mo_ta": "Dùng tiếng Việt trước để thấy thế nào là chỉ dẫn rõ.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Một bạn nhắm mắt, một bạn chỉ đường bằng lời từ bàn đầu ra cửa lớp. Bạn thứ ba đi bên cạnh để giữ an toàn.",
+     "buoc": [
+      "Lượt 1: nói tự do.",
+      "Lượt 2: chỉ dùng câu ngắn, mỗi lần một việc.",
+      "So hai lượt, ghi điều làm chỉ dẫn rõ hơn."
+     ],
+     "phan_viec": "Người đi, người chỉ, người giữ an toàn.",
+     "ket_qua": "Hai điều làm cho chỉ dẫn dễ theo.",
+     "goi_y": [
+      "Lượt nào bạn phải dừng lại hỏi nhiều hơn?",
+      "Trái là trái của ai?"
+     ],
+     "mau_cau": [
+      "Chỉ dẫn rõ hơn khi ... và khi ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Dễ lạc",
+        "Dễ theo"
+       ],
+       "dong": [
+        [
+         "Nói nhiều việc một lúc",
+         "Mỗi câu một việc"
+        ],
+        [
+         "Nói \"bên này, bên kia\"",
+         "Nói trái, phải của người đi"
+        ],
+        [
+         "Không có mốc",
+         "Có mốc: tới bàn cuối thì rẽ"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Chỉ đường bằng tiếng Anh cũng cần đúng ba điều này."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Excuse me, where is the library?",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Asking the way: Hỏi và chỉ đường",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Kiểm tra bằng bản đồ",
+   "phut": 30,
+   "y_chinh": "Mở lời lịch sự, nghe từng câu, nhắc lại để chắc",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Lạc ở đâu?",
+     "tieu_de": "Sửa chỉ dẫn sai",
+     "mo_ta": "Đi thử trên bản đồ rồi sửa.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Từ chấm đỏ, một bạn chỉ đường tới bank: \"Go straight. Take the second turning on the left. It is on your right.\" Du khách đã tới sai nơi.",
+     "buoc": [
+      "Đi thử bằng ngón tay, xem du khách tới đâu.",
+      "Tìm từ sai.",
+      "Viết lại và đọc cho nhau nghe."
+     ],
+     "phan_viec": "Một bạn đọc, một bạn đi trên bản đồ, một bạn sửa.",
+     "ket_qua": "Nơi tới nhầm và ba câu đã sửa.",
+     "goi_y": [
+      "Bank ở đường nào?",
+      "Rẽ phải xong, bank ở bên nào của bạn?"
+     ],
+     "mau_cau": [
+      "Du khách tới ... vì ... . Câu đúng là: ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Step",
+        "Sửa lại"
+       ],
+       "dong": [
+        [
+         "1",
+         "Go straight."
+        ],
+        [
+         "2",
+         "Take the first turning on the right."
+        ],
+        [
+         "3",
+         "It is on your left."
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Bạn ấy đã đưa du khách tới museum.",
+       "Đổi hướng rẽ thì bên trái, bên phải cũng đổi."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Step",
+       "Chỉ dẫn của bạn ấy"
+      ],
+      "dong": [
+       [
+        "1",
+        "Go straight."
+       ],
+       [
+        "2",
+        "Take the second turning on the left."
+       ],
+       [
+        "3",
+        "It is on your right."
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Hội thoại của bạn",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn hỏi và chỉ đường được bằng tiếng Anh, người nghe đi đúng trên bản đồ.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Help a tourist",
+     "mo_ta": "Thu âm hoặc quay một hội thoại chỉ đường 1 phút.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Tổ chức trò dẫn đường trong lớp. Hỏi: chỉ dẫn nào dễ theo?",
+   "hs": "Chơi theo nhóm 3, ghi hai điều rút ra.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Đọc mẫu ba giới từ. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Nhắc lại theo video, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Làm mẫu một đường đi trên bản đồ. Tổ chức nhóm 2.",
+   "hs": "Đi bằng ngón tay, sửa chỉ dẫn, làm phiếu.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Giao bài hội thoại. Nghe và ghi lỗi phát âm chung.",
+   "hs": "Tập theo cặp, đổi vai, ghi âm.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Mời hai cặp trình bày.",
+   "hs": "Nghe và chỉ đúng nơi trên bản đồ.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Where is it?",
+   "ten_ngan": "Vị trí",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Nói vị trí của một nơi trên bản đồ",
+   "khoi_dong": "Nhìn hình: A ở cạnh B, đối diện B, hay ở giữa B và C?",
+   "dinh_nghia": [
+    {
+     "ten": "next to",
+     "html": "Ở <b>ngay bên cạnh</b>: The library is next to the school."
+    },
+    {
+     "ten": "opposite",
+     "html": "Ở <b>đối diện, bên kia đường</b>: The park is opposite the library."
+    },
+    {
+     "ten": "between",
+     "html": "Ở <b>giữa hai nơi</b>: The café is between the bank and the bakery."
+    }
+   ],
+   "y": [
+    "next to có to, opposite không có to.",
+    "between luôn đi với and.",
+    "Bắt đầu bằng: The ... is ..."
+   ],
+   "nhan_manh": "between A and B",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/gioi_tu.png",
+    "mo_ta": "Ba hình minh họa next to, opposite, between"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: đọc vị trí trên bản đồ",
+    "de": "Nhìn bản đồ thị trấn và đọc to từng câu.",
+    "cot": [
+     "Place",
+     "Preposition",
+     "Sentence"
+    ],
+    "dong": [
+     [
+      "library",
+      "next to",
+      "The library is next to the school."
+     ],
+     [
+      "park",
+      "opposite",
+      "The park is opposite the library."
+     ],
+     [
+      "café",
+      "between",
+      "The café is between the bank and the bakery."
+     ]
+    ],
+    "ket_luan": "Đọc to cả câu, đừng chỉ đọc từ"
+   },
+   "loi_hay_gap": [
+    "Viết \"opposite to the park\". Trong bài này dùng: opposite the park.",
+    "Viết \"between the bank with the bakery\". Phải là between ... and ..."
+   ],
+   "tom_tat": "next to: bên cạnh; opposite: đối diện; between: ở giữa",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Trên bản đồ, quán café nằm ở đâu?",
+     "dung": "between the bank and the bakery",
+     "sai": [
+      "opposite the hospital",
+      "next to the school",
+      "next to the museum"
+     ],
+     "giai": "Café ở giữa bank và bakery.",
+     "goi_y": "Hai bên quán café là những nơi nào?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Câu nào đúng?",
+     "dung": "The park is opposite the library.",
+     "sai": [
+      "The park is opposite to library.",
+      "The park opposite the library.",
+      "The park is between the library."
+     ],
+     "giai": "Câu cần is, và opposite không đi với to ở đây.",
+     "goi_y": "Kiểm tra: có động từ is chưa?"
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Chọn giới từ đúng",
+     "huong_dan": "Mỗi câu cần từ nào?",
+     "nhom": [
+      "next to",
+      "opposite",
+      "between"
+     ],
+     "goi_y": "Có hai nơi nối bằng and không? Có bên kia đường không?",
+     "muc": [
+      {
+       "cau": "The café is ___ the bank and the bakery.",
+       "nhom": "between",
+       "vi_sao": "Có and nên dùng between."
+      },
+      {
+       "cau": "The park is ___ the library. (bên kia đường)",
+       "nhom": "opposite",
+       "vi_sao": "Bên kia đường là opposite."
+      },
+      {
+       "cau": "The library is ___ the school. (ngay bên cạnh)",
+       "nhom": "next to",
+       "vi_sao": "Ngay bên cạnh là next to."
+      },
+      {
+       "cau": "My seat is ___ An and Bình.",
+       "nhom": "between",
+       "vi_sao": "Ở giữa hai người."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "How do I get there?",
+   "ten_ngan": "Chỉ đường",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Chỉ đường bằng câu ngắn, đúng thứ tự",
+   "khoi_dong": "Bạn đang ở Main Street, muốn tới hospital. Rẽ ở ngã rẽ thứ mấy?",
+   "dinh_nghia": [
+    {
+     "ten": "Câu mệnh lệnh",
+     "html": "Bắt đầu ngay bằng <b>động từ</b>: Go, Turn, Take."
+    },
+    {
+     "ten": "turning",
+     "html": "<b>Ngã rẽ</b>: Take the second turning on the right."
+    }
+   ],
+   "y": [
+    "Go straight: đi thẳng.",
+    "Turn left, turn right: rẽ trái, rẽ phải.",
+    "It is on your left, on your right: nó ở bên trái, bên phải bạn."
+   ],
+   "nhan_manh": "Go straight → Take the ... turning → It is on your ...",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ban_do.png",
+    "mo_ta": "Bản đồ thị trấn: Main Street cắt Green Street và Lake Street, có tám địa điểm"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: đường tới thư viện và bệnh viện",
+    "de": "Bắt đầu ở chấm đỏ, nhìn theo mũi tên.",
+    "cot": [
+     "To",
+     "Step 1",
+     "Step 2",
+     "Step 3"
+    ],
+    "dong": [
+     [
+      "library",
+      "Go straight.",
+      "Take the first turning on the left.",
+      "It is on your right."
+     ],
+     [
+      "hospital",
+      "Go straight.",
+      "Take the second turning on the right.",
+      "It is on your left."
+     ]
+    ],
+    "ket_luan": "Rẽ xong mới tính trái phải"
+   },
+   "loi_hay_gap": [
+    "Nói \"You go straight\" khi ra chỉ dẫn. Thường bắt đầu thẳng bằng Go.",
+    "Nhìn trái phải theo người xem bản đồ. Phải theo hướng người đang đi."
+   ],
+   "tom_tat": "Chỉ đường bằng câu ngắn bắt đầu bằng động từ",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "\"Take the first turning on the right\" nghĩa là gì?",
+     "dung": "Rẽ phải ở ngã rẽ đầu tiên",
+     "sai": [
+      "Rẽ phải hai lần",
+      "Đi thẳng qua ngã rẽ đầu tiên",
+      "Rẽ trái ở ngã rẽ đầu tiên"
+     ],
+     "giai": "first là thứ nhất, right là bên phải.",
+     "goi_y": "first chỉ thứ tự nào?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Từ chấm đỏ: Go straight. Take the second turning on the left. It is on your right. Đó là nơi nào?",
+     "dung": "museum",
+     "sai": [
+      "hospital",
+      "library",
+      "park"
+     ],
+     "giai": "Ngã rẽ thứ hai là Lake Street, bên trái có museum.",
+     "goi_y": "Đếm ngã rẽ: Green Street, rồi Lake Street."
+    }
+   ]
+  },
+  {
+   "ten": "Excuse me!",
+   "ten_ngan": "Hội thoại",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Hỏi lịch sự và xác nhận lại",
+   "khoi_dong": "Gặp người lạ, bạn nói ngay \"Where is the bank?\" hay nói gì trước?",
+   "dinh_nghia": [
+    {
+     "ten": "Mở lời",
+     "html": "<b>Excuse me.</b> Dùng để xin phép hỏi người lạ."
+    },
+    {
+     "ten": "Xác nhận lại",
+     "html": "Nhắc lại chỉ dẫn: <b>So, the first turning on the left?</b>"
+    }
+   ],
+   "y": [
+    "Excuse me. Could you tell me the way to the bank?",
+    "Nghe từng câu, nhắc lại chỗ quan trọng.",
+    "Kết thúc bằng Thank you. / You are welcome."
+   ],
+   "nhan_manh": "Excuse me → Could you tell me the way to ...? → Thank you",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Excuse me.",
+     "Could you tell me the way to the bank?",
+     "Go straight. Take the first turning on the right.",
+     "So, the first on the right? Thank you!"
+    ],
+    "mo_ta": "Excuse me. → Could you tell me the way to the bank? → Go straight. Take the first turning on the right. → So, the first on the right? Thank you!"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: hội thoại mẫu",
+    "de": "Đọc theo cặp, sau đó đổi vai.",
+    "cot": [
+     "Who",
+     "Line"
+    ],
+    "dong": [
+     [
+      "Tourist",
+      "Excuse me. Could you tell me the way to the bank?"
+     ],
+     [
+      "Student",
+      "Go straight. Take the first turning on the right. It is on your left."
+     ],
+     [
+      "Tourist",
+      "So, the first turning on the right?"
+     ],
+     [
+      "Student",
+      "Yes, that is right."
+     ],
+     [
+      "Tourist",
+      "Thank you very much!"
+     ]
+    ],
+    "ket_luan": "Nhắc lại giúp cả hai biết mình đã hiểu đúng"
+   },
+   "loi_hay_gap": [
+    "Nói \"Tell me the bank\". Nghe như ra lệnh.",
+    "Gật đầu rồi đi dù chưa nghe rõ. Hãy hỏi lại: Sorry, could you say that again?"
+   ],
+   "tom_tat": "Mở lời lịch sự, nghe từng câu, nhắc lại để chắc",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Câu nào lịch sự nhất khi hỏi người lạ?",
+     "dung": "Excuse me. Could you tell me the way to the park?",
+     "sai": [
+      "Where is the park?",
+      "Tell me the park.",
+      "Park, please go."
+     ],
+     "giai": "Có Excuse me và Could you.",
+     "goi_y": "Tìm câu có lời xin phép."
+    },
+    {
+     "k": "mc",
+     "hoi": "Bạn nghe không rõ. Nên nói gì?",
+     "dung": "Sorry, could you say that again?",
+     "sai": [
+      "You are welcome.",
+      "Go straight.",
+      "Excuse me, goodbye."
+     ],
+     "giai": "Câu này nhờ người ta nói lại.",
+     "goi_y": "Chọn câu có nghĩa \"nói lại\"."
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Nhìn bản đồ, điền giới từ. Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "opposite không đi với to; between đi với and.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Place",
+     "Preposition",
+     "Reference"
+    ],
+    "hang": [
+     [
+      "library (mẫu)",
+      "next to",
+      "the school"
+     ],
+     [
+      "park",
+      "",
+      "the library"
+     ],
+     [
+      "café",
+      "",
+      "the bank and the bakery"
+     ],
+     [
+      "school",
+      "",
+      "the library"
+     ]
+    ],
+    "dap_an": [
+     [
+      "library (mẫu)",
+      "next to",
+      "the school"
+     ],
+     [
+      "park",
+      "opposite",
+      "the library"
+     ],
+     [
+      "café",
+      "between",
+      "the bank and the bakery"
+     ],
+     [
+      "school",
+      "next to",
+      "the library"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Follow the directions from the red dot. Viết tên nơi bạn tới.",
+   "ma": [
+    "K2",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Đếm ngã rẽ trước, rồi mới xét trái phải.",
+   "bang": {
+    "dau": [
+     "Directions",
+     "Place"
+    ],
+    "hang": [
+     [
+      "Go straight. Take the first turning on the left. It is on your left.",
+      ""
+     ],
+     [
+      "Go straight. Take the second turning on the right. It is on your left.",
+      ""
+     ],
+     [
+      "Go straight. Take the second turning on the left. It is on your right.",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Go straight. Take the first turning on the left. It is on your left.",
+      "the park"
+     ],
+     [
+      "Go straight. Take the second turning on the right. It is on your left.",
+      "the hospital"
+     ],
+     [
+      "Go straight. Take the second turning on the left. It is on your right.",
+      "the museum"
+     ]
+    ]
+   }
+  },
+  {
+   "cau": "Write a dialogue. Hỏi và chỉ đường tới bakery, 5 lượt lời.",
+   "ma": [
+    "K3",
+    "D2",
+    "U2"
+   ],
+   "dong": 6,
+   "dap_an": "Excuse me. Could you tell me the way to the bakery? / Go straight. Take the first turning on the right. It is next to the café, on your left. / So, the first on the right? / Yes, that is right. / Thank you!",
+   "phan": "Phần B. Vận dụng"
+  },
+  {
+   "cau": "Bạn đang ở hospital, muốn về park. Viết chỉ dẫn.",
+   "ma": [
+    "D2",
+    "U1"
+   ],
+   "dong": 4,
+   "dap_an": "Turn right out of the hospital. Take the first turning on the left (Main Street). Take the first turning on the right (Green Street). The park is on your left.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Xoay bản đồ theo hướng bạn đi.",
+    "Từ Lake Street ra Main Street, rẽ bên nào?",
+    "Kiểm tra bằng ngón tay."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Từ nào nghĩa là \"ở giữa\"?",
+   "dung": "between",
+   "sai": [
+    "next to",
+    "opposite",
+    "on your left"
+   ],
+   "giai": "between A and B."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "The park is ___ the library. (bên kia đường)",
+   "dung": "opposite",
+   "sai": [
+    "between",
+    "next to",
+    "in"
+   ],
+   "giai": "Bên kia đường là opposite."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "\"Go straight\" nghĩa là gì?",
+   "dung": "Đi thẳng",
+   "sai": [
+    "Rẽ trái",
+    "Dừng lại",
+    "Quay lại"
+   ],
+   "giai": "straight là thẳng."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Bạn mở lời với người lạ bằng câu nào?",
+   "dung": "Excuse me.",
+   "sai": [
+    "You are welcome.",
+    "Goodbye.",
+    "Turn left."
+   ],
+   "giai": "Excuse me dùng để xin phép hỏi."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Take the ___ turning on the left. (thứ hai)",
+   "dung": "second",
+   "sai": [
+    "two",
+    "first",
+    "twice"
+   ],
+   "giai": "second là số thứ tự."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Từ chấm đỏ: Go straight. Take the first turning on the right. The first building on your left. Đó là nơi nào?",
+   "dung": "bank",
+   "sai": [
+    "café",
+    "hospital",
+    "library"
+   ],
+   "giai": "Rẽ phải vào Green Street, tòa đầu tiên bên trái là bank."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Chỉ dẫn nào đưa bạn từ chấm đỏ tới museum?",
+   "dung": "Go straight. Take the second turning on the left.",
+   "sai": [
+    "Go straight. Take the first turning on the left.",
+    "Go straight. Take the second turning on the right.",
+    "Turn left. Go back."
+   ],
+   "giai": "Museum ở Lake Street, bên trái."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Chỉ dẫn nào dễ theo nhất?",
+   "dung": "Go straight. Take the first turning on the left.",
+   "sai": [
+    "It is near the big tree I like.",
+    "Go there and turn somewhere.",
+    "You can find it, it is easy."
+   ],
+   "giai": "Câu ngắn, có thứ tự, có mốc rõ."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2"
+   ],
+   "hoi": "Vì sao nên nhắc lại chỉ dẫn vừa nghe?",
+   "dung": "Để kiểm tra mình đã hiểu đúng",
+   "sai": [
+    "Để nói lâu hơn",
+    "Vì ngữ pháp bắt buộc",
+    "Để người kia nói tiếng Việt"
+   ],
+   "giai": "Nhắc lại giúp phát hiện chỗ nghe nhầm."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "hoi": "Câu nào nên thay bằng câu lịch sự hơn?",
+   "dung": "Tell me the way.",
+   "sai": [
+    "Could you help me, please?",
+    "Excuse me.",
+    "Thank you."
+   ],
+   "giai": "Câu này nghe như ra lệnh."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Bạn ra khỏi thư viện, sang bên kia đường. Bạn tới nơi nào?",
+   "dung": "park",
+   "sai": [
+    "bank",
+    "museum",
+    "bakery"
+   ],
+   "giai": "Park đối diện library."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2"
+   ],
+   "hoi": "Du khách hỏi đường tới café. Câu trả lời nào đủ và đúng?",
+   "dung": "Go straight. Take the first turning on the right. It is between the bank and the bakery.",
+   "sai": [
+    "Take the first turning on the left. It is next to the school.",
+    "It is a café.",
+    "Go straight. Take the second turning on the right."
+   ],
+   "giai": "Café ở Green Street bên phải, giữa bank và bakery."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2",
+    "U1"
+   ],
+   "hoi": "Bạn chỉ sai một ngã rẽ. Nên nói gì để sửa?",
+   "dung": "Sorry, I mean the second turning.",
+   "sai": [
+    "You are welcome.",
+    "Never mind.",
+    "Excuse me, thank you."
+   ],
+   "giai": "I mean dùng để sửa lời vừa nói."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Du khách đang ở chấm đỏ",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ban_do.png",
+    "mo_ta": "Bản đồ thị trấn: Main Street cắt Green Street và Lake Street, có tám địa điểm"
+   },
+   "hoi": "Nhìn hình: A ở cạnh B, đối diện B, hay ở giữa B và C?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Bạn sẽ nói câu đầu tiên là gì?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Ba từ chỉ vị trí",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/gioi_tu.png",
+    "mo_ta": "Ba hình minh họa next to, opposite, between"
+   },
+   "the": [
+    {
+     "ten": "next to",
+     "noi": "Ở ngay bên cạnh: The library is next to the school."
+    },
+    {
+     "ten": "opposite",
+     "noi": "Ở đối diện, bên kia đường: The park is opposite the library."
+    }
+   ],
+   "chot": "next to: bên cạnh; opposite: đối diện; between: ở giữa",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Viết \"opposite to the park\". Trong bài này dùng: opposite the park."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Đọc vị trí trên bản đồ",
+   "cot": [
+    "Place",
+    "Preposition",
+    "Sentence"
+   ],
+   "dong": [
+    [
+     "library",
+     "next to",
+     "The library is next to the school."
+    ],
+    [
+     "park",
+     "opposite",
+     "The park is opposite the library."
+    ],
+    [
+     "café",
+     "between",
+     "The café is between the bank and the bakery."
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Đọc to cả câu, đừng chỉ đọc từ",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Nhìn bản đồ thị trấn và đọc to từng câu."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Từ chỉ vị trí",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bạn đang ở chấm đỏ",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ban_do.png",
+    "mo_ta": "Bản đồ thị trấn: Main Street cắt Green Street và Lake Street, có tám địa điểm"
+   },
+   "the": [
+    {
+     "ten": "Câu mệnh lệnh",
+     "noi": "Bắt đầu ngay bằng động từ: Go, Turn, Take."
+    },
+    {
+     "ten": "turning",
+     "noi": "Ngã rẽ: Take the second turning on the right."
+    }
+   ],
+   "chot": "Chỉ đường bằng câu ngắn bắt đầu bằng động từ",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nói \"You go straight\" khi ra chỉ dẫn. Thường bắt đầu thẳng bằng Go."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Đường tới thư viện và bệnh viện",
+   "cot": [
+    "To",
+    "Step 1",
+    "Step 2",
+    "Step 3"
+   ],
+   "dong": [
+    [
+     "library",
+     "Go straight.",
+     "Take the first turning on the left.",
+     "It is on your right."
+    ],
+    [
+     "hospital",
+     "Go straight.",
+     "Take the second turning on the right.",
+     "It is on your left."
+    ]
+   ],
+   "nhan_manh": [
+    1
+   ],
+   "chot": "Rẽ xong mới tính trái phải",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Bắt đầu ở chấm đỏ, nhìn theo mũi tên."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Excuse me, where is the library?",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Hiểu chỉ dẫn",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn lượt lời của một cuộc hỏi đường",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Excuse me.",
+     "Could you tell me the way to the bank?",
+     "Go straight. Take the first turning on the right.",
+     "So, the first on the right? Thank you!"
+    ],
+    "mo_ta": "Excuse me. → Could you tell me the way to the bank? → Go straight. Take the first turning on the right. → So, the first on the right? Thank you!"
+   },
+   "the": [
+    {
+     "ten": "Mở lời",
+     "noi": "Excuse me. Dùng để xin phép hỏi người lạ."
+    },
+    {
+     "ten": "Xác nhận lại",
+     "noi": "Nhắc lại chỉ dẫn: So, the first turning on the left?"
+    }
+   ],
+   "chot": "Mở lời lịch sự, nghe từng câu, nhắc lại để chắc",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nói \"Tell me the bank\". Nghe như ra lệnh."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Hội thoại mẫu",
+   "cot": [
+    "Who",
+    "Line"
+   ],
+   "dong": [
+    [
+     "Tourist",
+     "Excuse me. Could you tell me the way to the bank?"
+    ],
+    [
+     "Student",
+     "Go straight. Take the first turning on the right. It is on your left."
+    ],
+    [
+     "Tourist",
+     "So, the first turning on the right?"
+    ],
+    [
+     "Student",
+     "Yes, that is right."
+    ],
+    [
+     "Tourist",
+     "Thank you very much!"
+    ]
+   ],
+   "nhan_manh": [
+    4
+   ],
+   "chot": "Nhắc lại giúp cả hai biết mình đã hiểu đúng",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Đọc theo cặp, sau đó đổi vai."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Hai cách chỉ đường",
+   "hai": [
+    {
+     "ten": "Rõ ràng",
+     "noi": [
+      "• Go straight.",
+      "• Take the first turning on the left.",
+      "• It is opposite the park."
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Khó theo",
+     "noi": [
+      "• It is over there.",
+      "• You go and turn and go.",
+      "• Thiếu: rẽ ở đâu, bên nào?"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Mỗi câu một việc, theo đúng thứ tự",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Mở lời thế nào?",
+   "cau": 4
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Student A: Tourist",
+     "noi": "Hỏi đường, nhắc lại chỉ dẫn."
+    },
+    {
+     "ten": "Student B: Guide",
+     "noi": "Chỉ đường bằng ba câu ngắn."
+    },
+    {
+     "ten": "Student C: Checker",
+     "noi": "Đi trên bản đồ, nói đúng hay sai."
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Help a tourist",
+   "buoc": [
+    {
+     "ten": "Vẽ bản đồ đơn giản từ cổng trường, có ít nhất 4 nơi."
+    },
+    {
+     "ten": "Viết hội thoại 6 đến 8 lượt lời."
+    },
+    {
+     "ten": "Tập với một bạn, đổi vai."
+    },
+    {
+     "ten": "Thu âm khoảng 1 phút. Không cần quay mặt."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Trường có khách nước ngoài tới thăm. Họ đứng ở cổng và muốn tới một nơi gần trường. Hãy giúp họ bằng tiếng Anh."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "next to: bên cạnh; opposite: đối diện; between: ở giữa",
+    "Chỉ đường bằng câu ngắn bắt đầu bằng động từ",
+    "Mở lời lịch sự, nghe từng câu, nhắc lại để chắc"
+   ],
+   "chot": "Short sentences. Right order. Clear landmarks.",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Excuse me, where is the library?",
+   "loi": "Một du khách dừng bạn lại và nói: <en>Excuse me. Could you tell me the way to the library?</en> Bạn sẽ trả lời thế nào? Hôm nay ta học cách chỉ đường bằng vài câu thật ngắn.",
+   "y": [
+    "Tiếng Anh 6"
+   ]
+  },
+  {
+   "tieu_de": "Ba từ chỉ vị trí",
+   "loi": "<en>Next to</en> là ngay bên cạnh. <en>Opposite</en> là đối diện, ở bên kia đường. <en>Between</en> là ở giữa hai nơi. Hãy đọc theo: <en>next to, opposite, between.</en>",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/gioi_tu.png",
+    "mo_ta": "Ba hình minh họa next to, opposite, between"
+   }
+  },
+  {
+   "tieu_de": "Nói thành câu",
+   "loi": "Nghe và nhắc lại nhé. <en>The library is next to the school. The park is opposite the library. The café is between the bank and the bakery.</en> Nhớ rằng <en>between</en> luôn đi với <en>and.</en>",
+   "bang": {
+    "cot": [
+     "Place",
+     "Preposition",
+     "Sentence"
+    ],
+    "dong": [
+     [
+      "library",
+      "next to",
+      "The library is next to the school."
+     ],
+     [
+      "park",
+      "opposite",
+      "The park is opposite the library."
+     ],
+     [
+      "café",
+      "between",
+      "The café is between the bank and the bakery."
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Nhìn bản đồ",
+   "loi": "Bạn đang ở chấm đỏ và nhìn theo mũi tên. Ngã rẽ thứ nhất là <en>Green Street.</en> Ngã rẽ thứ hai là <en>Lake Street.</en> Ngã rẽ, tiếng Anh gọi là <en>turning.</en>",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ban_do.png",
+    "mo_ta": "Bản đồ thị trấn: Main Street cắt Green Street và Lake Street, có tám địa điểm"
+   }
+  },
+  {
+   "tieu_de": "Ba câu là đủ",
+   "loi": "Đường tới thư viện chỉ cần ba câu. <en>Go straight. Take the first turning on the left. It is on your right.</en> Câu nào cũng bắt đầu rõ ràng, mỗi câu một việc.",
+   "buoc": [
+    "Go straight.",
+    "Take the first turning on the left.",
+    "It is on your right."
+   ]
+  },
+  {
+   "tieu_de": "Your turn",
+   "loi": "Đến lượt bạn. Từ chấm đỏ, làm sao tới <en>the hospital?</en> Hãy nói ba câu bằng tiếng Anh. Tạm dừng để thử nhé.",
+   "thu": "How do you get to the hospital?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Cùng kiểm tra",
+   "loi": "<en>Go straight. Take the second turning on the right. It is on your left.</en> Khi rẽ xong, bạn mới tính bên trái hay bên phải. Tính theo hướng người đang đi.",
+   "bang": {
+    "cot": [
+     "To",
+     "Step 1",
+     "Step 2",
+     "Step 3"
+    ],
+    "dong": [
+     [
+      "library",
+      "Go straight.",
+      "Take the first turning on the left.",
+      "It is on your right."
+     ],
+     [
+      "hospital",
+      "Go straight.",
+      "Take the second turning on the right.",
+      "It is on your left."
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Một cuộc trò chuyện",
+   "loi": "Hãy nghe cả đoạn. <en>Excuse me. Could you tell me the way to the bank? Go straight. Take the first turning on the right. It is on your left. So, the first turning on the right? Yes, that is right. Thank you very much!</en>",
+   "bang": {
+    "cot": [
+     "Who",
+     "Line"
+    ],
+    "dong": [
+     [
+      "Tourist",
+      "Excuse me. Could you tell me the way to the bank?"
+     ],
+     [
+      "Student",
+      "Go straight. Take the first turning on the right. It is on your left."
+     ],
+     [
+      "Tourist",
+      "So, the first turning on the right?"
+     ],
+     [
+      "Student",
+      "Yes, that is right."
+     ],
+     [
+      "Tourist",
+      "Thank you very much!"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Nói cho rõ",
+   "loi": "Nếu chỉ nói <en>it is over there,</en> du khách vẫn không biết đi đâu. Hãy nói rẽ ở đâu, rẽ bên nào, và gần nơi nào.",
+   "so_sanh": [
+    {
+     "ten": "Rõ ràng",
+     "y": [
+      "Go straight.",
+      "Take the first turning on the left.",
+      "It is opposite the park."
+     ]
+    },
+    {
+     "ten": "Khó theo",
+     "y": [
+      "It is over there.",
+      "You go and turn and go.",
+      "Thiếu: rẽ ở đâu, bên nào?"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Remember",
+   "loi": "Vậy là bạn có đủ câu để giúp một du khách. Hãy tập với bạn bên cạnh, rồi đổi vai. <en>Good luck!</en>",
+   "buoc": [
+    "next to, opposite, between ... and",
+    "Go straight. Take the ... turning.",
+    "Excuse me. Could you tell me the way to ...?"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Từ nào có nghĩa là \"đối diện\"?",
+   "dung": "opposite",
+   "sai": [
+    "next to",
+    "between",
+    "behind"
+   ],
+   "giai": "behind là phía sau."
+  },
+  {
+   "k": "mc",
+   "hoi": "Chọn từ đúng: The bank is ___ the café. (ngay bên cạnh)",
+   "dung": "next to",
+   "sai": [
+    "between",
+    "opposite of",
+    "next"
+   ],
+   "giai": "next to là ngay bên cạnh."
+  },
+  {
+   "k": "mc",
+   "hoi": "Câu nào nghĩa là \"Rẽ trái\"?",
+   "dung": "Turn left.",
+   "sai": [
+    "Turn right.",
+    "Go straight.",
+    "Go back."
+   ],
+   "giai": "left là bên trái."
+  },
+  {
+   "k": "mc",
+   "hoi": "Chọn từ đúng: The café is between the bank ___ the bakery.",
+   "dung": "and",
+   "sai": [
+    "with",
+    "to",
+    "or"
+   ],
+   "giai": "between ... and ..."
+  },
+  {
+   "k": "mc",
+   "hoi": "Từ chấm đỏ: Go straight. Take the first turning on the left. It is on your left. Đó là nơi nào?",
+   "dung": "park",
+   "sai": [
+    "library",
+    "school",
+    "bank"
+   ],
+   "giai": "Rẽ trái vào Green Street, bên trái là park."
+  },
+  {
+   "k": "mc",
+   "hoi": "Từ chấm đỏ, muốn tới bakery phải rẽ vào đường nào?",
+   "dung": "Green Street, bên phải",
+   "sai": [
+    "Lake Street, bên phải",
+    "Green Street, bên trái",
+    "Lake Street, bên trái"
+   ],
+   "giai": "Bakery ở Green Street, phía bên phải bản đồ."
+  },
+  {
+   "k": "mc",
+   "hoi": "Ai đó nói: Thank you very much. Bạn đáp lại thế nào?",
+   "dung": "You are welcome.",
+   "sai": [
+    "Excuse me.",
+    "Turn right.",
+    "I am lost."
+   ],
+   "giai": "Đây là lời đáp khi được cảm ơn."
+  },
+  {
+   "k": "mc",
+   "hoi": "Chọn câu chỉ đường đúng ngữ pháp.",
+   "dung": "Take the second turning on the right.",
+   "sai": [
+    "Take second turning on right.",
+    "Taking the second turning.",
+    "You second turning right."
+   ],
+   "giai": "Cần the trước second và trước right."
+  },
+  {
+   "k": "mc",
+   "hoi": "\"It is on your right\" cho biết điều gì?",
+   "dung": "Nơi cần tới ở bên phải bạn",
+   "sai": [
+    "Bạn đã đi đúng",
+    "Bạn phải rẽ phải hai lần",
+    "Nơi cần tới ở sau lưng"
+   ],
+   "giai": "on your right là ở bên phải."
+  },
+  {
+   "k": "mc",
+   "hoi": "Từ nào chỉ nơi mượn sách?",
+   "dung": "library",
+   "sai": [
+    "bakery",
+    "bank",
+    "museum"
+   ],
+   "giai": "library là thư viện."
+  },
+  {
+   "k": "ma",
+   "hoi": "Câu nào dùng để hỏi đường?",
+   "dung": [
+    "Could you tell me the way to the museum?",
+    "How do I get to the museum?"
+   ],
+   "sai": [
+    "The museum is big.",
+    "Turn left at the museum."
+   ],
+   "giai": "Hai câu đầu là câu hỏi đường."
+  },
+  {
+   "k": "ma",
+   "hoi": "Câu nào là câu chỉ dẫn bắt đầu bằng động từ?",
+   "dung": [
+    "Go straight.",
+    "Turn right."
+   ],
+   "sai": [
+    "It is opposite the park.",
+    "Excuse me."
+   ],
+   "giai": "Go và Turn là động từ."
+  },
+  {
+   "k": "ma",
+   "hoi": "Nơi nào nằm trên Lake Street?",
+   "dung": [
+    "museum",
+    "hospital"
+   ],
+   "sai": [
+    "library",
+    "bakery"
+   ],
+   "giai": "library và bakery ở Green Street."
+  },
+  {
+   "k": "ma",
+   "hoi": "Câu nào đúng với bản đồ?",
+   "dung": [
+    "The library is next to the school.",
+    "The park is opposite the library."
+   ],
+   "sai": [
+    "The bank is opposite the museum.",
+    "The school is between the park and the bank."
+   ],
+   "giai": "Kiểm tra từng câu trên bản đồ."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp hội thoại hỏi đường.",
+   "buoc": [
+    "Excuse me. Could you tell me the way to the bank?",
+    "Go straight. Take the first turning on the right.",
+    "So, the first turning on the right?",
+    "Yes, that is right.",
+    "Thank you!"
+   ],
+   "giai": "Hỏi, chỉ, nhắc lại, xác nhận, cảm ơn."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp chỉ dẫn tới bệnh viện từ chấm đỏ.",
+   "buoc": [
+    "Go straight.",
+    "Take the second turning on the right.",
+    "It is on your left."
+   ],
+   "giai": "Đi thẳng, rẽ, rồi mới nói bên nào."
+  },
+  {
+   "k": "dd",
+   "hoi": "Complete the sentence.",
+   "mau": "The café is {0} the bank {1} the bakery.",
+   "o": [
+    [
+     "between",
+     "next to",
+     "opposite"
+    ],
+    [
+     "and",
+     "to",
+     "with"
+    ]
+   ],
+   "giai": "between ... and ..."
+  },
+  {
+   "k": "dd",
+   "hoi": "Complete the directions to the library.",
+   "mau": "Take the {0} turning on the {1}.",
+   "o": [
+    [
+     "first",
+     "second",
+     "third"
+    ],
+    [
+     "left",
+     "right",
+     "straight"
+    ]
+   ],
+   "giai": "Thư viện ở Green Street, bên trái."
+  },
+  {
+   "k": "ds",
+   "hoi": "Khi chỉ đường, trái và phải tính theo hướng người đang đi.",
+   "dung": true,
+   "giai": "Vì người nghe đang di chuyển."
+  },
+  {
+   "k": "ds",
+   "hoi": "\"Opposite\" nghĩa là ngay bên cạnh.",
+   "dung": false,
+   "giai": "Opposite là đối diện."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/ban_do.png",
+   "mo_ta": "Bản đồ thị trấn: Main Street cắt Green Street và Lake Street, có tám địa điểm"
+  },
+  "the": [
+   {
+    "ten": "Vị trí",
+    "noi": "Nói vị trí của một nơi trên bản đồ"
+   },
+   {
+    "ten": "Hội thoại",
+    "noi": "Hỏi lịch sự và xác nhận lại"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Bản đồ thị trấn in A4 cho mỗi nhóm.",
+  "Khoảng trống an toàn trong lớp cho trò dẫn đường.",
+  "Loa để nghe video."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng thẻ câu có sẵn, chỉ thay tên địa điểm."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Chỉ đường từ một điểm xuất phát khác, không dùng thẻ câu."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Help a tourist",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Trường có khách nước ngoài tới thăm. Họ đứng ở cổng và muốn tới một nơi gần trường. Hãy giúp họ bằng tiếng Anh.",
+  "nhiem_vu": [
+   "Vẽ bản đồ đơn giản từ cổng trường, có ít nhất 4 nơi.",
+   "Viết hội thoại 6 đến 8 lượt lời.",
+   "Tập với một bạn, đổi vai.",
+   "Thu âm khoảng 1 phút. Không cần quay mặt."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Đường đi đúng",
+    "ma": [
+     "D1",
+     "K2"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Người nghe tới đúng nơi trên bản đồ."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Sai một chi tiết trái phải hoặc số ngã rẽ."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không theo được chỉ dẫn."
+     }
+    ]
+   },
+   {
+    "ten": "Ngôn ngữ",
+    "ma": [
+     "K1",
+     "K3"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Dùng đúng giới từ, câu chỉ dẫn và câu hỏi lịch sự."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Có một hai lỗi nhưng vẫn hiểu được."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Lỗi làm người nghe không hiểu."
+     }
+    ]
+   },
+   {
+    "ten": "Giao tiếp",
+    "ma": [
+     "D2",
+     "U1",
+     "U2"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Câu ngắn, rõ, có nhắc lại để xác nhận."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Rõ nhưng thiếu bước nhắc lại."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Đọc liền một mạch, không theo lượt lời."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Dùng tên nơi thật gần trường.",
+   "Nói chậm ở số thứ tự và trái phải."
+  ],
+  "tu_kiem": [
+   "Có Excuse me và Thank you.",
+   "Mỗi câu chỉ một việc.",
+   "Đã nhờ bạn đi thử trên bản đồ."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Hội thoại 6 lượt lời, một ngã rẽ."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Hai ngã rẽ, có nhắc lại chỉ dẫn."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "Người hỏi nghe nhầm, bạn sửa lại."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "My map",
+   "cau": [
+    "Vẽ bản đồ, ghi tên 4 nơi:"
+   ],
+   "dong": 8
+  },
+  {
+   "ten": "My dialogue",
+   "cau": [
+    "A:",
+    "B:",
+    "A:",
+    "B:"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Self-check",
+   "cau": [
+    "Bạn của tôi tới đúng nơi chưa?",
+    "Tôi đã sửa câu nào?"
+   ],
+   "dong": 2
+  }
+ ],
+ "so_tay": {
+  "ten": "From the school gate to the bookshop",
+  "gioi_thieu": "Cổng trường ở trên đường Oak Street. Ra khỏi cổng, bookshop ở ngã rẽ thứ nhất bên phải, đối diện một quán nước.",
+  "phan": [
+   {
+    "ten": "Vẽ đường",
+    "y": [
+     "Đánh dấu nơi bắt đầu và hướng đi"
+    ],
+    "ket_qua": "Bắt đầu ở cổng, nhìn thẳng theo Oak Street.",
+    "cua_ban": "Nơi bắt đầu của bạn ở đâu?"
+   },
+   {
+    "ten": "Viết ba câu",
+    "y": [
+     "Đi, rẽ, vị trí"
+    ],
+    "ket_qua": "Go straight. Take the first turning on the right. It is opposite the café.",
+    "cua_ban": "Viết ba câu của bạn."
+   },
+   {
+    "ten": "Thêm lời lịch sự",
+    "y": [
+     "Mở lời, cảm ơn"
+    ],
+    "ket_qua": "Excuse me. Could you tell me the way to the bookshop? ... Thank you!",
+    "cua_ban": "Bạn mở lời thế nào?"
+   },
+   {
+    "ten": "Thử với bạn",
+    "y": [
+     "Bạn nghe và đi bằng ngón tay"
+    ],
+    "ket_qua": "Bạn tôi tới nhầm vì tôi nói left. Tôi sửa thành right.",
+    "cua_ban": "Bạn của bạn có tới đúng nơi không?"
+   }
+  ]
+ }
+}

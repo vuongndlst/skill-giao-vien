@@ -1,0 +1,1874 @@
+{
+ "ma": "GDTC8",
+ "mon": "Giáo dục thể chất",
+ "lop": "8",
+ "ten": "Nhịp tim và cường độ vận động",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Chạy thế nào là vừa sức: chạy tới khi mệt lả hay có cách đo?",
+ "san_pham": "Cuối bài, bạn tự đo được nhịp tim và lập một buổi tập vừa sức cho mình.",
+ "muc_tieu": {
+  "K": [
+   "Nêu cách đo nhịp tim ở cổ tay trong 15 giây.",
+   "Nêu cách ước tính nhịp tim tối đa và vùng cường độ vừa.",
+   "Kể ba phần của một buổi tập và dấu hiệu cần dừng lại."
+  ],
+  "U": {
+   "generalization": "Nhịp tim phản ánh mức cơ thể đang gắng sức, nên theo dõi nhịp tim giúp mỗi người chọn mức vận động vừa sức và an toàn cho riêng mình.",
+   "khai_niem": [
+    {
+     "ten": "Phản hồi (Feedback)",
+     "cau_hoi": "Cơ thể báo cho ta biết điều gì qua nhịp tim và hơi thở?"
+    },
+    {
+     "ten": "Khác biệt cá nhân (Individual difference)",
+     "cau_hoi": "Vì sao cùng một bài chạy mà hai bạn có nhịp tim khác nhau?"
+    }
+   ]
+  },
+  "D": [
+   "Đo và ghi nhịp tim trước, trong và sau vận động.",
+   "Lập một buổi tập ba phần và điều chỉnh theo nhịp tim."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Giáo dục thể chất lớp 8",
+ "ds_lop": [
+  "8A1",
+  "8A2",
+  "8A3",
+  "8A4",
+  "8A5",
+  "8A6"
+ ],
+ "chang": [
+  {
+   "ten": "Đo và hiểu nhịp tim",
+   "phut": 25,
+   "y_chinh": "Đếm mạch trong 15 giây rồi nhân 4",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Tim đập nhanh lên bao nhiêu?",
+     "tieu_de": "Đo trước và sau 30 giây vận động",
+     "mo_ta": "Đo thử trước khi học, sai số một chút không sao.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Ngồi yên 1 phút, đo nhịp tim. Đi bộ tại chỗ nhanh 30 giây, đo lại ngay. Bạn nào không khỏe thì làm người bấm giờ.",
+     "buoc": [
+      "Tìm mạch ở cổ tay, thử đếm 15 giây.",
+      "Đo lúc nghỉ, ghi lại.",
+      "Vận động 30 giây, đo ngay, ghi lại."
+     ],
+     "phan_viec": "Một bạn bấm giờ, một bạn ghi, một bạn vận động.",
+     "ket_qua": "Hai số đo của mỗi người và một nhận xét.",
+     "goi_y": [
+      "Không thấy mạch thì đổi tay hoặc ấn nhẹ hơn.",
+      "Nhân 4 rồi mới so sánh."
+     ],
+     "mau_cau": [
+      "Nhịp tim của nhóm mình tăng từ khoảng ... lên ... . Chúng mình nhận thấy ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Điều cần xem",
+        "Thường gặp"
+       ],
+       "dong": [
+        [
+         "Lúc nghỉ",
+         "Thấp hơn"
+        ],
+        [
+         "Sau vận động",
+         "Cao hơn, mỗi người một mức"
+        ],
+        [
+         "Sau vài phút",
+         "Giảm dần"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Không so ai cao, ai thấp. Mỗi cơ thể khác nhau.",
+       "Số đo sức khỏe là chuyện riêng, bạn có thể không đọc to."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Chạy bao nhiêu là vừa sức?",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Nhịp tim và cường độ vận động",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tập theo nhịp tim của mình",
+   "phut": 30,
+   "y_chinh": "Khởi động, tập trong vùng vừa sức, thả lỏng",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Huấn luyện viên nhí",
+     "tieu_de": "Chỉnh buổi tập của một bạn",
+     "mo_ta": "Dùng số đo để đưa lời khuyên.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Mai 13 tuổi, muốn chạy ở mức vừa. Mai ghi nhật ký như bảng dưới và nói: tập xong mệt lả, hôm sau đau chân.",
+     "buoc": [
+      "Tính vùng cường độ vừa của Mai.",
+      "Tìm ba điều chưa hợp lý.",
+      "Viết lại buổi tập 20 phút cho Mai."
+     ],
+     "phan_viec": "Một bạn tính, một bạn tìm lỗi, một bạn viết lại.",
+     "ket_qua": "Ba lỗi và một buổi tập đủ ba phần.",
+     "goi_y": [
+      "Buổi tập thiếu phần nào?",
+      "178 so với vùng vừa thì sao?"
+     ],
+     "mau_cau": [
+      "Mai nên ... trong ... phút, rồi ..., cuối cùng ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Chưa hợp lý",
+        "Sửa lại"
+       ],
+       "dong": [
+        [
+         "Không khởi động",
+         "5 phút đi bộ nhanh, xoay khớp"
+        ],
+        [
+         "Nhịp tim 178 – 184, trên vùng vừa",
+         "Chạy chậm, giữ 132 – 157"
+        ],
+        [
+         "Ngồi ngay khi vừa chạy xong",
+         "5 phút đi chậm, giãn cơ"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Lời khuyên nên nhẹ nhàng, không chê bạn yếu."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Phút",
+       "Việc làm",
+       "Nhịp tim"
+      ],
+      "dong": [
+       [
+        "0",
+        "Bắt đầu chạy nhanh ngay",
+        "80"
+       ],
+       [
+        "3",
+        "Chạy nhanh",
+        "178"
+       ],
+       [
+        "8",
+        "Chạy nhanh",
+        "184"
+       ],
+       [
+        "10",
+        "Ngồi xuống nghỉ luôn",
+        "—"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Buổi tập của bạn",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn tự đo được nhịp tim và lập một buổi tập vừa sức cho mình.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Buổi tập 30 phút của tôi",
+     "mo_ta": "Lập và thử một buổi tập vừa sức.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Hỏi sức khỏe đầu giờ. Hướng dẫn tìm mạch ở cổ tay.",
+   "hs": "Đo lúc nghỉ và sau 30 giây vận động.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Làm mẫu phép tính vùng cường độ. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Tính vùng của mình, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Cho khởi động, chạy nhẹ theo nhịp tim từng bạn. Quan sát an toàn.",
+   "hs": "Chạy, đo, chỉnh tốc độ, ghi phiếu.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Cho thả lỏng. Giao bài lập buổi tập.",
+   "hs": "Giãn cơ, viết buổi tập ba phần.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Hỏi: vì sao không ai phải chạy bằng ai?",
+   "hs": "Sửa câu đầu bài, trả lời hỏi nhanh.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Nghe trái tim của mình",
+   "ten_ngan": "Đo nhịp tim",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Đo nhịp tim trong 15 giây",
+   "khoi_dong": "Đặt tay lên ngực, đứng lên ngồi xuống 10 lần. Điều gì thay đổi?",
+   "dinh_nghia": [
+    {
+     "ten": "Nhịp tim",
+     "html": "Số lần tim đập trong <b>một phút</b>."
+    },
+    {
+     "ten": "Cách đo 15 giây",
+     "html": "Đếm số nhịp trong 15 giây rồi <b>nhân 4</b>."
+    }
+   ],
+   "y": [
+    "Đặt hai ngón trỏ và giữa vào cổ tay, phía dưới ngón cái.",
+    "Không dùng ngón cái, vì ngón cái cũng có mạch đập.",
+    "Đo khi nghỉ và đo ngay khi vừa dừng vận động."
+   ],
+   "nhan_manh": "Nhịp tim = số nhịp trong 15 giây × 4",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ngửa cổ tay",
+     "Đặt hai ngón tay dưới gốc ngón cái",
+     "Đếm trong 15 giây",
+     "Nhân với 4"
+    ],
+    "mo_ta": "Ngửa cổ tay → Đặt hai ngón tay dưới gốc ngón cái → Đếm trong 15 giây → Nhân với 4"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: ba lần đo của Nam (số ví dụ)",
+    "de": "Nam đo lúc nghỉ, ngay sau khi chạy và sau 5 phút.",
+    "cot": [
+     "Thời điểm",
+     "Đếm trong 15 giây",
+     "Nhịp tim mỗi phút"
+    ],
+    "dong": [
+     [
+      "Lúc nghỉ",
+      "19",
+      "19 × 4 = 76"
+     ],
+     [
+      "Vừa chạy xong",
+      "37",
+      "37 × 4 = 148"
+     ],
+     [
+      "Sau 5 phút",
+      "25",
+      "25 × 4 = 100"
+     ]
+    ],
+    "ket_luan": "Nghỉ vài phút, nhịp tim giảm dần"
+   },
+   "loi_hay_gap": [
+    "Đo sau khi đã nghỉ vài phút rồi ghi là nhịp tim lúc chạy.",
+    "Đếm trong 15 giây nhưng quên nhân 4."
+   ],
+   "tom_tat": "Đếm mạch trong 15 giây rồi nhân 4",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Đếm được 30 nhịp trong 15 giây. Nhịp tim là bao nhiêu?",
+     "dung": "120 nhịp/phút",
+     "sai": [
+      "30 nhịp/phút",
+      "60 nhịp/phút",
+      "450 nhịp/phút"
+     ],
+     "giai": "30 × 4 = 120.",
+     "goi_y": "Một phút gồm mấy lần 15 giây?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Vì sao không dùng ngón cái để đo?",
+     "dung": "Ngón cái có mạch đập riêng",
+     "sai": [
+      "Ngón cái quá to",
+      "Ngón cái hay lạnh",
+      "Ngón cái không cử động được"
+     ],
+     "giai": "Dễ đếm nhầm mạch của chính ngón cái.",
+     "goi_y": "Thử chạm vào đầu ngón cái của bạn xem."
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Đo như thế đã đúng chưa?",
+     "huong_dan": "Xét từng cách đo.",
+     "nhom": [
+      "Đúng cách",
+      "Chưa đúng"
+     ],
+     "goi_y": "Nhớ lại: ngón nào, khi nào, bao lâu.",
+     "muc": [
+      {
+       "cau": "Dùng ngón trỏ và ngón giữa",
+       "nhom": "Đúng cách",
+       "vi_sao": "Hai ngón này cảm nhận mạch tốt."
+      },
+      {
+       "cau": "Dùng ngón cái để đếm",
+       "nhom": "Chưa đúng",
+       "vi_sao": "Ngón cái có mạch riêng, dễ đếm nhầm."
+      },
+      {
+       "cau": "Đếm 15 giây rồi nhân 4",
+       "nhom": "Đúng cách",
+       "vi_sao": "15 × 4 = 60 giây."
+      },
+      {
+       "cau": "Chạy xong, uống nước 5 phút rồi mới đo",
+       "nhom": "Chưa đúng",
+       "vi_sao": "Lúc này nhịp tim đã giảm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Vừa sức là bao nhiêu?",
+   "ten_ngan": "Cường độ",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Tính vùng nhịp tim cường độ vừa",
+   "khoi_dong": "Bạn đang chạy mà vẫn nói chuyện được, nhưng không hát nổi. Đó là nhẹ, vừa hay mạnh?",
+   "dinh_nghia": [
+    {
+     "ten": "Nhịp tim tối đa",
+     "html": "Ước tính bằng <b>220 trừ số tuổi</b>. Con số thật ở mỗi người có thể chênh lệch."
+    },
+    {
+     "ten": "Cường độ vừa",
+     "html": "Khoảng <b>64% đến 76%</b> nhịp tim tối đa."
+    }
+   ],
+   "y": [
+    "Tuổi 13: 220 − 13 = 207 nhịp/phút.",
+    "Vùng vừa: khoảng 132 đến 157 nhịp/phút.",
+    "Kiểm tra nhanh: nói được cả câu nhưng không hát được là vừa."
+   ],
+   "nhan_manh": "Vùng vừa ≈ 64% đến 76% của (220 − tuổi)",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/nhip_tim.png",
+    "mo_ta": "Nhịp tim trong một buổi tập 12 phút của một bạn 13 tuổi, số ví dụ"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: tính vùng cường độ cho bạn 13 tuổi",
+    "de": "Làm tròn tới hàng đơn vị.",
+    "cot": [
+     "Bước",
+     "Phép tính",
+     "Kết quả"
+    ],
+    "dong": [
+     [
+      "Nhịp tối đa ước tính",
+      "220 − 13",
+      "207"
+     ],
+     [
+      "Mức dưới",
+      "207 × 0,64",
+      "khoảng 132"
+     ],
+     [
+      "Mức trên",
+      "207 × 0,76",
+      "khoảng 157"
+     ]
+    ],
+    "ket_luan": "Đây là ước tính, hãy nghe thêm hơi thở"
+   },
+   "loi_hay_gap": [
+    "Nghĩ rằng nhịp tim càng cao thì tập càng tốt.",
+    "Bắt mọi bạn chạy cùng một tốc độ. Vừa sức của mỗi người khác nhau."
+   ],
+   "tom_tat": "Vừa sức: khoảng 64% đến 76% nhịp tối đa",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Nhịp tim tối đa ước tính của bạn 14 tuổi là bao nhiêu?",
+     "dung": "206",
+     "sai": [
+      "234",
+      "214",
+      "140"
+     ],
+     "giai": "220 − 14 = 206.",
+     "goi_y": "Lấy 220 trừ đi số tuổi."
+    },
+    {
+     "k": "mc",
+     "hoi": "Đang chạy, bạn nói được cả câu nhưng không hát được. Cường độ nào?",
+     "dung": "Vừa",
+     "sai": [
+      "Rất nhẹ",
+      "Mạnh",
+      "Đang nghỉ"
+     ],
+     "giai": "Đây là cách kiểm tra bằng lời nói.",
+     "goi_y": "Mạnh thì chỉ nói được vài từ."
+    }
+   ]
+  },
+  {
+   "ten": "Một buổi tập an toàn",
+   "ten_ngan": "Buổi tập",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Lập buổi tập ba phần, biết khi nào dừng",
+   "khoi_dong": "Chạy nhanh ngay khi vừa đứng dậy khỏi ghế, cơ thể sẽ thế nào?",
+   "dinh_nghia": [
+    {
+     "ten": "Khởi động",
+     "html": "Vận động nhẹ rồi <b>tăng dần</b>, giúp cơ và khớp sẵn sàng."
+    },
+    {
+     "ten": "Thả lỏng",
+     "html": "<b>Chậm dần</b> rồi giãn cơ, không ngồi xuống ngay."
+    }
+   ],
+   "y": [
+    "Khởi động 5 đến 10 phút.",
+    "Phần chính: giữ trong vùng cường độ đã chọn.",
+    "Dừng ngay và báo thầy cô khi đau ngực, chóng mặt, khó thở bất thường."
+   ],
+   "nhan_manh": "Khởi động → phần chính → thả lỏng",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_phan.png",
+    "mo_ta": "Ba phần của buổi tập: khởi động, phần chính, thả lỏng"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: điều chỉnh theo nhịp tim",
+    "de": "Bạn 13 tuổi, muốn tập cường độ vừa (132 – 157).",
+    "cot": [
+     "Nhịp tim đo được",
+     "Nằm ở đâu",
+     "Nên làm gì"
+    ],
+    "dong": [
+     [
+      "118",
+      "Dưới vùng vừa",
+      "Nhanh hơn một chút"
+     ],
+     [
+      "145",
+      "Trong vùng vừa",
+      "Giữ nguyên"
+     ],
+     [
+      "180",
+      "Trên vùng vừa",
+      "Chậm lại, đi bộ, đo lại"
+     ]
+    ],
+    "ket_luan": "Đo, so, rồi chỉnh"
+   },
+   "loi_hay_gap": [
+    "Bỏ thả lỏng vì đã hết giờ.",
+    "Cố chạy tiếp khi đau ngực hoặc chóng mặt. Phải dừng và báo người lớn."
+   ],
+   "tom_tat": "Khởi động, tập trong vùng vừa sức, thả lỏng",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Đang chạy thì thấy chóng mặt. Việc đầu tiên nên làm là gì?",
+     "dung": "Dừng lại và báo thầy cô",
+     "sai": [
+      "Chạy chậm thêm một vòng",
+      "Uống nước rồi chạy tiếp",
+      "Nằm một mình ở góc sân"
+     ],
+     "giai": "Chóng mặt là dấu hiệu phải dừng.",
+     "goi_y": "An toàn trước, thành tích sau."
+    },
+    {
+     "k": "mc",
+     "hoi": "Thứ tự nào đúng cho một buổi tập?",
+     "dung": "Khởi động, phần chính, thả lỏng",
+     "sai": [
+      "Phần chính, khởi động, thả lỏng",
+      "Thả lỏng, phần chính, khởi động",
+      "Khởi động, thả lỏng, phần chính"
+     ],
+     "giai": "Tăng dần rồi giảm dần.",
+     "goi_y": "Cơ thể cần được làm nóng trước."
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Tính nhịp tim mỗi phút (số ví dụ). Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Có thể thay bằng số đo của em. Số đo là chuyện riêng, em không bắt buộc phải cho bạn xem.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Thời điểm",
+     "Đếm 15 giây",
+     "Nhịp tim"
+    ],
+    "hang": [
+     [
+      "Lúc nghỉ (mẫu)",
+      "18",
+      "18 × 4 = 72"
+     ],
+     [
+      "Sau khởi động",
+      "27",
+      ""
+     ],
+     [
+      "Cuối phần chính",
+      "36",
+      ""
+     ],
+     [
+      "Sau thả lỏng",
+      "24",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Lúc nghỉ (mẫu)",
+      "18",
+      "18 × 4 = 72"
+     ],
+     [
+      "Sau khởi động",
+      "27",
+      "27 × 4 = 108"
+     ],
+     [
+      "Cuối phần chính",
+      "36",
+      "36 × 4 = 144"
+     ],
+     [
+      "Sau thả lỏng",
+      "24",
+      "24 × 4 = 96"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Tính vùng cường độ vừa cho một bạn 14 tuổi. Làm tròn tới hàng đơn vị.",
+   "ma": [
+    "K2",
+    "D1"
+   ],
+   "dong": 3,
+   "dap_an": "206; 206 × 0,64 ≈ 132; 206 × 0,76 ≈ 157. Vùng khoảng 132 đến 157.",
+   "goi_y": "Tính 220 − 14 trước."
+  },
+  {
+   "cau": "Cùng chạy một vòng sân, An 138 nhịp/phút, Bình 172 nhịp/phút, cả hai 13 tuổi. Mỗi bạn nên làm gì tiếp? Vì sao khác nhau?",
+   "ma": [
+    "U1",
+    "U2",
+    "D2"
+   ],
+   "dong": 4,
+   "dap_an": "An đang trong vùng vừa nên giữ tốc độ. Bình cao hơn vùng nên chậm lại, đo lại. Thể lực và cơ thể mỗi người khác nhau.",
+   "phan": "Phần B. Vận dụng"
+  },
+  {
+   "cau": "Theo dõi nhịp tim lúc nghỉ vào 5 buổi sáng. Vẽ biểu đồ và nhận xét.",
+   "ma": [
+    "D1",
+    "U1"
+   ],
+   "dong": 4,
+   "dap_an": "Nhịp tim lúc nghỉ có thể cao hơn khi thiếu ngủ, mệt hoặc ốm. Thấy bất thường kéo dài thì nói với người lớn.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Đo cùng một lúc mỗi ngày, trước khi ra khỏi giường.",
+    "Ghi thêm: ngủ mấy tiếng, có mệt không.",
+    "Tìm ngày khác thường và đoán lý do."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Đếm mạch 15 giây rồi nhân với mấy để có nhịp tim mỗi phút?",
+   "dung": "4",
+   "sai": [
+    "15",
+    "2",
+    "6"
+   ],
+   "giai": "15 × 4 = 60 giây."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Đo mạch ở cổ tay nên dùng ngón nào?",
+   "dung": "Ngón trỏ và ngón giữa",
+   "sai": [
+    "Chỉ ngón cái",
+    "Ngón cái và ngón út",
+    "Cả bàn tay nắm lại"
+   ],
+   "giai": "Ngón cái có mạch riêng."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Công thức ước tính nhịp tim tối đa là gì?",
+   "dung": "220 − tuổi",
+   "sai": [
+    "220 + tuổi",
+    "200 − cân nặng",
+    "100 × tuổi"
+   ],
+   "giai": "Đây là ước tính."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Ba phần của buổi tập theo thứ tự là gì?",
+   "dung": "Khởi động, phần chính, thả lỏng",
+   "sai": [
+    "Phần chính, thả lỏng, khởi động",
+    "Thả lỏng, khởi động, phần chính",
+    "Khởi động, nghỉ, về"
+   ],
+   "giai": "Tăng dần rồi giảm dần."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Dấu hiệu nào phải dừng tập ngay?",
+   "dung": "Đau ngực",
+   "sai": [
+    "Ra mồ hôi",
+    "Thấy nóng",
+    "Thở nhanh hơn lúc ngồi"
+   ],
+   "giai": "Đau ngực cần được người lớn kiểm tra."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K2",
+    "D1"
+   ],
+   "hoi": "Bạn 15 tuổi, nhịp tối đa ước tính là 205. Đo được 140. Đó là khoảng bao nhiêu phần trăm?",
+   "dung": "68%",
+   "sai": [
+    "50%",
+    "85%",
+    "95%"
+   ],
+   "giai": "140 : 205 ≈ 0,68."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Nhịp tim giảm chậm sau khi chạy rất mạnh. Cơ thể đang báo điều gì?",
+   "dung": "Vừa gắng sức nhiều, cần thêm thời gian hồi phục",
+   "sai": [
+    "Buổi tập quá nhẹ, cần chạy nhanh hơn",
+    "Cơ thể đã hồi phục hoàn toàn",
+    "Chắc chắn đã đo sai, bỏ số này đi"
+   ],
+   "giai": "Nhịp tim là tín hiệu của mức gắng sức."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2"
+   ],
+   "hoi": "Vì sao không nên bắt cả lớp giữ cùng tốc độ chạy?",
+   "dung": "Mức vừa sức của mỗi người khác nhau",
+   "sai": [
+    "Sân trường không đủ rộng cho cả lớp",
+    "Chạy như vậy mất nhiều thời gian",
+    "Giày của mỗi bạn khác nhau"
+   ],
+   "giai": "Nên theo vùng nhịp tim của từng người."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Nam đo sau khi nghỉ 6 phút và ghi là nhịp tim lúc chạy. Số ghi sẽ thế nào?",
+   "dung": "Thấp hơn lúc chạy",
+   "sai": [
+    "Cao hơn lúc chạy",
+    "Đúng bằng lúc chạy",
+    "Bằng 0"
+   ],
+   "giai": "Nhịp tim giảm khi nghỉ."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D2"
+   ],
+   "hoi": "Bạn 13 tuổi đo 120, muốn tập mức vừa (132 – 157). Nên làm gì?",
+   "dung": "Tăng tốc một chút rồi đo lại",
+   "sai": [
+    "Dừng hẳn",
+    "Chạy hết sức",
+    "Giữ nguyên tới cuối"
+   ],
+   "giai": "120 thấp hơn vùng vừa."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Đếm được 35 nhịp trong 15 giây. Nhịp tim là bao nhiêu nhịp/phút?",
+   "so": 140,
+   "giai": "35 × 4 = 140."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1",
+    "K2"
+   ],
+   "hoi": "Người 45 tuổi có nhịp tối đa ước tính là bao nhiêu?",
+   "so": 175,
+   "giai": "220 − 45 = 175."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2",
+    "U1"
+   ],
+   "hoi": "Trong giờ chạy, bạn cùng nhóm nói bị chóng mặt và khó thở. Cách xử lý nào đúng?",
+   "dung": "Cho bạn dừng, ở lại bên bạn và gọi thầy cô ngay",
+   "sai": [
+    "Động viên bạn chạy nốt vòng cuối",
+    "Để bạn tự về lớp một mình",
+    "Quay video lại rồi báo sau"
+   ],
+   "giai": "Không để bạn một mình, báo người lớn ngay."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Đường này kể chuyện gì?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/nhip_tim.png",
+    "mo_ta": "Nhịp tim trong một buổi tập 12 phút của một bạn 13 tuổi, số ví dụ"
+   },
+   "hoi": "Đặt tay lên ngực, đứng lên ngồi xuống 10 lần. Điều gì thay đổi?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Lúc nào tim đập nhanh nhất?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn bước đo nhịp tim",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ngửa cổ tay",
+     "Đặt hai ngón tay dưới gốc ngón cái",
+     "Đếm trong 15 giây",
+     "Nhân với 4"
+    ],
+    "mo_ta": "Ngửa cổ tay → Đặt hai ngón tay dưới gốc ngón cái → Đếm trong 15 giây → Nhân với 4"
+   },
+   "the": [
+    {
+     "ten": "Nhịp tim",
+     "noi": "Số lần tim đập trong một phút."
+    },
+    {
+     "ten": "Cách đo 15 giây",
+     "noi": "Đếm số nhịp trong 15 giây rồi nhân 4."
+    }
+   ],
+   "chot": "Đếm mạch trong 15 giây rồi nhân 4",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Đo sau khi đã nghỉ vài phút rồi ghi là nhịp tim lúc chạy."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Ba lần đo của Nam (số ví dụ)",
+   "cot": [
+    "Thời điểm",
+    "Đếm trong 15 giây",
+    "Nhịp tim mỗi phút"
+   ],
+   "dong": [
+    [
+     "Lúc nghỉ",
+     "19",
+     "19 × 4 = 76"
+    ],
+    [
+     "Vừa chạy xong",
+     "37",
+     "37 × 4 = 148"
+    ],
+    [
+     "Sau 5 phút",
+     "25",
+     "25 × 4 = 100"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Nghỉ vài phút, nhịp tim giảm dần",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Nam đo lúc nghỉ, ngay sau khi chạy và sau 5 phút."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Nhân với mấy?",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Nhịp tim kể lại buổi tập",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/nhip_tim.png",
+    "mo_ta": "Nhịp tim trong một buổi tập 12 phút của một bạn 13 tuổi, số ví dụ"
+   },
+   "the": [
+    {
+     "ten": "Nhịp tim tối đa",
+     "noi": "Ước tính bằng 220 trừ số tuổi. Con số thật ở mỗi người có thể chênh lệch."
+    },
+    {
+     "ten": "Cường độ vừa",
+     "noi": "Khoảng 64% đến 76% nhịp tim tối đa."
+    }
+   ],
+   "chot": "Vừa sức: khoảng 64% đến 76% nhịp tối đa",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nghĩ rằng nhịp tim càng cao thì tập càng tốt."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Tính vùng cường độ cho bạn 13 tuổi",
+   "cot": [
+    "Bước",
+    "Phép tính",
+    "Kết quả"
+   ],
+   "dong": [
+    [
+     "Nhịp tối đa ước tính",
+     "220 − 13",
+     "207"
+    ],
+    [
+     "Mức dưới",
+     "207 × 0,64",
+     "khoảng 132"
+    ],
+    [
+     "Mức trên",
+     "207 × 0,76",
+     "khoảng 157"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Đây là ước tính, hãy nghe thêm hơi thở",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Làm tròn tới hàng đơn vị."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Chạy bao nhiêu là vừa sức?",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Tính mức tối đa",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Ba phần, không bỏ phần nào",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_phan.png",
+    "mo_ta": "Ba phần của buổi tập: khởi động, phần chính, thả lỏng"
+   },
+   "the": [
+    {
+     "ten": "Khởi động",
+     "noi": "Vận động nhẹ rồi tăng dần, giúp cơ và khớp sẵn sàng."
+    },
+    {
+     "ten": "Thả lỏng",
+     "noi": "Chậm dần rồi giãn cơ, không ngồi xuống ngay."
+    }
+   ],
+   "chot": "Khởi động, tập trong vùng vừa sức, thả lỏng",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Bỏ thả lỏng vì đã hết giờ."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Điều chỉnh theo nhịp tim",
+   "cot": [
+    "Nhịp tim đo được",
+    "Nằm ở đâu",
+    "Nên làm gì"
+   ],
+   "dong": [
+    [
+     "118",
+     "Dưới vùng vừa",
+     "Nhanh hơn một chút"
+    ],
+    [
+     "145",
+     "Trong vùng vừa",
+     "Giữ nguyên"
+    ],
+    [
+     "180",
+     "Trên vùng vừa",
+     "Chậm lại, đi bộ, đo lại"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Đo, so, rồi chỉnh",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Bạn 13 tuổi, muốn tập cường độ vừa (132 – 157)."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Hai cách tập chạy",
+   "hai": [
+    {
+     "ten": "Vừa sức",
+     "noi": [
+      "• Khởi động 5 phút",
+      "• Giữ nhịp tim trong vùng",
+      "• Đi chậm, giãn cơ khi xong"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Quá sức",
+     "noi": [
+      "• Chạy nhanh ngay",
+      "• Cố theo bạn khỏe nhất",
+      "• Ngồi xuống ngay khi xong"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Tập theo cơ thể mình, không theo người khác",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Ba phần của buổi tập",
+   "cau": 4
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người tập",
+     "noi": "Vận động, tự nói cảm giác."
+    },
+    {
+     "ten": "Bạn 2: Người bấm giờ",
+     "noi": "Hô bắt đầu, dừng sau 15 giây."
+    },
+    {
+     "ten": "Bạn 3: Người ghi",
+     "noi": "Nhân 4, ghi bảng, để ý an toàn."
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Buổi tập 30 phút của tôi",
+   "buoc": [
+    {
+     "ten": "Tính vùng cường độ vừa của bạn."
+    },
+    {
+     "ten": "Viết buổi tập đủ ba phần, ghi số phút từng phần."
+    },
+    {
+     "ten": "Tập thử, đo nhịp tim 3 lần: trước, cuối phần chính, sau thả lỏng."
+    },
+    {
+     "ten": "Nhận xét và ghi một điều sẽ chỉnh lần sau."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Bạn có 30 phút vào cuối tuần. Hãy lập một buổi tập hợp với sức của mình, có thể rủ người nhà cùng tập."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Đếm mạch trong 15 giây rồi nhân 4",
+    "Vừa sức: khoảng 64% đến 76% nhịp tối đa",
+    "Khởi động, tập trong vùng vừa sức, thả lỏng"
+   ],
+   "chot": "Nghe cơ thể, tập vừa sức",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Chạy bao nhiêu là vừa sức?",
+   "loi": "Có bạn chạy tới khi mệt lả và nghĩ như vậy mới tốt. Có bạn đi vài bước đã nghỉ. Thật ra, cơ thể có một chiếc đồng hồ đo rất hay. Đó là nhịp tim.",
+   "y": [
+    "Giáo dục thể chất 8"
+   ]
+  },
+  {
+   "tieu_de": "Đo trong 15 giây",
+   "loi": "Ngửa cổ tay lên. Đặt ngón trỏ và ngón giữa ngay dưới gốc ngón cái. Tìm được mạch thì đếm trong mười lăm giây, rồi nhân bốn. Đừng dùng ngón cái, vì nó có mạch riêng.",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ngửa cổ tay",
+     "Đặt hai ngón tay dưới gốc ngón cái",
+     "Đếm trong 15 giây",
+     "Nhân với 4"
+    ],
+    "mo_ta": "Ngửa cổ tay → Đặt hai ngón tay dưới gốc ngón cái → Đếm trong 15 giây → Nhân với 4"
+   }
+  },
+  {
+   "tieu_de": "Ba lần đo của Nam",
+   "loi": "Lúc nghỉ, tim Nam đập bảy mươi sáu nhịp một phút. Vừa chạy xong, lên một trăm bốn mươi tám. Nghỉ năm phút, còn một trăm. Vì vậy phải đo ngay khi vừa dừng.",
+   "bang": {
+    "cot": [
+     "Thời điểm",
+     "Đếm trong 15 giây",
+     "Nhịp tim mỗi phút"
+    ],
+    "dong": [
+     [
+      "Lúc nghỉ",
+      "19",
+      "19 × 4 = 76"
+     ],
+     [
+      "Vừa chạy xong",
+      "37",
+      "37 × 4 = 148"
+     ],
+     [
+      "Sau 5 phút",
+      "25",
+      "25 × 4 = 100"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Thế nào là vừa?",
+   "loi": "Lấy hai trăm hai mươi trừ số tuổi, ta có nhịp tim tối đa ước tính. Bạn mười ba tuổi là hai trăm lẻ bảy. Mức vừa là khoảng sáu mươi bốn đến bảy mươi sáu phần trăm của số đó.",
+   "bang": {
+    "cot": [
+     "Bước",
+     "Phép tính",
+     "Kết quả"
+    ],
+    "dong": [
+     [
+      "Nhịp tối đa ước tính",
+      "220 − 13",
+      "207"
+     ],
+     [
+      "Mức dưới",
+      "207 × 0,64",
+      "khoảng 132"
+     ],
+     [
+      "Mức trên",
+      "207 × 0,76",
+      "khoảng 157"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Vùng vừa sức ở tuổi 13",
+   "loi": "Vậy vùng vừa sức của bạn mười ba tuổi là khoảng một trăm ba mươi hai đến một trăm năm mươi bảy. Đây là ước tính. Một cách kiểm tra khác: bạn vẫn nói được cả câu, nhưng không hát được.",
+   "cong_thuc": "132 – 157 nhịp/phút"
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Thử nhé. Một bạn mười ba tuổi, đang muốn tập mức vừa. Bạn ấy đếm được bốn mươi bốn nhịp trong mười lăm giây. Nên chạy nhanh hơn, hay chậm lại? Tạm dừng để tính.",
+   "thu": "13 tuổi, đếm 15 giây được 44 nhịp. Nên chạy nhanh hơn hay chậm lại?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Đo, so, rồi chỉnh",
+   "loi": "Bốn mươi bốn nhân bốn là một trăm bảy mươi sáu, cao hơn vùng vừa. Bạn ấy nên chậm lại, đi bộ một chút, rồi đo lại.",
+   "bang": {
+    "cot": [
+     "Nhịp tim đo được",
+     "Nằm ở đâu",
+     "Nên làm gì"
+    ],
+    "dong": [
+     [
+      "118",
+      "Dưới vùng vừa",
+      "Nhanh hơn một chút"
+     ],
+     [
+      "145",
+      "Trong vùng vừa",
+      "Giữ nguyên"
+     ],
+     [
+      "180",
+      "Trên vùng vừa",
+      "Chậm lại, đi bộ, đo lại"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Đủ ba phần",
+   "loi": "Một buổi tập có ba phần. Khởi động để cơ thể quen dần. Phần chính giữ trong vùng vừa sức. Cuối cùng là thả lỏng, đi chậm và giãn cơ. Đừng ngồi xuống ngay.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_phan.png",
+    "mo_ta": "Ba phần của buổi tập: khởi động, phần chính, thả lỏng"
+   }
+  },
+  {
+   "tieu_de": "Tập cho mình",
+   "loi": "Đừng cố chạy theo bạn khỏe nhất. Nếu đau ngực, chóng mặt, hoặc khó thở bất thường, hãy dừng lại và báo thầy cô ngay.",
+   "so_sanh": [
+    {
+     "ten": "Vừa sức",
+     "y": [
+      "Khởi động 5 phút",
+      "Giữ nhịp tim trong vùng",
+      "Đi chậm, giãn cơ khi xong"
+     ]
+    },
+    {
+     "ten": "Quá sức",
+     "y": [
+      "Chạy nhanh ngay",
+      "Cố theo bạn khỏe nhất",
+      "Ngồi xuống ngay khi xong"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Trái tim của mỗi người có nhịp riêng. Hãy nghe nó, và tập đều mỗi ngày một chút.",
+   "buoc": [
+    "Đếm 15 giây, nhân 4",
+    "Vừa sức: 64% đến 76% nhịp tối đa",
+    "Khởi động, tập, thả lỏng"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Nhịp tim là gì?",
+   "dung": "Số lần tim đập trong một phút",
+   "sai": [
+    "Số lần thở trong một phút",
+    "Số bước chạy trong một phút",
+    "Lượng máu trong cơ thể"
+   ],
+   "giai": "Đơn vị là nhịp/phút."
+  },
+  {
+   "k": "mc",
+   "hoi": "Đếm được 22 nhịp trong 15 giây. Nhịp tim là bao nhiêu?",
+   "dung": "88",
+   "sai": [
+    "44",
+    "22",
+    "66"
+   ],
+   "giai": "22 × 4 = 88."
+  },
+  {
+   "k": "mc",
+   "hoi": "Nên đo nhịp tim vận động vào lúc nào?",
+   "dung": "Ngay khi vừa dừng",
+   "sai": [
+    "Sau 10 phút nghỉ",
+    "Trước khi khởi động",
+    "Sáng hôm sau"
+   ],
+   "giai": "Để lâu thì nhịp tim đã giảm."
+  },
+  {
+   "k": "mc",
+   "hoi": "Nhịp tối đa ước tính của người 20 tuổi là bao nhiêu?",
+   "dung": "200",
+   "sai": [
+    "240",
+    "220",
+    "180"
+   ],
+   "giai": "220 − 20 = 200."
+  },
+  {
+   "k": "mc",
+   "hoi": "Nhịp tối đa ước tính là 200. Mức 64% là bao nhiêu?",
+   "dung": "128",
+   "sai": [
+    "64",
+    "136",
+    "152"
+   ],
+   "giai": "200 × 0,64 = 128."
+  },
+  {
+   "k": "mc",
+   "hoi": "Chỉ nói được vài từ vì thở gấp. Cường độ đang ở mức nào?",
+   "dung": "Mạnh",
+   "sai": [
+    "Nhẹ",
+    "Vừa",
+    "Đang nghỉ"
+   ],
+   "giai": "Mức vừa vẫn nói được cả câu."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vì sao cần khởi động?",
+   "dung": "Giúp cơ, khớp và tim quen dần",
+   "sai": [
+    "Để tốn thời gian",
+    "Để ra mồ hôi trước",
+    "Để khỏi phải tập"
+   ],
+   "giai": "Tăng dần thì ít chấn thương hơn."
+  },
+  {
+   "k": "mc",
+   "hoi": "Sau khi chạy xong, việc nào nên làm?",
+   "dung": "Đi bộ chậm rồi giãn cơ",
+   "sai": [
+    "Ngồi xuống ngay",
+    "Chạy nhanh hơn",
+    "Nhịn thở"
+   ],
+   "giai": "Thả lỏng giúp nhịp tim giảm dần."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bạn 13 tuổi đo được 170 khi muốn tập mức vừa. Nên làm gì?",
+   "dung": "Chậm lại",
+   "sai": [
+    "Nhanh hơn",
+    "Giữ nguyên",
+    "Nhảy thêm"
+   ],
+   "giai": "170 cao hơn vùng 132 – 157."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hai bạn chạy cùng tốc độ, một bạn 140, một bạn 165. Kết luận nào hợp lý?",
+   "dung": "Mức gắng sức của hai bạn khác nhau",
+   "sai": [
+    "Bạn 165 đo sai chắc chắn",
+    "Bạn 140 lười hơn",
+    "Hai bạn cùng tuổi thì phải bằng nhau"
+   ],
+   "giai": "Thể lực và cơ thể mỗi người khác nhau."
+  },
+  {
+   "k": "ma",
+   "hoi": "Dấu hiệu nào cần dừng tập ngay?",
+   "dung": [
+    "Đau ngực",
+    "Chóng mặt"
+   ],
+   "sai": [
+    "Ra mồ hôi",
+    "Mặt hơi đỏ"
+   ],
+   "giai": "Hai dấu hiệu đầu cần báo người lớn ngay."
+  },
+  {
+   "k": "ma",
+   "hoi": "Việc nào đúng khi đo nhịp tim?",
+   "dung": [
+    "Dùng ngón trỏ và ngón giữa",
+    "Đếm trong 15 giây rồi nhân 4"
+   ],
+   "sai": [
+    "Dùng ngón cái",
+    "Vừa đo vừa nói chuyện"
+   ],
+   "giai": "Tập trung đếm thì kết quả mới đúng."
+  },
+  {
+   "k": "ma",
+   "hoi": "Cách nào cho biết bạn đang ở mức vừa?",
+   "dung": [
+    "Nhịp tim trong vùng 64% đến 76%",
+    "Nói được cả câu nhưng không hát được"
+   ],
+   "sai": [
+    "Mệt tới mức phải nằm xuống",
+    "Nhịp tim như lúc ngồi nghỉ"
+   ],
+   "giai": "Dùng cả số đo và cảm nhận."
+  },
+  {
+   "k": "ma",
+   "hoi": "Yếu tố nào làm nhịp tim tăng?",
+   "dung": [
+    "Chạy nhanh hơn",
+    "Hồi hộp"
+   ],
+   "sai": [
+    "Ngồi nghỉ",
+    "Thở chậm và sâu"
+   ],
+   "giai": "Vận động và cảm xúc đều ảnh hưởng."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước đo nhịp tim.",
+   "buoc": [
+    "Ngửa cổ tay",
+    "Đặt hai ngón tay tìm mạch",
+    "Đếm trong 15 giây",
+    "Nhân với 4"
+   ],
+   "giai": "Tìm được mạch rồi mới đếm."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp một buổi tập.",
+   "buoc": [
+    "Đi bộ nhanh",
+    "Xoay khớp",
+    "Chạy ở mức vừa",
+    "Đi bộ chậm dần",
+    "Giãn cơ"
+   ],
+   "giai": "Tăng dần rồi giảm dần."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Nhịp tối đa ước tính bằng {0} trừ {1}.",
+   "o": [
+    [
+     "220",
+     "200",
+     "120"
+    ],
+    [
+     "số tuổi",
+     "cân nặng",
+     "chiều cao"
+    ]
+   ],
+   "giai": "Đây chỉ là ước tính."
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành câu.",
+   "mau": "Nhịp tim cao hơn vùng vừa thì {0}, thấp hơn thì {1}.",
+   "o": [
+    [
+     "chậm lại",
+     "nhanh hơn",
+     "dừng hẳn"
+    ],
+    [
+     "nhanh hơn",
+     "chậm lại",
+     "nằm nghỉ"
+    ]
+   ],
+   "giai": "Đo, so, rồi chỉnh."
+  },
+  {
+   "k": "ds",
+   "hoi": "Nhịp tim càng cao thì buổi tập càng tốt.",
+   "dung": false,
+   "giai": "Quá sức có thể gây nguy hiểm."
+  },
+  {
+   "k": "ds",
+   "hoi": "Hai người cùng tuổi có thể có nhịp tim khác nhau khi chạy cùng tốc độ.",
+   "dung": true,
+   "giai": "Thể lực mỗi người khác nhau."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/nhip_tim.png",
+   "mo_ta": "Nhịp tim trong một buổi tập 12 phút của một bạn 13 tuổi, số ví dụ"
+  },
+  "the": [
+   {
+    "ten": "Đo nhịp tim",
+    "noi": "Đo nhịp tim trong 15 giây"
+   },
+   {
+    "ten": "Buổi tập",
+    "noi": "Lập buổi tập ba phần, biết khi nào dừng"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Đồng hồ bấm giây cho mỗi nhóm, nước uống, sân có bóng mát.",
+  "Hỏi trước danh sách học sinh có bệnh tim, hen suyễn hoặc mới ốm dậy. Các em này làm theo hướng dẫn của y tế trường.",
+  "Không đọc to số đo của học sinh trước lớp."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Đi bộ nhanh thay cho chạy. Dùng bảng tính sẵn vùng nhịp tim."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Ghi nhịp tim trong một tuần và nhận xét xu hướng."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Buổi tập 30 phút của tôi",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Bạn có 30 phút vào cuối tuần. Hãy lập một buổi tập hợp với sức của mình, có thể rủ người nhà cùng tập.",
+  "nhiem_vu": [
+   "Tính vùng cường độ vừa của bạn.",
+   "Viết buổi tập đủ ba phần, ghi số phút từng phần.",
+   "Tập thử, đo nhịp tim 3 lần: trước, cuối phần chính, sau thả lỏng.",
+   "Nhận xét và ghi một điều sẽ chỉnh lần sau."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Kế hoạch an toàn",
+    "ma": [
+     "K3",
+     "D2"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Đủ ba phần, có số phút, có dấu hiệu cần dừng."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Đủ ba phần nhưng thiếu số phút hoặc dấu hiệu dừng."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Thiếu khởi động hoặc thả lỏng."
+     }
+    ]
+   },
+   {
+    "ten": "Đo và tính",
+    "ma": [
+     "K1",
+     "K2",
+     "D1"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Đủ 3 lần đo, tính đúng vùng cường độ."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Thiếu một lần đo hoặc sai một phép tính."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không có số đo."
+     }
+    ]
+   },
+   {
+    "ten": "Nhận xét",
+    "ma": [
+     "U1",
+     "U2"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Dựa vào số đo và cảm nhận để nêu điều sẽ chỉnh."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Có nhận xét nhưng chưa dựa vào số đo."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Chỉ ghi mệt hoặc vui."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Đi bộ nhanh, đạp xe, nhảy dây đều được.",
+   "Không khỏe thì chỉ lập kế hoạch, dùng số ví dụ."
+  ],
+  "tu_kiem": [
+   "Có khởi động và thả lỏng.",
+   "Đo ngay khi vừa dừng phần chính.",
+   "Có người lớn biết bạn đang tập."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Đi bộ nhanh, đo 2 lần."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Đo 3 lần, có chỉnh tốc độ giữa buổi."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "Lập kế hoạch 3 buổi trong tuần, mức tăng nhẹ."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Vùng của tôi",
+   "cau": [
+    "Tuổi, nhịp tối đa ước tính:",
+    "Vùng cường độ vừa:"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Buổi tập",
+   "cau": [
+    "Khởi động (phút, việc làm):",
+    "Phần chính:",
+    "Thả lỏng:",
+    "Dấu hiệu tôi sẽ dừng lại:"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Số đo và nhận xét",
+   "cau": [
+    "Ba lần đo (có thể dùng số ví dụ):",
+    "Lần sau tôi sẽ chỉnh:"
+   ],
+   "dong": 3
+  }
+ ],
+ "so_tay": {
+  "ten": "Buổi đi bộ nhanh của Hà, 13 tuổi",
+  "gioi_thieu": "Hà lâu không tập nên chọn đi bộ nhanh. Ta xem Hà làm từng bước (số ví dụ).",
+  "phan": [
+   {
+    "ten": "Tính vùng",
+    "y": [
+     "220 − 13 = 207"
+    ],
+    "ket_qua": "Vùng vừa khoảng 132 đến 157.",
+    "cua_ban": "Vùng của bạn là bao nhiêu?"
+   },
+   {
+    "ten": "Lập ba phần",
+    "y": [
+     "Đi chậm và xoay khớp 7 phút",
+     "Đi nhanh 16 phút",
+     "Đi chậm và giãn cơ 7 phút"
+    ],
+    "ket_qua": "Tổng 30 phút.",
+    "cua_ban": "Phần chính của bạn là gì?"
+   },
+   {
+    "ten": "Đo và chỉnh",
+    "y": [
+     "Phút 12 đo được 31 nhịp trong 15 giây"
+    ],
+    "ket_qua": "31 × 4 = 124, thấp hơn vùng. Hà bước nhanh hơn, lần sau đo 136.",
+    "cua_ban": "Bạn sẽ đo vào phút thứ mấy?"
+   },
+   {
+    "ten": "Nhận xét",
+    "y": [
+     "So số đo với cảm nhận"
+    ],
+    "ket_qua": "Hà nói được cả câu, hơi thở nhanh, đúng mức vừa. Lần sau Hà thêm một đoạn dốc nhẹ.",
+    "cua_ban": "Lần sau bạn chỉnh điều gì?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1860 @@
+{
+ "ma": "SU6",
+ "mon": "Lịch sử",
+ "lop": "6",
+ "ten": "Chiến thắng Bạch Đằng năm 938",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Thuyền ít và nhỏ hơn, vì sao Ngô Quyền vẫn thắng quân Nam Hán?",
+ "san_pham": "Cuối bài, bạn giải thích được kế đánh của Ngô Quyền và vì sao chiến thắng này được xem là bước ngoặt.",
+ "muc_tieu": {
+  "K": [
+   "Kể được bối cảnh dẫn tới trận Bạch Đằng năm 938.",
+   "Trình bày diễn biến chính của trận đánh theo mực nước triều.",
+   "Nêu được kết quả và ý nghĩa của chiến thắng."
+  ],
+  "U": {
+   "generalization": "Khi người chỉ huy hiểu rõ địa hình, thời điểm và đối phương, một lực lượng yếu hơn vẫn có thể tạo ra bước ngoặt lịch sử.",
+   "khai_niem": [
+    {
+     "ten": "Nguyên nhân (Causation)",
+     "cau_hoi": "Yếu tố nào quyết định chiến thắng: cọc, nước triều hay cách nhử địch?"
+    },
+    {
+     "ten": "Bước ngoặt (Turning point)",
+     "cau_hoi": "Điều gì sau năm 938 khác hẳn trước đó?"
+    }
+   ]
+  },
+  "D": [
+   "Giải thích kế đánh của Ngô Quyền bằng sơ đồ hai mực nước.",
+   "Viết một nhận định lịch sử có dẫn chứng."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Lịch sử lớp 6",
+ "ds_lop": [
+  "6A1",
+  "6A2",
+  "6A3",
+  "6A4",
+  "6A5",
+  "6A6"
+ ],
+ "chang": [
+  {
+   "ten": "Bối cảnh và trận đánh",
+   "phut": 25,
+   "y_chinh": "Kiều Công Tiễn cầu cứu, quân Nam Hán kéo sang",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Bạn là quân sư",
+     "tieu_de": "Đánh thế nào khi yếu hơn?",
+     "mo_ta": "Nghĩ kế trước khi học, chưa cần đúng.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Quân địch có nhiều thuyền lớn, sắp vào cửa sông. Bạn có thuyền nhỏ, có gỗ, có người quen con nước. Nước sông mỗi ngày lên và rút.",
+     "buoc": [
+      "Kể điểm mạnh, điểm yếu của mỗi bên.",
+      "Chọn một điều kiện tự nhiên để dùng.",
+      "Viết kế đánh trong hai câu."
+     ],
+     "phan_viec": "Một bạn đóng vai quân địch, tìm lỗ hổng của kế.",
+     "ket_qua": "Một kế đánh có dùng địa hình hoặc con nước.",
+     "goi_y": [
+      "Thuyền lớn sợ điều gì khi nước cạn?",
+      "Làm sao để địch không biết bẫy?"
+     ],
+     "mau_cau": [
+      "Địch mạnh ở ... nhưng yếu ở ... . Nhóm mình dùng ... để ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Bên",
+        "Mạnh",
+        "Yếu"
+       ],
+       "dong": [
+        [
+         "Nam Hán",
+         "Thuyền lớn, quân đông",
+         "Không quen sông, khó xoay trở khi nước cạn"
+        ],
+        [
+         "Ngô Quyền",
+         "Hiểu con nước, được chuẩn bị trước",
+         "Thuyền nhỏ"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Không có một đáp án duy nhất. Kế tốt phải dùng điểm yếu của đối phương."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Con nước Bạch Đằng",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Chiến thắng Bạch Đằng năm 938",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Vì sao thắng?",
+   "phut": 30,
+   "y_chinh": "Chiến thắng chấm dứt Bắc thuộc, mở thời độc lập",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Yếu tố nào quyết định?",
+     "tieu_de": "Tranh luận có dẫn chứng",
+     "mo_ta": "Mỗi bạn bảo vệ một yếu tố, rồi cùng kết luận.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Ba yếu tố thường được nhắc: bãi cọc, nước triều, kế nhử địch. Yếu tố nào quyết định nhất?",
+     "buoc": [
+      "Mỗi bạn nhận một yếu tố, nói nếu thiếu thì sao.",
+      "Hai bạn kia hỏi lại một câu.",
+      "Viết nhận định chung có dẫn chứng."
+     ],
+     "phan_viec": "Mỗi bạn bảo vệ một yếu tố.",
+     "ket_qua": "Bảng đủ ba dòng và một nhận định.",
+     "goi_y": [
+      "Có cọc mà nước không rút thì sao?",
+      "Địch không vào sâu thì cọc có tác dụng không?"
+     ],
+     "mau_cau": [
+      "Nhóm mình cho rằng ... vì nếu thiếu ... thì ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Yếu tố",
+        "Nếu thiếu thì sao?"
+       ],
+       "dong": [
+        [
+         "Bãi cọc",
+         "Thuyền địch chạy thoát ra biển"
+        ],
+        [
+         "Nước triều",
+         "Cọc bị thấy từ đầu, hoặc không cản được thuyền"
+        ],
+        [
+         "Kế nhử địch",
+         "Địch không vượt qua bãi cọc"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Nhiều nhận định đều được, miễn có dẫn chứng. Điểm chung: ba yếu tố phải khớp nhau về thời gian."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Yếu tố",
+       "Nếu thiếu thì sao?"
+      ],
+      "dong": [
+       [
+        "Bãi cọc",
+        "?"
+       ],
+       [
+        "Nước triều",
+        "?"
+       ],
+       [
+        "Kế nhử địch",
+        "?"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Viết như người làm sử",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn giải thích được kế đánh của Ngô Quyền và vì sao chiến thắng này được xem là bước ngoặt.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Nhận định về chiến thắng Bạch Đằng",
+     "mo_ta": "Viết một đoạn có nhận định, dẫn chứng và giải thích.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Chiếu hình hai mực nước, chưa nói tên trận. Hỏi: bạn sẽ đánh thế nào?",
+   "hs": "Nghĩ kế theo nhóm 3, đăng lên Canvas.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Kể bối cảnh bằng dòng thời gian. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Xếp mốc thời gian, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Làm mẫu một dòng của phiếu. Tổ chức tranh luận.",
+   "hs": "Vẽ sơ đồ, tranh luận có dẫn chứng.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Giao bài nhận định. Đọc to một ví dụ về Hai Bà Trưng.",
+   "hs": "Viết nhận định, dẫn chứng, giải thích.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Mời hai bạn đọc nhận định khác nhau.",
+   "hs": "Sửa câu đầu bài, trả lời hỏi nhanh.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Trước trận đánh",
+   "ten_ngan": "Bối cảnh",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Kể đúng thứ tự các sự kiện",
+   "khoi_dong": "Vì sao quân Nam Hán lại kéo sang nước ta năm 938?",
+   "dinh_nghia": [
+    {
+     "ten": "Nam Hán",
+     "html": "Một nước ở vùng <b>phía nam Trung Quốc</b> thời đó, muốn chiếm lại nước ta."
+    },
+    {
+     "ten": "Ngô Quyền",
+     "html": "Người Đường Lâm, tướng và là <b>con rể của Dương Đình Nghệ</b>."
+    }
+   ],
+   "y": [
+    "Năm 931, Dương Đình Nghệ đánh đuổi quân Nam Hán.",
+    "Năm 937, Kiều Công Tiễn giết Dương Đình Nghệ để đoạt chức, rồi cầu cứu Nam Hán.",
+    "Năm 938, Ngô Quyền kéo quân ra Bắc trị tội Kiều Công Tiễn, chuẩn bị chống giặc."
+   ],
+   "nhan_manh": "931 → 937 → 938 → 939",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/dong_thoi_gian.png",
+    "mo_ta": "Dòng thời gian bốn mốc 931, 937, 938, 939"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: ai làm gì, vì sao",
+    "de": "Đọc mỗi dòng và tìm quan hệ nguyên nhân.",
+    "cot": [
+     "Năm",
+     "Ai",
+     "Làm gì",
+     "Dẫn tới"
+    ],
+    "dong": [
+     [
+      "931",
+      "Dương Đình Nghệ",
+      "Đánh đuổi quân Nam Hán",
+      "Giành lại quyền tự chủ"
+     ],
+     [
+      "937",
+      "Kiều Công Tiễn",
+      "Giết chủ tướng, cầu cứu Nam Hán",
+      "Nam Hán có cớ đem quân sang"
+     ],
+     [
+      "938",
+      "Ngô Quyền",
+      "Diệt Kiều Công Tiễn, đón đánh giặc",
+      "Trận Bạch Đằng"
+     ]
+    ],
+    "ket_luan": "Việc cầu cứu mở đường cho quân Nam Hán"
+   },
+   "loi_hay_gap": [
+    "Nhầm Ngô Quyền là con trai Dương Đình Nghệ. Ông là con rể.",
+    "Nhầm trận năm 938 với trận Bạch Đằng năm 1288 của Trần Hưng Đạo chống quân Nguyên."
+   ],
+   "tom_tat": "Kiều Công Tiễn cầu cứu, quân Nam Hán kéo sang",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Ai cầu cứu quân Nam Hán?",
+     "dung": "Kiều Công Tiễn",
+     "sai": [
+      "Dương Đình Nghệ",
+      "Ngô Quyền",
+      "Khúc Thừa Dụ"
+     ],
+     "giai": "Kiều Công Tiễn sợ bị Ngô Quyền trị tội.",
+     "goi_y": "Người này vừa giết chủ tướng của mình."
+    },
+    {
+     "k": "mc",
+     "hoi": "Ngô Quyền có quan hệ thế nào với Dương Đình Nghệ?",
+     "dung": "Con rể",
+     "sai": [
+      "Con trai",
+      "Em trai",
+      "Cháu nội"
+     ],
+     "giai": "Ông vừa là tướng, vừa là con rể.",
+     "goi_y": "Không phải quan hệ ruột thịt."
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Nhân vật nào?",
+     "huong_dan": "Nối mỗi việc làm với đúng người.",
+     "nhom": [
+      "Dương Đình Nghệ",
+      "Kiều Công Tiễn",
+      "Ngô Quyền"
+     ],
+     "goi_y": "Nhìn lại dòng thời gian.",
+     "muc": [
+      {
+       "cau": "Đánh đuổi quân Nam Hán năm 931",
+       "nhom": "Dương Đình Nghệ",
+       "vi_sao": "Ông giành lại quyền tự chủ năm 931."
+      },
+      {
+       "cau": "Cầu cứu quân Nam Hán",
+       "nhom": "Kiều Công Tiễn",
+       "vi_sao": "Sau khi giết chủ tướng, ông ta lo bị trị tội."
+      },
+      {
+       "cau": "Cho đóng cọc trên sông Bạch Đằng",
+       "nhom": "Ngô Quyền",
+       "vi_sao": "Đây là kế của Ngô Quyền."
+      },
+      {
+       "cau": "Xưng vương năm 939",
+       "nhom": "Ngô Quyền",
+       "vi_sao": "Ông đóng đô ở Cổ Loa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Trận đánh theo con nước",
+   "ten_ngan": "Diễn biến",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Kể trận đánh theo hai mực nước",
+   "khoi_dong": "Cắm cọc giữa sông thì địch nhìn thấy ngay. Làm sao giấu được?",
+   "dinh_nghia": [
+    {
+     "ten": "Bãi cọc",
+     "html": "Cọc gỗ lớn, <b>vạt nhọn, đầu bịt sắt</b>, đóng ngầm ở cửa sông."
+    },
+    {
+     "ten": "Nước triều",
+     "html": "Mực nước sông gần biển <b>lên rồi rút</b> theo giờ, chênh nhau nhiều."
+    }
+   ],
+   "y": [
+    "Nước lên: thuyền nhỏ ra khiêu chiến rồi giả thua, nhử địch vượt qua bãi cọc.",
+    "Nước rút: quân ta phản công, dồn thuyền địch về bãi cọc.",
+    "Thuyền lớn vướng cọc, vỡ và chìm. Hoằng Tháo tử trận."
+   ],
+   "nhan_manh": "Nước lên: nhử vào. Nước rút: đánh ra",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/nuoc_trieu.png",
+    "mo_ta": "Khi nước lên cọc bị che, khi nước rút cọc nhô lên làm thuyền mắc kẹt"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: một ngày trên sông Bạch Đằng",
+    "de": "Theo dõi cả hai bên ở từng thời điểm.",
+    "cot": [
+     "Con nước",
+     "Quân Ngô Quyền",
+     "Quân Nam Hán"
+    ],
+    "dong": [
+     [
+      "Đang lên",
+      "Thuyền nhỏ khiêu chiến, giả thua",
+      "Đuổi theo, vượt qua bãi cọc"
+     ],
+     [
+      "Bắt đầu rút",
+      "Phục binh đổ ra phản công",
+      "Quay đầu chạy ra biển"
+     ],
+     [
+      "Rút mạnh",
+      "Đánh dồn vào bãi cọc",
+      "Thuyền vướng cọc, vỡ, chìm"
+     ]
+    ],
+    "ket_luan": "Đánh đúng lúc nước rút là chìa khóa"
+   },
+   "loi_hay_gap": [
+    "Nói cọc tự đâm chìm hết thuyền. Phải có nhử địch, chọn giờ và phản công.",
+    "Kể ngược: nước rút mới nhử địch vào."
+   ],
+   "tom_tat": "Nhử địch khi nước lên, phản công khi nước rút",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Quân ta nhử địch vào lúc nào?",
+     "dung": "Khi nước triều lên",
+     "sai": [
+      "Khi nước triều rút",
+      "Khi trời tối hẳn",
+      "Khi mưa bão"
+     ],
+     "giai": "Nước lên che khuất bãi cọc.",
+     "goi_y": "Lúc nào cọc không bị nhìn thấy?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Vì sao dùng thuyền nhỏ để khiêu chiến?",
+     "dung": "Dễ quay đầu và lướt qua bãi cọc",
+     "sai": [
+      "Chở được nhiều quân hơn",
+      "Để địch sợ",
+      "Vì không có gỗ"
+     ],
+     "giai": "Thuyền nhỏ nhẹ, cơ động, hợp với việc giả thua.",
+     "goi_y": "So thuyền nhỏ với thuyền lớn khi phải rút nhanh."
+    }
+   ]
+  },
+  {
+   "ten": "Vì sao gọi là bước ngoặt?",
+   "ten_ngan": "Ý nghĩa",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Nêu kết quả, ý nghĩa và dẫn chứng",
+   "khoi_dong": "Thắng một trận có thể thay đổi cả một thời kì không?",
+   "dinh_nghia": [
+    {
+     "ten": "Kết quả",
+     "html": "Quân Nam Hán <b>thua to</b>, Hoằng Tháo tử trận, vua Nam Hán rút quân về."
+    },
+    {
+     "ten": "Bước ngoặt",
+     "html": "Sự kiện làm cho giai đoạn sau <b>khác hẳn</b> giai đoạn trước."
+    }
+   ],
+   "y": [
+    "Chấm dứt hơn một nghìn năm Bắc thuộc.",
+    "Mở ra thời kì độc lập lâu dài của dân tộc.",
+    "Năm 939, Ngô Quyền xưng vương, đóng đô ở Cổ Loa."
+   ],
+   "nhan_manh": "Trước 938: Bắc thuộc. Sau 938: độc lập lâu dài",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Nhận định của tôi",
+     "Dẫn chứng từ sự kiện",
+     "Giải thích vì sao dẫn chứng đó đủ mạnh"
+    ],
+    "mo_ta": "Nhận định của tôi → Dẫn chứng từ sự kiện → Giải thích vì sao dẫn chứng đó đủ mạnh"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: viết nhận định có dẫn chứng",
+    "de": "Ví dụ dùng sự kiện khác: Hai Bà Trưng năm 40.",
+    "cot": [
+     "Phần",
+     "Hỏi gì?",
+     "Ví dụ"
+    ],
+    "dong": [
+     [
+      "Nhận định",
+      "Tôi cho rằng...",
+      "Khởi nghĩa Hai Bà Trưng thể hiện ý chí giành độc lập"
+     ],
+     [
+      "Dẫn chứng",
+      "Dựa vào sự kiện nào?",
+      "Năm 40, Hai Bà Trưng giành lại quyền, Trưng Trắc xưng vương"
+     ],
+     [
+      "Giải thích",
+      "Vì sao đủ thuyết phục?",
+      "Xưng vương nghĩa là không chịu theo chính quyền nhà Hán"
+     ]
+    ],
+    "ket_luan": "Thiếu dẫn chứng thì chỉ là ý kiến"
+   },
+   "loi_hay_gap": [
+    "Chỉ khen Ngô Quyền tài giỏi mà không nêu việc làm cụ thể.",
+    "Nói chiến thắng này chấm dứt mọi cuộc xâm lược. Sau này nước ta còn nhiều lần chống giặc."
+   ],
+   "tom_tat": "Chiến thắng chấm dứt Bắc thuộc, mở thời độc lập",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Ý nghĩa lớn nhất của chiến thắng Bạch Đằng năm 938 là gì?",
+     "dung": "Chấm dứt thời Bắc thuộc, mở ra thời độc lập lâu dài",
+     "sai": [
+      "Mở rộng lãnh thổ xuống phía nam",
+      "Kết thúc mọi chiến tranh",
+      "Bắt đầu thời Bắc thuộc"
+     ],
+     "giai": "Đó là lý do gọi là bước ngoặt.",
+     "goi_y": "So sánh nước ta trước và sau năm 938."
+    },
+    {
+     "k": "mc",
+     "hoi": "Câu nào là dẫn chứng, không phải nhận định?",
+     "dung": "Năm 939, Ngô Quyền xưng vương ở Cổ Loa",
+     "sai": [
+      "Ngô Quyền rất tài giỏi",
+      "Trận đánh này hay nhất",
+      "Kế đóng cọc thật thông minh"
+     ],
+     "giai": "Dẫn chứng là sự kiện kiểm tra được.",
+     "goi_y": "Câu nào có thể tra lại đúng hay sai?"
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Điền bảng nguyên nhân. Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1"
+   ],
+   "dong": 0,
+   "dap_an": "Chấp nhận cách diễn đạt khác nếu đúng quan hệ nguyên nhân.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Năm",
+     "Sự kiện",
+     "Dẫn tới điều gì"
+    ],
+    "hang": [
+     [
+      "931 (mẫu)",
+      "Dương Đình Nghệ đánh đuổi quân Nam Hán",
+      "Nước ta giành lại quyền tự chủ"
+     ],
+     [
+      "937",
+      "",
+      ""
+     ],
+     [
+      "938",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "931 (mẫu)",
+      "Dương Đình Nghệ đánh đuổi quân Nam Hán",
+      "Nước ta giành lại quyền tự chủ"
+     ],
+     [
+      "937",
+      "Kiều Công Tiễn giết Dương Đình Nghệ, cầu cứu Nam Hán",
+      "Nam Hán có cớ đem quân sang"
+     ],
+     [
+      "938",
+      "Trận Bạch Đằng",
+      "Chấm dứt thời Bắc thuộc"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Vẽ hai sơ đồ: lúc nước lên và lúc nước rút. Ghi chú cọc, thuyền ta, thuyền địch.",
+   "ma": [
+    "K2",
+    "D1"
+   ],
+   "dong": 6,
+   "dap_an": "Nước lên: cọc chìm, thuyền địch đuổi theo thuyền nhỏ. Nước rút: cọc nhô, thuyền địch mắc kẹt, ta phản công."
+  },
+  {
+   "cau": "Yếu tố nào quyết định chiến thắng? Viết nhận định và một dẫn chứng.",
+   "ma": [
+    "U1",
+    "D2"
+   ],
+   "dong": 4,
+   "dap_an": "Ví dụ: Kế nhử địch quyết định, vì nếu địch không vượt qua bãi cọc thì cọc và nước rút đều không có tác dụng.",
+   "phan": "Phần B. Vận dụng",
+   "goi_y": "Bắt đầu: Tôi cho rằng ... vì ..."
+  },
+  {
+   "cau": "So sánh trận năm 938 và trận năm 1288 của Trần Hưng Đạo. Tra sách giáo khoa hoặc hỏi thầy cô.",
+   "ma": [
+    "U2",
+    "D2"
+   ],
+   "dong": 2,
+   "dap_an": "Người đời sau học lại cách dùng địa hình và con nước.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Tìm hai điểm giống.",
+    "Tìm hai điểm khác.",
+    "Vì sao cách đánh cũ vẫn dùng được?"
+   ],
+   "bang": {
+    "dau": [
+     "Tiêu chí",
+     "Năm 938",
+     "Năm 1288"
+    ],
+    "hang": [
+     [
+      "Quân xâm lược",
+      "",
+      ""
+     ],
+     [
+      "Người chỉ huy",
+      "",
+      ""
+     ],
+     [
+      "Điểm giống",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Quân xâm lược",
+      "Nam Hán",
+      "Nguyên"
+     ],
+     [
+      "Người chỉ huy",
+      "Ngô Quyền",
+      "Trần Hưng Đạo"
+     ],
+     [
+      "Điểm giống",
+      "Dùng cọc và nước triều",
+      "Dùng cọc và nước triều"
+     ]
+    ]
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Ai giết Dương Đình Nghệ năm 937?",
+   "dung": "Kiều Công Tiễn",
+   "sai": [
+    "Ngô Quyền",
+    "Hoằng Tháo",
+    "Khúc Hạo"
+   ],
+   "giai": "Sau đó Kiều Công Tiễn cầu cứu Nam Hán."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Quân xâm lược năm 938 là quân nào?",
+   "dung": "Nam Hán",
+   "sai": [
+    "Nguyên",
+    "Tống",
+    "Minh"
+   ],
+   "giai": "Do Hoằng Tháo chỉ huy."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Ngô Quyền cho đóng gì dưới lòng sông?",
+   "dung": "Cọc gỗ nhọn đầu bịt sắt",
+   "sai": [
+    "Tường đá xếp ngang sông",
+    "Lưới sắt căng hai bờ",
+    "Xích đồng dưới đáy"
+   ],
+   "giai": "Cọc bị che khi nước lên."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Quân ta phản công vào lúc nào?",
+   "dung": "Khi nước triều rút",
+   "sai": [
+    "Khi nước triều lên",
+    "Trước khi địch tới",
+    "Sau khi địch về nước"
+   ],
+   "giai": "Nước rút, cọc nhô lên."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Ngô Quyền xưng vương năm nào?",
+   "dung": "939",
+   "sai": [
+    "931",
+    "938",
+    "1009"
+   ],
+   "giai": "Ông đóng đô ở Cổ Loa."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Vì sao phải kết hợp cọc với nước triều?",
+   "dung": "Nước che cọc lúc nhử, lộ cọc lúc đánh",
+   "sai": [
+    "Nước làm cọc cứng hơn",
+    "Để cọc trôi vào thuyền",
+    "Để quân ta dễ bơi"
+   ],
+   "giai": "Hai mực nước có hai vai trò."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1",
+    "D1"
+   ],
+   "hoi": "Nếu địch phát hiện bãi cọc từ đầu, kế đánh hỏng ở chỗ nào?",
+   "dung": "Địch không vượt qua bãi cọc nữa",
+   "sai": [
+    "Nước không rút nữa",
+    "Cọc tự gãy",
+    "Quân ta không còn thuyền"
+   ],
+   "giai": "Kế này cần yếu tố bất ngờ."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2"
+   ],
+   "hoi": "Điều gì cho thấy đây là bước ngoặt?",
+   "dung": "Sau đó nước ta có thời kì độc lập lâu dài",
+   "sai": [
+    "Trận đánh có nhiều thuyền",
+    "Trận đánh diễn ra trên sông",
+    "Trận đánh kết thúc nhanh"
+   ],
+   "giai": "Trước và sau khác hẳn nhau."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "hoi": "Vì sao Nam Hán có cớ đem quân sang?",
+   "dung": "Kiều Công Tiễn cầu cứu",
+   "sai": [
+    "Ngô Quyền xin hàng",
+    "Dương Đình Nghệ mời sang",
+    "Nước ta tấn công trước"
+   ],
+   "giai": "Đó là cớ trực tiếp."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D2"
+   ],
+   "hoi": "Câu nào là một nhận định có dẫn chứng?",
+   "dung": "Ngô Quyền hiểu địa hình, vì ông dùng nước triều để che cọc",
+   "sai": [
+    "Ngô Quyền rất giỏi, vì ông là người tài",
+    "Đây là trận hay nhất, vì ai cũng thích",
+    "Trận này nổi tiếng, vì nhiều người biết"
+   ],
+   "giai": "Có nhận định và việc làm cụ thể."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Bạn vẽ sơ đồ lúc nước rút. Chi tiết nào phải có?",
+   "dung": "Cọc nhô khỏi mặt nước, thuyền lớn mắc kẹt",
+   "sai": [
+    "Cọc chìm hẳn, thuyền nhỏ đi trước",
+    "Thuyền địch chưa vào sông",
+    "Quân ta đang đóng cọc"
+   ],
+   "giai": "Đó là thời điểm quyết định."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2",
+    "U1"
+   ],
+   "hoi": "Có bạn nói: ta thắng chỉ vì may mắn có nước triều. Phản biện nào tốt nhất?",
+   "dung": "Ngô Quyền tính trước giờ nước rút và chuẩn bị cọc",
+   "sai": [
+    "Đúng, hôm đó nước triều tình cờ rút",
+    "Nước triều không liên quan tới trận đánh",
+    "Quân Nam Hán thua vì không biết bơi"
+   ],
+   "giai": "Dẫn chứng: đã chuẩn bị trước khi giặc tới."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "hoi": "Từ năm 938 tới năm 1288 (trận Bạch Đằng của nhà Trần) là bao nhiêu năm?",
+   "so": 350,
+   "giai": "1288 − 938 = 350."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Bạn thấy gì ở hai hình này?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/nuoc_trieu.png",
+    "mo_ta": "Khi nước lên cọc bị che, khi nước rút cọc nhô lên làm thuyền mắc kẹt"
+   },
+   "hoi": "Vì sao quân Nam Hán lại kéo sang nước ta năm 938?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Nước rút thì chuyện gì xảy ra?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn mốc cần nhớ",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/dong_thoi_gian.png",
+    "mo_ta": "Dòng thời gian bốn mốc 931, 937, 938, 939"
+   },
+   "the": [
+    {
+     "ten": "Nam Hán",
+     "noi": "Một nước ở vùng phía nam Trung Quốc thời đó, muốn chiếm lại nước ta."
+    },
+    {
+     "ten": "Ngô Quyền",
+     "noi": "Người Đường Lâm, tướng và là con rể của Dương Đình Nghệ."
+    }
+   ],
+   "chot": "Kiều Công Tiễn cầu cứu, quân Nam Hán kéo sang",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nhầm Ngô Quyền là con trai Dương Đình Nghệ. Ông là con rể."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Ai làm gì, vì sao",
+   "cot": [
+    "Năm",
+    "Ai",
+    "Làm gì",
+    "Dẫn tới"
+   ],
+   "dong": [
+    [
+     "931",
+     "Dương Đình Nghệ",
+     "Đánh đuổi quân Nam Hán",
+     "Giành lại quyền tự chủ"
+    ],
+    [
+     "937",
+     "Kiều Công Tiễn",
+     "Giết chủ tướng, cầu cứu Nam Hán",
+     "Nam Hán có cớ đem quân sang"
+    ],
+    [
+     "938",
+     "Ngô Quyền",
+     "Diệt Kiều Công Tiễn, đón đánh giặc",
+     "Trận Bạch Đằng"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Việc cầu cứu mở đường cho quân Nam Hán",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Đọc mỗi dòng và tìm quan hệ nguyên nhân."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Bối cảnh trận đánh",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Cùng một bãi cọc, hai mực nước",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/nuoc_trieu.png",
+    "mo_ta": "Khi nước lên cọc bị che, khi nước rút cọc nhô lên làm thuyền mắc kẹt"
+   },
+   "the": [
+    {
+     "ten": "Bãi cọc",
+     "noi": "Cọc gỗ lớn, vạt nhọn, đầu bịt sắt, đóng ngầm ở cửa sông."
+    },
+    {
+     "ten": "Nước triều",
+     "noi": "Mực nước sông gần biển lên rồi rút theo giờ, chênh nhau nhiều."
+    }
+   ],
+   "chot": "Nhử địch khi nước lên, phản công khi nước rút",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nói cọc tự đâm chìm hết thuyền. Phải có nhử địch, chọn giờ và phản công."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Một ngày trên sông Bạch Đằng",
+   "cot": [
+    "Con nước",
+    "Quân Ngô Quyền",
+    "Quân Nam Hán"
+   ],
+   "dong": [
+    [
+     "Đang lên",
+     "Thuyền nhỏ khiêu chiến, giả thua",
+     "Đuổi theo, vượt qua bãi cọc"
+    ],
+    [
+     "Bắt đầu rút",
+     "Phục binh đổ ra phản công",
+     "Quay đầu chạy ra biển"
+    ],
+    [
+     "Rút mạnh",
+     "Đánh dồn vào bãi cọc",
+     "Thuyền vướng cọc, vỡ, chìm"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Đánh đúng lúc nước rút là chìa khóa",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Theo dõi cả hai bên ở từng thời điểm."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Con nước Bạch Đằng",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Dưới lòng sông có gì?",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Viết một nhận định lịch sử",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Nhận định của tôi",
+     "Dẫn chứng từ sự kiện",
+     "Giải thích vì sao dẫn chứng đó đủ mạnh"
+    ],
+    "mo_ta": "Nhận định của tôi → Dẫn chứng từ sự kiện → Giải thích vì sao dẫn chứng đó đủ mạnh"
+   },
+   "the": [
+    {
+     "ten": "Kết quả",
+     "noi": "Quân Nam Hán thua to, Hoằng Tháo tử trận, vua Nam Hán rút quân về."
+    },
+    {
+     "ten": "Bước ngoặt",
+     "noi": "Sự kiện làm cho giai đoạn sau khác hẳn giai đoạn trước."
+    }
+   ],
+   "chot": "Chiến thắng chấm dứt Bắc thuộc, mở thời độc lập",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Chỉ khen Ngô Quyền tài giỏi mà không nêu việc làm cụ thể."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Viết nhận định có dẫn chứng",
+   "cot": [
+    "Phần",
+    "Hỏi gì?",
+    "Ví dụ"
+   ],
+   "dong": [
+    [
+     "Nhận định",
+     "Tôi cho rằng...",
+     "Khởi nghĩa Hai Bà Trưng thể hiện ý chí giành độc lập"
+    ],
+    [
+     "Dẫn chứng",
+     "Dựa vào sự kiện nào?",
+     "Năm 40, Hai Bà Trưng giành lại quyền, Trưng Trắc xưng vương"
+    ],
+    [
+     "Giải thích",
+     "Vì sao đủ thuyết phục?",
+     "Xưng vương nghĩa là không chịu theo chính quyền nhà Hán"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Thiếu dẫn chứng thì chỉ là ý kiến",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Ví dụ dùng sự kiện khác: Hai Bà Trưng năm 40."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Hai câu nhận định, câu nào thuyết phục?",
+   "hai": [
+    {
+     "ten": "Thuyết phục",
+     "noi": [
+      "• Ngô Quyền biết dùng địa hình",
+      "• Ông đóng cọc ngầm, chờ nước rút mới đánh",
+      "• Nên thuyền lớn mắc kẹt"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Chưa thuyết phục",
+     "noi": [
+      "• Ngô Quyền rất tài giỏi",
+      "• Trận đánh rất hay",
+      "• Thiếu: ông đã làm gì?"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Nhận định phải đi cùng dẫn chứng",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Mốc sau chiến thắng",
+   "cau": 5
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người kể",
+     "noi": "Kể đúng thứ tự sự kiện."
+    },
+    {
+     "ten": "Bạn 2: Người vẽ",
+     "noi": "Vẽ hai mực nước và bãi cọc."
+    },
+    {
+     "ten": "Bạn 3: Người hỏi",
+     "noi": "Hỏi: dẫn chứng của bạn là gì?"
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Nhận định về chiến thắng Bạch Đằng",
+   "buoc": [
+    {
+     "ten": "Viết một câu nhận định."
+    },
+    {
+     "ten": "Nêu ít nhất hai dẫn chứng có năm hoặc tên người."
+    },
+    {
+     "ten": "Giải thích vì sao dẫn chứng ấy ủng hộ nhận định."
+    },
+    {
+     "ten": "Vẽ kèm sơ đồ hai mực nước có chú thích."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Bảng tin trường cần một đoạn viết ngắn trả lời câu hỏi: vì sao chiến thắng năm 938 được xem là bước ngoặt? Người đọc là học sinh chưa học bài này."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Kiều Công Tiễn cầu cứu, quân Nam Hán kéo sang",
+    "Nhử địch khi nước lên, phản công khi nước rút",
+    "Chiến thắng chấm dứt Bắc thuộc, mở thời độc lập"
+   ],
+   "chot": "Hiểu địa hình, chọn đúng lúc, tạo bước ngoặt",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Con nước Bạch Đằng",
+   "loi": "Năm chín trăm ba mươi tám, một đoàn thuyền lớn tiến vào cửa sông Bạch Đằng. Quân ta chỉ có thuyền nhỏ. Vậy mà kết quả lại làm thay đổi lịch sử nước ta.",
+   "y": [
+    "Lịch sử 6"
+   ]
+  },
+  {
+   "tieu_de": "Vì sao có trận đánh?",
+   "loi": "Năm chín trăm ba mươi bảy, Kiều Công Tiễn giết chủ tướng là Dương Đình Nghệ. Sợ bị trị tội, ông ta cầu cứu quân Nam Hán. Ngô Quyền, con rể của Dương Đình Nghệ, kéo quân ra Bắc và chuẩn bị đón giặc.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/dong_thoi_gian.png",
+    "mo_ta": "Dòng thời gian bốn mốc 931, 937, 938, 939"
+   }
+  },
+  {
+   "tieu_de": "Chuẩn bị",
+   "loi": "Ngô Quyền cho đóng nhiều cọc gỗ nhọn, đầu bịt sắt, xuống lòng sông. Quân ta mai phục hai bên bờ. Tất cả chờ một thứ: con nước.",
+   "buoc": [
+    "Đóng cọc gỗ nhọn, đầu bịt sắt",
+    "Cho quân mai phục hai bên bờ",
+    "Chờ nước triều"
+   ]
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Nếu bạn là Ngô Quyền, bạn sẽ nhử địch vào lúc nước lên, hay lúc nước rút? Vì sao? Tạm dừng để suy nghĩ nhé.",
+   "thu": "Nên nhử địch vào lúc nước lên hay nước rút? Vì sao?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Hai mực nước",
+   "loi": "Khi nước lên, bãi cọc bị che khuất. Thuyền nhỏ ra khiêu chiến, rồi giả thua để địch đuổi theo. Khi nước rút, cọc nhô lên. Quân ta phản công. Thuyền lớn quay đầu và mắc kẹt.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/nuoc_trieu.png",
+    "mo_ta": "Khi nước lên cọc bị che, khi nước rút cọc nhô lên làm thuyền mắc kẹt"
+   }
+  },
+  {
+   "tieu_de": "Nhìn cả hai bên",
+   "loi": "Hãy đọc theo từng hàng. Mỗi khi con nước thay đổi, cả hai bên đều hành động khác đi. Đánh đúng lúc nước rút là chìa khóa của trận này.",
+   "bang": {
+    "cot": [
+     "Con nước",
+     "Quân Ngô Quyền",
+     "Quân Nam Hán"
+    ],
+    "dong": [
+     [
+      "Đang lên",
+      "Thuyền nhỏ khiêu chiến, giả thua",
+      "Đuổi theo, vượt qua bãi cọc"
+     ],
+     [
+      "Bắt đầu rút",
+      "Phục binh đổ ra phản công",
+      "Quay đầu chạy ra biển"
+     ],
+     [
+      "Rút mạnh",
+      "Đánh dồn vào bãi cọc",
+      "Thuyền vướng cọc, vỡ, chìm"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Viết một nhận định",
+   "loi": "Người học sử không chỉ khen hay chê. Hãy nêu nhận định, đưa dẫn chứng từ sự kiện, rồi giải thích vì sao dẫn chứng ấy đủ mạnh.",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Nhận định của tôi",
+     "Dẫn chứng từ sự kiện",
+     "Giải thích vì sao dẫn chứng đó đủ mạnh"
+    ],
+    "mo_ta": "Nhận định của tôi → Dẫn chứng từ sự kiện → Giải thích vì sao dẫn chứng đó đủ mạnh"
+   }
+  },
+  {
+   "tieu_de": "So hai câu",
+   "loi": "Nói Ngô Quyền rất tài giỏi thì chưa đủ. Nói ông đóng cọc ngầm và chờ nước rút mới đánh, người nghe sẽ thấy ông giỏi ở chỗ nào.",
+   "so_sanh": [
+    {
+     "ten": "Thuyết phục",
+     "y": [
+      "Ngô Quyền biết dùng địa hình",
+      "Ông đóng cọc ngầm, chờ nước rút mới đánh",
+      "Nên thuyền lớn mắc kẹt"
+     ]
+    },
+    {
+     "ten": "Chưa thuyết phục",
+     "y": [
+      "Ngô Quyền rất tài giỏi",
+      "Trận đánh rất hay",
+      "Thiếu: ông đã làm gì?"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Bước ngoặt",
+   "loi": "Sau chiến thắng, vua Nam Hán rút quân. Hơn một nghìn năm Bắc thuộc chấm dứt. Năm chín trăm ba mươi chín, Ngô Quyền xưng vương, đóng đô ở Cổ Loa. Thời kì độc lập lâu dài bắt đầu.",
+   "cong_thuc": "938: chấm dứt Bắc thuộc"
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Ngô Quyền thắng không phải nhờ thuyền lớn. Ông thắng nhờ hiểu dòng sông, và biết chờ đúng lúc.",
+   "buoc": [
+    "Kiều Công Tiễn cầu cứu, Nam Hán kéo sang",
+    "Nhử khi nước lên, đánh khi nước rút",
+    "Chấm dứt Bắc thuộc, mở thời độc lập"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Trận Bạch Đằng do Ngô Quyền chỉ huy diễn ra năm nào?",
+   "dung": "938",
+   "sai": [
+    "40",
+    "1288",
+    "1010"
+   ],
+   "giai": "Năm 1288 là trận của nhà Trần."
+  },
+  {
+   "k": "mc",
+   "hoi": "Ai chỉ huy thủy quân Nam Hán trong trận này?",
+   "dung": "Lưu Hoằng Tháo",
+   "sai": [
+    "Kiều Công Tiễn",
+    "Thoát Hoan",
+    "Ô Mã Nhi"
+   ],
+   "giai": "Hoằng Tháo là con vua Nam Hán."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vì sao Ngô Quyền chọn cửa sông Bạch Đằng?",
+   "dung": "Nước triều lên xuống chênh lệch lớn",
+   "sai": [
+    "Sông không có nước",
+    "Ở xa biển",
+    "Có thành đá bao quanh"
+   ],
+   "giai": "Nhờ vậy cọc bị che rồi lộ ra."
+  },
+  {
+   "k": "mc",
+   "hoi": "Khi nước rút, điều gì xảy ra với bãi cọc?",
+   "dung": "Cọc nhô lên cản thuyền",
+   "sai": [
+    "Cọc trôi ra biển",
+    "Cọc chìm sâu hơn",
+    "Cọc bị nhổ đi"
+   ],
+   "giai": "Thuyền lớn vướng vào cọc."
+  },
+  {
+   "k": "mc",
+   "hoi": "Việc giả thua nhằm mục đích gì?",
+   "dung": "Nhử địch vượt qua bãi cọc",
+   "sai": [
+    "Xin hàng",
+    "Đợi viện binh",
+    "Tiết kiệm lương thực"
+   ],
+   "giai": "Địch vào sâu thì mới sập bẫy."
+  },
+  {
+   "k": "mc",
+   "hoi": "Sau chiến thắng, Ngô Quyền đóng đô ở đâu?",
+   "dung": "Cổ Loa",
+   "sai": [
+    "Thăng Long",
+    "Hoa Lư",
+    "Phú Xuân"
+   ],
+   "giai": "Năm 939 ông xưng vương ở Cổ Loa."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vì sao thuyền của quân Nam Hán khó thoát khi nước rút?",
+   "dung": "Thuyền lớn, nặng, vướng cọc",
+   "sai": [
+    "Thuyền không có người lái",
+    "Thuyền làm bằng giấy",
+    "Sông bị đóng băng"
+   ],
+   "giai": "Thuyền lớn khó xoay trở ở nước cạn."
+  },
+  {
+   "k": "mc",
+   "hoi": "Năm 931 xảy ra sự kiện nào?",
+   "dung": "Dương Đình Nghệ đánh đuổi quân Nam Hán",
+   "sai": [
+    "Ngô Quyền xưng vương",
+    "Trận Bạch Đằng",
+    "Hai Bà Trưng khởi nghĩa"
+   ],
+   "giai": "Đây là lần Nam Hán thua trước đó."
+  },
+  {
+   "k": "mc",
+   "hoi": "Trận Bạch Đằng năm 938 khác trận năm 1288 ở điểm nào?",
+   "dung": "Khác đối phương: Nam Hán, không phải quân Nguyên",
+   "sai": [
+    "Khác con sông",
+    "Trận 938 không dùng cọc",
+    "Trận 1288 không có nước triều"
+   ],
+   "giai": "Hai trận cùng sông, cùng dùng cọc."
+  },
+  {
+   "k": "mc",
+   "hoi": "Nếu quân ta phản công lúc nước còn cao thì sao?",
+   "dung": "Thuyền địch dễ chạy thoát qua bãi cọc",
+   "sai": [
+    "Địch thua nhanh hơn",
+    "Cọc nhô lên cao hơn",
+    "Không khác gì"
+   ],
+   "giai": "Cọc còn chìm nên chưa cản được thuyền."
+  },
+  {
+   "k": "ma",
+   "hoi": "Yếu tố nào giúp Ngô Quyền chiến thắng?",
+   "dung": [
+    "Biết quy luật nước triều",
+    "Bố trí bãi cọc ngầm"
+   ],
+   "sai": [
+    "Có nhiều thuyền lớn hơn",
+    "Quân Nam Hán tự rút trước trận"
+   ],
+   "giai": "Ta thắng nhờ kế đánh, không nhờ thuyền lớn."
+  },
+  {
+   "k": "ma",
+   "hoi": "Điều nào thuộc kết quả của trận đánh?",
+   "dung": [
+    "Hoằng Tháo tử trận",
+    "Vua Nam Hán rút quân"
+   ],
+   "sai": [
+    "Kiều Công Tiễn lên ngôi",
+    "Nhà Hán đổi tên nước"
+   ],
+   "giai": "Đó là hai kết quả trực tiếp."
+  },
+  {
+   "k": "ma",
+   "hoi": "Câu nào là sự kiện kiểm tra được?",
+   "dung": [
+    "Trận đánh diễn ra năm 938",
+    "Ngô Quyền đóng đô ở Cổ Loa"
+   ],
+   "sai": [
+    "Đây là trận đánh đẹp nhất",
+    "Ngô Quyền là người giỏi nhất"
+   ],
+   "giai": "Hai câu sau là ý kiến."
+  },
+  {
+   "k": "ma",
+   "hoi": "Quân ta đã làm gì trước khi giặc tới?",
+   "dung": [
+    "Đóng cọc nhọn bịt sắt dưới sông",
+    "Bố trí quân mai phục hai bên bờ"
+   ],
+   "sai": [
+    "Xây kinh đô mới",
+    "Rút hết lên núi"
+   ],
+   "giai": "Chuẩn bị từ trước là phần quan trọng của kế đánh."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp diễn biến trận đánh.",
+   "buoc": [
+    "Đóng cọc ngầm ở cửa sông",
+    "Thuyền nhỏ khiêu chiến khi nước lên",
+    "Giả thua, nhử địch vào sâu",
+    "Nước rút, phản công",
+    "Thuyền địch vướng cọc"
+   ],
+   "giai": "Theo đúng con nước."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các sự kiện theo thời gian.",
+   "buoc": [
+    "Dương Đình Nghệ đánh đuổi quân Nam Hán",
+    "Kiều Công Tiễn giết Dương Đình Nghệ",
+    "Trận Bạch Đằng",
+    "Ngô Quyền xưng vương"
+   ],
+   "giai": "931, 937, 938, 939."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Quân ta nhử địch khi nước {0} và phản công khi nước {1}.",
+   "o": [
+    [
+     "lên",
+     "rút",
+     "đứng"
+    ],
+    [
+     "rút",
+     "lên",
+     "đứng"
+    ]
+   ],
+   "giai": "Nước lên che cọc, nước rút lộ cọc."
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành câu.",
+   "mau": "Chiến thắng năm {0} chấm dứt thời {1}.",
+   "o": [
+    [
+     "938",
+     "1288",
+     "40"
+    ],
+    [
+     "Bắc thuộc",
+     "độc lập",
+     "nhà Trần"
+    ]
+   ],
+   "giai": "Sau đó là thời kì độc lập lâu dài."
+  },
+  {
+   "k": "ds",
+   "hoi": "Ngô Quyền là con rể của Dương Đình Nghệ.",
+   "dung": true,
+   "giai": "Ông cũng là tướng của Dương Đình Nghệ."
+  },
+  {
+   "k": "ds",
+   "hoi": "Chỉ cần có bãi cọc là chắc chắn thắng.",
+   "dung": false,
+   "giai": "Còn cần nhử địch, chọn đúng lúc nước rút và phản công."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/nuoc_trieu.png",
+   "mo_ta": "Khi nước lên cọc bị che, khi nước rút cọc nhô lên làm thuyền mắc kẹt"
+  },
+  "the": [
+   {
+    "ten": "Bối cảnh",
+    "noi": "Kể đúng thứ tự các sự kiện"
+   },
+   {
+    "ten": "Ý nghĩa",
+    "noi": "Nêu kết quả, ý nghĩa và dẫn chứng"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Lược đồ trận Bạch Đằng trong sách giáo khoa.",
+  "Khay nước, que gỗ và thuyền giấy nếu muốn mô phỏng.",
+  "Giấy A3 cho nhóm vẽ hai mực nước."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng thẻ sự kiện có sẵn để xếp, viết theo mẫu câu."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "So sánh trận năm 938 với trận năm 1288."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Nhận định về chiến thắng Bạch Đằng",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Bảng tin trường cần một đoạn viết ngắn trả lời câu hỏi: vì sao chiến thắng năm 938 được xem là bước ngoặt? Người đọc là học sinh chưa học bài này.",
+  "nhiem_vu": [
+   "Viết một câu nhận định.",
+   "Nêu ít nhất hai dẫn chứng có năm hoặc tên người.",
+   "Giải thích vì sao dẫn chứng ấy ủng hộ nhận định.",
+   "Vẽ kèm sơ đồ hai mực nước có chú thích."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Dẫn chứng đúng",
+    "ma": [
+     "K3",
+     "D2"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Hai dẫn chứng đúng, có năm hoặc tên người."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Một dẫn chứng đúng, hoặc có một chi tiết sai."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không có dẫn chứng."
+     }
+    ]
+   },
+   {
+    "ten": "Giải thích",
+    "ma": [
+     "U2"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Nói rõ trước và sau năm 938 khác nhau thế nào."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Có nhắc độc lập nhưng chưa so sánh trước và sau."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Chỉ khen ngợi chung chung."
+     }
+    ]
+   },
+   {
+    "ten": "Sơ đồ kế đánh",
+    "ma": [
+     "D1",
+     "U1"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Đủ hai mực nước, cọc và thuyền hai bên."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Thiếu một mực nước hoặc chú thích."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Sơ đồ không cho thấy vai trò của nước."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Viết dẫn chứng trước, nhận định sau.",
+   "Hỏi: người chưa học có hiểu không?"
+  ],
+  "tu_kiem": [
+   "Nhận định là câu khẳng định.",
+   "Có ít nhất hai mốc năm.",
+   "Không nhầm với trận năm 1288."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Viết theo khung ba phần."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Thêm một ý phản biện và trả lời."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "So sánh với một bước ngoặt khác em đã học."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Nhận định và dẫn chứng",
+   "cau": [
+    "Tôi cho rằng:",
+    "Dẫn chứng 1:",
+    "Dẫn chứng 2:"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Giải thích",
+   "cau": [
+    "Trước năm 938:",
+    "Sau năm 938:"
+   ],
+   "dong": 3
+  },
+  {
+   "ten": "Sơ đồ hai mực nước",
+   "cau": [
+    "Vẽ và chú thích:"
+   ],
+   "dong": 8
+  }
+ ],
+ "so_tay": {
+  "ten": "Nhận định về khởi nghĩa Hai Bà Trưng",
+  "gioi_thieu": "Ta viết một đoạn ngắn từng bước, dùng sự kiện năm 40.",
+  "phan": [
+   {
+    "ten": "Đặt câu hỏi",
+    "y": [
+     "Cuộc khởi nghĩa cho thấy điều gì về người Việt thời đó?"
+    ],
+    "ket_qua": "Cho thấy ý chí giành lại độc lập.",
+    "cua_ban": "Câu hỏi của bạn là gì?"
+   },
+   {
+    "ten": "Chọn dẫn chứng",
+    "y": [
+     "Chọn sự kiện có năm, có tên người"
+    ],
+    "ket_qua": "Năm 40, Hai Bà Trưng khởi nghĩa. Trưng Trắc lên làm vua.",
+    "cua_ban": "Bạn chọn hai dẫn chứng nào?"
+   },
+   {
+    "ten": "Giải thích",
+    "y": [
+     "Nối dẫn chứng với nhận định bằng từ \"vì\""
+    ],
+    "ket_qua": "Lên làm vua nghĩa là không chấp nhận chính quyền nhà Hán.",
+    "cua_ban": "Dẫn chứng của bạn nói lên điều gì?"
+   },
+   {
+    "ten": "Viết thành đoạn",
+    "y": [
+     "Nhận định, dẫn chứng, giải thích"
+    ],
+    "ket_qua": "Khởi nghĩa Hai Bà Trưng thể hiện ý chí độc lập. Năm 40, Trưng Trắc lên làm vua, tức là không chấp nhận chính quyền nhà Hán.",
+    "cua_ban": "Đọc to đoạn của bạn, có câu nào thừa không?"
+   }
+  ]
+ }
+}

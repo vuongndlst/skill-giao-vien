@@ -1,0 +1,1841 @@
+{
+ "ma": "DIA6",
+ "mon": "Địa lí",
+ "lop": "6",
+ "ten": "Trái Đất tự quay: ngày, đêm và giờ",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Ở Hà Nội đang ăn trưa, vì sao bạn ở Luân Đôn mới ngủ dậy?",
+ "san_pham": "Cuối bài, bạn tính được giờ ở một thành phố khác và chọn được giờ gọi điện phù hợp cho cả hai nơi.",
+ "muc_tieu": {
+  "K": [
+   "Nêu được Trái Đất tự quay từ tây sang đông, một vòng khoảng 24 giờ.",
+   "Nêu được bề mặt Trái Đất chia thành 24 khu vực giờ, Việt Nam ở khu vực giờ số 7.",
+   "Nêu được cách tính giờ khi đi về phía đông và phía tây."
+  ],
+  "U": {
+   "generalization": "Vì Trái Đất hình cầu và tự quay, mỗi nơi lần lượt nhận ánh sáng Mặt Trời, nên có ngày đêm nối tiếp và các nơi có giờ khác nhau.",
+   "khai_niem": [
+    {
+     "ten": "Hệ quả (Consequence)",
+     "cau_hoi": "Nếu Trái Đất không tự quay, ngày và đêm ở Việt Nam sẽ ra sao?"
+    },
+    {
+     "ten": "Vị trí (Location)",
+     "cau_hoi": "Vì sao nơi ở phía đông đón ngày mới sớm hơn?"
+    }
+   ]
+  },
+  "D": [
+   "Tính giờ ở một nơi khi biết khu vực giờ của hai nơi.",
+   "Dùng đèn và quả địa cầu để minh họa ngày đêm và giải thích."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Địa lí lớp 6",
+ "ds_lop": [
+  "6A1",
+  "6A2",
+  "6A3",
+  "6A4",
+  "6A5",
+  "6A6"
+ ],
+ "chang": [
+  {
+   "ten": "Vì sao có ngày, đêm và nhiều giờ khác nhau",
+   "phut": 25,
+   "y_chinh": "Trái Đất hình cầu và tự quay nên ngày đêm nối tiếp nhau",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Đêm từ đâu tới?",
+     "tieu_de": "Vẽ đường đi của ánh sáng",
+     "mo_ta": "Đoán trước khi học, chưa cần đúng.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Em nhỏ hỏi: buổi tối Mặt Trời đi đâu? Hãy vẽ Mặt Trời, Trái Đất và chỉ chỗ đang là đêm.",
+     "buoc": [
+      "Mỗi bạn vẽ nhanh trong 1 phút.",
+      "So ba hình, tìm chỗ khác nhau.",
+      "Viết một câu trả lời em nhỏ."
+     ],
+     "phan_viec": "Mỗi bạn vẽ một hình, một bạn ghi câu chung.",
+     "ket_qua": "Một hình có nửa sáng, nửa tối và một câu trả lời.",
+     "goi_y": [
+      "Đèn pin chiếu vào quả bóng thì sáng được mấy phần?",
+      "Phần tối có phải do đèn tắt không?"
+     ],
+     "mau_cau": [
+      "Buổi tối, Mặt Trời vẫn ... . Chỗ mình tối vì ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Câu hỏi",
+        "Trả lời"
+       ],
+       "dong": [
+        [
+         "Mặt Trời ở đâu?",
+         "Vẫn chiếu sáng nửa kia"
+        ],
+        [
+         "Vì sao chỗ ta tối?",
+         "Chỗ ta đã quay sang nửa khuất ánh sáng"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Mặt Trời không tắt. Nơi ta ở đã quay đi."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Vì sao mỗi nơi một giờ?",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Trái Đất tự quay: ngày, đêm và giờ",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tính giờ cho việc thật",
+   "phut": 30,
+   "y_chinh": "Phía đông cộng, phía tây trừ, nhớ xem có đổi ngày",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Gọi lúc nào cho tiện?",
+     "tieu_de": "Chọn giờ họp cho ba thành phố",
+     "mo_ta": "Dùng cách tính giờ để giải một việc thật.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Lớp muốn gọi video với học sinh ở Luân Đôn (0) và Tô-ky-ô (+9). Cả ba nơi chỉ rảnh từ 8 giờ đến 21 giờ.",
+     "buoc": [
+      "Điền giờ của hai thành phố còn lại.",
+      "Loại các hàng có nơi ngoài khoảng 8 – 21 giờ.",
+      "Tìm khoảng giờ Hà Nội mà cả ba nơi đều tiện."
+     ],
+     "phan_viec": "Mỗi bạn giữ giờ của một thành phố.",
+     "ket_qua": "Bảng đủ số và một khoảng giờ.",
+     "goi_y": [
+      "Luân Đôn luôn chậm hơn Hà Nội 7 giờ.",
+      "Luân Đôn 8 giờ thì Hà Nội mấy giờ?"
+     ],
+     "mau_cau": [
+      "Nhóm mình chọn ... giờ Hà Nội, vì Luân Đôn là ... và Tô-ky-ô là ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Hà Nội",
+        "Luân Đôn",
+        "Tô-ky-ô",
+        "Phù hợp?"
+       ],
+       "dong": [
+        [
+         "10 giờ",
+         "3 giờ",
+         "12 giờ",
+         "Không"
+        ],
+        [
+         "15 giờ",
+         "8 giờ",
+         "17 giờ",
+         "Có"
+        ],
+        [
+         "20 giờ",
+         "13 giờ",
+         "22 giờ",
+         "Không"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Khoảng tiện cho cả ba: 15 giờ đến 19 giờ ở Hà Nội.",
+       "Đây là giờ mùa đông. Mùa hè Luân Đôn chỉnh nhanh thêm 1 giờ."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Hà Nội",
+       "Luân Đôn",
+       "Tô-ky-ô"
+      ],
+      "dong": [
+       [
+        "10 giờ",
+        "?",
+        "?"
+       ],
+       [
+        "15 giờ",
+        "?",
+        "?"
+       ],
+       [
+        "20 giờ",
+        "?",
+        "?"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Lập kế hoạch cuộc gọi",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn tính được giờ ở một thành phố khác và chọn được giờ gọi điện phù hợp cho cả hai nơi.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Hẹn một cuộc gọi",
+     "mo_ta": "Lập kế hoạch gọi cho một người ở thành phố khác.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Tắt đèn, chiếu đèn pin vào quả địa cầu. Hỏi: đêm từ đâu tới?",
+   "hs": "Vẽ hình, trả lời em nhỏ, đăng lên Canvas.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Xoay quả địa cầu. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Mô tả ngày đêm ở Việt Nam, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Làm mẫu một phép tính có đổi ngày. Tổ chức nhóm 2.",
+   "hs": "Làm phiếu, chọn giờ họp cho ba thành phố.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Giao bài lập kế hoạch cuộc gọi.",
+   "hs": "Tra khu vực giờ, tính, viết tin nhắn hẹn.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Hỏi: nếu Trái Đất ngừng quay thì sao?",
+   "hs": "Sửa câu đầu bài, trả lời hỏi nhanh.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Ngày và đêm từ đâu mà có?",
+   "ten_ngan": "Ngày và đêm",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Giải thích ngày đêm nối tiếp nhau",
+   "khoi_dong": "Mặt Trời luôn chiếu sáng. Vậy vì sao ta có đêm?",
+   "dinh_nghia": [
+    {
+     "ten": "Tự quay quanh trục",
+     "html": "Trái Đất quay từ <b>tây sang đông</b>, một vòng khoảng <b>24 giờ</b>."
+    },
+    {
+     "ten": "Ngày và đêm",
+     "html": "Nửa được chiếu sáng là <b>ngày</b>, nửa trong bóng tối là <b>đêm</b>."
+    }
+   ],
+   "y": [
+    "Hình cầu nên chỉ một nửa được chiếu sáng.",
+    "Tự quay nên mọi nơi lần lượt có ngày và đêm.",
+    "Ta thấy Mặt Trời mọc ở phía đông vì Trái Đất quay về phía đông."
+   ],
+   "nhan_manh": "Hình cầu → có ngày và đêm. Tự quay → ngày đêm nối tiếp",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ngay_dem.png",
+    "mo_ta": "Một nửa Trái Đất hướng về Mặt Trời là ngày, nửa kia là đêm"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: thử bỏ đi một điều kiện",
+    "de": "Tưởng tượng Trái Đất khác đi để thấy vai trò của từng điều kiện.",
+    "cot": [
+     "Trái Đất",
+     "Có ngày và đêm không?",
+     "Có nối tiếp mỗi 24 giờ không?"
+    ],
+    "dong": [
+     [
+      "Hình cầu, không tự quay",
+      "Có",
+      "Không"
+     ],
+     [
+      "Hình cầu, tự quay",
+      "Có",
+      "Có"
+     ]
+    ],
+    "ket_luan": "Hai điều kiện, hai vai trò khác nhau"
+   },
+   "loi_hay_gap": [
+    "Nói ban đêm Mặt Trời tắt hoặc đi ngủ.",
+    "Nói Mặt Trời quay quanh Trái Đất tạo ra ngày đêm."
+   ],
+   "tom_tat": "Trái Đất hình cầu và tự quay nên ngày đêm nối tiếp nhau",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Trái Đất tự quay quanh trục theo hướng nào?",
+     "dung": "Từ tây sang đông",
+     "sai": [
+      "Từ đông sang tây",
+      "Từ bắc xuống nam",
+      "Từ nam lên bắc"
+     ],
+     "giai": "Vì vậy ta thấy Mặt Trời mọc ở phía đông.",
+     "goi_y": "Hướng quay ngược với hướng Mặt Trời dường như di chuyển."
+    },
+    {
+     "k": "mc",
+     "hoi": "Vì sao mọi nơi lần lượt có ngày và đêm?",
+     "dung": "Trái Đất tự quay",
+     "sai": [
+      "Mặt Trời tắt vào buổi tối",
+      "Mặt Trăng che Mặt Trời",
+      "Mây che ánh sáng"
+     ],
+     "giai": "Chuyển động tự quay đưa mỗi nơi vào vùng sáng rồi vùng tối.",
+     "goi_y": "Hình cầu tạo nửa sáng, nửa tối. Còn điều gì làm chúng nối tiếp?"
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Do hình cầu hay do tự quay?",
+     "huong_dan": "Chọn nguyên nhân chính của mỗi hiện tượng.",
+     "nhom": [
+      "Do hình cầu",
+      "Do tự quay"
+     ],
+     "goi_y": "Nếu Trái Đất đứng yên thì chuyện này còn không?",
+     "muc": [
+      {
+       "cau": "Lúc nào cũng có một nửa Trái Đất sáng",
+       "nhom": "Do hình cầu",
+       "vi_sao": "Ánh sáng chỉ chiếu tới một nửa hình cầu."
+      },
+      {
+       "cau": "Mỗi nơi có ngày rồi tới đêm",
+       "nhom": "Do tự quay",
+       "vi_sao": "Tự quay đưa từng nơi vào vùng sáng rồi vùng tối."
+      },
+      {
+       "cau": "Ta thấy Mặt Trời mọc phía đông",
+       "nhom": "Do tự quay",
+       "vi_sao": "Trái Đất quay về phía đông."
+      },
+      {
+       "cau": "Luôn có một nửa Trái Đất tối",
+       "nhom": "Do hình cầu",
+       "vi_sao": "Nửa khuất ánh sáng của hình cầu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Mỗi nơi một giờ",
+   "ten_ngan": "Khu vực giờ",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Nêu cách chia khu vực giờ",
+   "khoi_dong": "Nếu cả thế giới dùng chung một giờ thì 12 giờ trưa ở vài nơi sẽ là nửa đêm. Người ta chia giờ thế nào?",
+   "dinh_nghia": [
+    {
+     "ten": "Khu vực giờ",
+     "html": "Bề mặt Trái Đất chia thành <b>24 khu vực</b>, mỗi khu vực rộng <b>15 độ</b> kinh tuyến."
+    },
+    {
+     "ten": "Giờ gốc",
+     "html": "Khu vực giờ số 0 có đường kinh tuyến gốc đi qua. Việt Nam ở khu vực giờ <b>số 7</b>."
+    }
+   ],
+   "y": [
+    "360 độ chia cho 24 giờ bằng 15 độ mỗi giờ.",
+    "Phía đông có giờ sớm hơn, nghĩa là số giờ lớn hơn.",
+    "Ranh giới thật thường đi theo biên giới các nước."
+   ],
+   "nhan_manh": "360° : 24 = 15° mỗi giờ",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/truc_gio.png",
+    "mo_ta": "Trục giờ: Niu Oóc −5, Luân Đôn 0, Hà Nội +7, Tô-ky-ô +9"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: khi giờ gốc là 5 giờ sáng",
+    "de": "Lấy giờ gốc cộng với số khu vực giờ.",
+    "cot": [
+     "Thành phố",
+     "Khu vực giờ",
+     "Phép tính",
+     "Giờ tại đó"
+    ],
+    "dong": [
+     [
+      "Luân Đôn",
+      "0",
+      "5 + 0",
+      "5 giờ"
+     ],
+     [
+      "Hà Nội",
+      "+7",
+      "5 + 7",
+      "12 giờ"
+     ],
+     [
+      "Tô-ky-ô",
+      "+9",
+      "5 + 9",
+      "14 giờ"
+     ]
+    ],
+    "ket_luan": "Đi về phía đông thì cộng thêm giờ"
+   },
+   "loi_hay_gap": [
+    "Nghĩ rằng giờ của Tô-ky-ô chậm hơn Hà Nội vì ở xa hơn.",
+    "Quên rằng một số nước đổi giờ vào mùa hè. Bài này dùng giờ mùa đông."
+   ],
+   "tom_tat": "24 khu vực giờ, Việt Nam ở khu vực giờ số 7",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Mỗi khu vực giờ rộng bao nhiêu độ kinh tuyến?",
+     "dung": "15 độ",
+     "sai": [
+      "24 độ",
+      "7 độ",
+      "30 độ"
+     ],
+     "giai": "360 : 24 = 15.",
+     "goi_y": "Một vòng 360 độ quay hết 24 giờ."
+    },
+    {
+     "k": "mc",
+     "hoi": "Việt Nam thuộc khu vực giờ số mấy?",
+     "dung": "7",
+     "sai": [
+      "0",
+      "9",
+      "15"
+     ],
+     "giai": "Giờ Việt Nam bằng giờ gốc cộng 7.",
+     "goi_y": "Trên trục giờ, tìm Hà Nội."
+    }
+   ]
+  },
+  {
+   "ten": "Tính giờ để gọi cho bạn",
+   "ten_ngan": "Tính giờ",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Tính giờ ở nơi khác, chọn giờ gọi",
+   "khoi_dong": "Bạn muốn gọi cho người thân ở Niu Oóc lúc 8 giờ sáng ở Hà Nội. Bên đó là mấy giờ?",
+   "dinh_nghia": [
+    {
+     "ten": "Tìm độ lệch",
+     "html": "Lấy hai số khu vực giờ <b>trừ cho nhau</b>."
+    },
+    {
+     "ten": "Cộng hay trừ",
+     "html": "Nơi cần tính ở phía đông thì <b>cộng</b>, ở phía tây thì <b>trừ</b>."
+    }
+   ],
+   "y": [
+    "Tìm độ lệch giờ giữa hai nơi.",
+    "Xem nơi cần tính ở phía đông hay phía tây.",
+    "Quá 24 thì sang ngày sau, dưới 0 thì lùi về ngày trước."
+   ],
+   "nhan_manh": "Giờ nơi kia = giờ nơi này ± độ lệch",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Đọc hai khu vực giờ",
+     "Trừ để có độ lệch",
+     "Đông thì cộng, tây thì trừ",
+     "Kiểm tra có đổi ngày không"
+    ],
+    "mo_ta": "Đọc hai khu vực giờ → Trừ để có độ lệch → Đông thì cộng, tây thì trừ → Kiểm tra có đổi ngày không"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: Hà Nội đang 8 giờ sáng thứ Hai",
+    "de": "Tính giờ ở ba thành phố khác.",
+    "cot": [
+     "Thành phố",
+     "Độ lệch với Hà Nội",
+     "Phép tính",
+     "Kết quả"
+    ],
+    "dong": [
+     [
+      "Tô-ky-ô (+9)",
+      "2 giờ, phía đông",
+      "8 + 2",
+      "10 giờ thứ Hai"
+     ],
+     [
+      "Luân Đôn (0)",
+      "7 giờ, phía tây",
+      "8 − 7",
+      "1 giờ thứ Hai"
+     ],
+     [
+      "Niu Oóc (−5)",
+      "12 giờ, phía tây",
+      "8 − 12 + 24",
+      "20 giờ Chủ nhật"
+     ]
+    ],
+    "ket_luan": "Kết quả âm thì cộng 24 và lùi một ngày"
+   },
+   "loi_hay_gap": [
+    "Từ +7 tới −5 mà tính lệch 2 giờ. Phải là 7 − (−5) = 12.",
+    "Tính đúng giờ nhưng quên đổi ngày."
+   ],
+   "tom_tat": "Phía đông cộng, phía tây trừ, nhớ xem có đổi ngày",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Hà Nội 15 giờ. Lúc đó Tô-ky-ô là mấy giờ?",
+     "dung": "17 giờ",
+     "sai": [
+      "13 giờ",
+      "22 giờ",
+      "15 giờ"
+     ],
+     "giai": "Tô-ky-ô ở phía đông, lệch 2 giờ.",
+     "goi_y": "Tô-ky-ô đón ngày mới trước hay sau Hà Nội?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Hà Nội 6 giờ sáng thứ Tư. Lúc đó Niu Oóc là mấy giờ?",
+     "dung": "18 giờ thứ Ba",
+     "sai": [
+      "18 giờ thứ Tư",
+      "11 giờ thứ Tư",
+      "4 giờ thứ Tư"
+     ],
+     "giai": "6 − 12 = −6, cộng 24 được 18 giờ, lùi một ngày.",
+     "goi_y": "Độ lệch là 12 giờ. Trừ xong ra số âm thì làm gì?"
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Hà Nội đang 10 giờ sáng thứ Năm. Điền giờ các nơi. Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K2",
+    "K3",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Niu Oóc lùi về ngày trước vì kết quả âm.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Thành phố",
+     "Khu vực giờ",
+     "Phép tính",
+     "Giờ và thứ"
+    ],
+    "hang": [
+     [
+      "Tô-ky-ô (mẫu)",
+      "+9",
+      "10 + 2",
+      "12 giờ thứ Năm"
+     ],
+     [
+      "Luân Đôn",
+      "0",
+      "",
+      ""
+     ],
+     [
+      "Niu Oóc",
+      "−5",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Tô-ky-ô (mẫu)",
+      "+9",
+      "10 + 2",
+      "12 giờ thứ Năm"
+     ],
+     [
+      "Luân Đôn",
+      "0",
+      "10 − 7",
+      "3 giờ thứ Năm"
+     ],
+     [
+      "Niu Oóc",
+      "−5",
+      "10 − 12 + 24",
+      "22 giờ thứ Tư"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Dán một miếng giấy vào Việt Nam trên quả địa cầu, chiếu đèn và xoay. Vẽ hai vị trí: Việt Nam giữa trưa và nửa đêm.",
+   "ma": [
+    "D2",
+    "U1"
+   ],
+   "dong": 5,
+   "dap_an": "Giữa trưa: Việt Nam hướng thẳng về phía đèn. Nửa đêm: Việt Nam ở phía đối diện."
+  },
+  {
+   "cau": "Vì sao người ta nói Nhật Bản đón Mặt Trời trước Việt Nam? Dùng hai từ: tự quay, phía đông.",
+   "ma": [
+    "U2",
+    "K1"
+   ],
+   "dong": 3,
+   "dap_an": "Trái Đất tự quay từ tây sang đông nên nơi ở phía đông như Nhật Bản đi vào vùng sáng trước.",
+   "phan": "Phần B. Vận dụng"
+  },
+  {
+   "cau": "Máy bay rời Hà Nội 23 giờ thứ Hai, bay 5 giờ tới Tô-ky-ô. Tới nơi là mấy giờ, thứ mấy theo giờ Tô-ky-ô?",
+   "ma": [
+    "D1"
+   ],
+   "dong": 3,
+   "dap_an": "23 + 5 = 28, tức 4 giờ thứ Ba ở Hà Nội. Tô-ky-ô: 6 giờ thứ Ba.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Tính giờ Hà Nội lúc hạ cánh.",
+    "Đổi sang giờ Tô-ky-ô.",
+    "Kiểm tra thứ."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Trái Đất tự quay quanh trục một vòng hết bao lâu?",
+   "dung": "Khoảng 24 giờ",
+   "sai": [
+    "Khoảng 12 giờ",
+    "Khoảng 30 ngày",
+    "Khoảng 365 ngày"
+   ],
+   "giai": "Đó là một ngày đêm."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Trái Đất tự quay theo hướng nào?",
+   "dung": "Tây sang đông",
+   "sai": [
+    "Đông sang tây",
+    "Bắc xuống nam",
+    "Không cố định"
+   ],
+   "giai": "Nên phía đông thấy Mặt Trời trước."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Việt Nam nằm ở khu vực giờ nào?",
+   "dung": "Số 7",
+   "sai": [
+    "Số 5",
+    "Số 9",
+    "Số 0"
+   ],
+   "giai": "Giờ gốc cộng 7."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Trái Đất được chia thành bao nhiêu khu vực giờ?",
+   "dung": "24",
+   "sai": [
+    "15",
+    "12",
+    "7"
+   ],
+   "giai": "Mỗi khu vực rộng 15 độ."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Đi về phía đông thì tính giờ thế nào?",
+   "dung": "Cộng thêm giờ",
+   "sai": [
+    "Trừ bớt giờ",
+    "Giữ nguyên",
+    "Nhân đôi"
+   ],
+   "giai": "Phía đông có giờ sớm hơn."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Vì sao có ngày và đêm cùng lúc trên Trái Đất?",
+   "dung": "Trái Đất hình cầu nên chỉ một nửa được chiếu sáng",
+   "sai": [
+    "Mặt Trời quay quanh Trái Đất",
+    "Mặt Trăng che khuất",
+    "Trái Đất nghiêng"
+   ],
+   "giai": "Hình cầu tạo nửa sáng và nửa tối."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Điều gì làm ngày đêm nối tiếp nhau?",
+   "dung": "Chuyển động tự quay",
+   "sai": [
+    "Hình dạng cầu",
+    "Độ nóng của Mặt Trời",
+    "Khí quyển"
+   ],
+   "giai": "Tự quay đưa từng nơi qua vùng sáng, vùng tối."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Hà Nội 20 giờ. Tô-ky-ô (+9) là mấy giờ?",
+   "dung": "22 giờ",
+   "sai": [
+    "18 giờ",
+    "5 giờ",
+    "11 giờ"
+   ],
+   "giai": "20 + 2 = 22."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K3",
+    "D1"
+   ],
+   "hoi": "Hà Nội 23 giờ thứ Bảy. Tô-ky-ô là lúc nào?",
+   "dung": "1 giờ Chủ nhật",
+   "sai": [
+    "1 giờ thứ Bảy",
+    "21 giờ thứ Bảy",
+    "25 giờ thứ Bảy"
+   ],
+   "giai": "23 + 2 = 25, trừ 24 được 1 giờ ngày sau."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2"
+   ],
+   "hoi": "Thành phố A ở phía tây thành phố B. Nơi nào thấy Mặt Trời mọc trước?",
+   "dung": "B",
+   "sai": [
+    "A",
+    "Cùng lúc",
+    "Tùy mùa"
+   ],
+   "giai": "Phía đông thấy trước."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Hà Nội 14 giờ. Luân Đôn (giờ số 0) là mấy giờ?",
+   "so": 7,
+   "giai": "14 − 7 = 7."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Hà Nội 9 giờ sáng thứ Hai. Niu Oóc (−5) là mấy giờ tối Chủ nhật (theo 24 giờ)?",
+   "so": 21,
+   "giai": "9 − 12 + 24 = 21."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1",
+    "D2"
+   ],
+   "hoi": "Hai nơi cách nhau 60 độ kinh tuyến thì lệch nhau mấy giờ?",
+   "so": 4,
+   "giai": "60 : 15 = 4."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Buổi tối, Mặt Trời ở đâu?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ngay_dem.png",
+    "mo_ta": "Một nửa Trái Đất hướng về Mặt Trời là ngày, nửa kia là đêm"
+   },
+   "hoi": "Mặt Trời luôn chiếu sáng. Vậy vì sao ta có đêm?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Mặt Trời có tắt không?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Mặt Trời chiếu sáng được bao nhiêu?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ngay_dem.png",
+    "mo_ta": "Một nửa Trái Đất hướng về Mặt Trời là ngày, nửa kia là đêm"
+   },
+   "the": [
+    {
+     "ten": "Tự quay quanh trục",
+     "noi": "Trái Đất quay từ tây sang đông, một vòng khoảng 24 giờ."
+    },
+    {
+     "ten": "Ngày và đêm",
+     "noi": "Nửa được chiếu sáng là ngày, nửa trong bóng tối là đêm."
+    }
+   ],
+   "chot": "Trái Đất hình cầu và tự quay nên ngày đêm nối tiếp nhau",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nói ban đêm Mặt Trời tắt hoặc đi ngủ."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Thử bỏ đi một điều kiện",
+   "cot": [
+    "Trái Đất",
+    "Có ngày và đêm không?",
+    "Có nối tiếp mỗi 24 giờ không?"
+   ],
+   "dong": [
+    [
+     "Hình cầu, không tự quay",
+     "Có",
+     "Không"
+    ],
+    [
+     "Hình cầu, tự quay",
+     "Có",
+     "Có"
+    ]
+   ],
+   "nhan_manh": [
+    1
+   ],
+   "chot": "Hai điều kiện, hai vai trò khác nhau",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Tưởng tượng Trái Đất khác đi để thấy vai trò của từng điều kiện."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Một vòng hết bao lâu?",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn thành phố trên trục giờ",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/truc_gio.png",
+    "mo_ta": "Trục giờ: Niu Oóc −5, Luân Đôn 0, Hà Nội +7, Tô-ky-ô +9"
+   },
+   "the": [
+    {
+     "ten": "Khu vực giờ",
+     "noi": "Bề mặt Trái Đất chia thành 24 khu vực, mỗi khu vực rộng 15 độ kinh tuyến."
+    },
+    {
+     "ten": "Giờ gốc",
+     "noi": "Khu vực giờ số 0 có đường kinh tuyến gốc đi qua. Việt Nam ở khu vực giờ số 7."
+    }
+   ],
+   "chot": "24 khu vực giờ, Việt Nam ở khu vực giờ số 7",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Nghĩ rằng giờ của Tô-ky-ô chậm hơn Hà Nội vì ở xa hơn."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Khi giờ gốc là 5 giờ sáng",
+   "cot": [
+    "Thành phố",
+    "Khu vực giờ",
+    "Phép tính",
+    "Giờ tại đó"
+   ],
+   "dong": [
+    [
+     "Luân Đôn",
+     "0",
+     "5 + 0",
+     "5 giờ"
+    ],
+    [
+     "Hà Nội",
+     "+7",
+     "5 + 7",
+     "12 giờ"
+    ],
+    [
+     "Tô-ky-ô",
+     "+9",
+     "5 + 9",
+     "14 giờ"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Đi về phía đông thì cộng thêm giờ",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Lấy giờ gốc cộng với số khu vực giờ."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Vì sao mỗi nơi một giờ?",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Giờ Việt Nam",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn bước tính giờ",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Đọc hai khu vực giờ",
+     "Trừ để có độ lệch",
+     "Đông thì cộng, tây thì trừ",
+     "Kiểm tra có đổi ngày không"
+    ],
+    "mo_ta": "Đọc hai khu vực giờ → Trừ để có độ lệch → Đông thì cộng, tây thì trừ → Kiểm tra có đổi ngày không"
+   },
+   "the": [
+    {
+     "ten": "Tìm độ lệch",
+     "noi": "Lấy hai số khu vực giờ trừ cho nhau."
+    },
+    {
+     "ten": "Cộng hay trừ",
+     "noi": "Nơi cần tính ở phía đông thì cộng, ở phía tây thì trừ."
+    }
+   ],
+   "chot": "Phía đông cộng, phía tây trừ, nhớ xem có đổi ngày",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Từ +7 tới −5 mà tính lệch 2 giờ. Phải là 7 − (−5) = 12."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Hà Nội đang 8 giờ sáng thứ Hai",
+   "cot": [
+    "Thành phố",
+    "Độ lệch với Hà Nội",
+    "Phép tính",
+    "Kết quả"
+   ],
+   "dong": [
+    [
+     "Tô-ky-ô (+9)",
+     "2 giờ, phía đông",
+     "8 + 2",
+     "10 giờ thứ Hai"
+    ],
+    [
+     "Luân Đôn (0)",
+     "7 giờ, phía tây",
+     "8 − 7",
+     "1 giờ thứ Hai"
+    ],
+    [
+     "Niu Oóc (−5)",
+     "12 giờ, phía tây",
+     "8 − 12 + 24",
+     "20 giờ Chủ nhật"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Kết quả âm thì cộng 24 và lùi một ngày",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Tính giờ ở ba thành phố khác."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Trả lời em nhỏ thế nào cho đúng?",
+   "hai": [
+    {
+     "ten": "Đúng",
+     "noi": [
+      "• Mặt Trời vẫn chiếu sáng",
+      "• Trái Đất quay, chỗ ta khuất ánh sáng",
+      "• Nửa kia đang là ngày"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Sai",
+     "noi": [
+      "• Mặt Trời đi ngủ",
+      "• Mặt Trời tắt",
+      "• Mặt Trời quay vòng quanh Trái Đất"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Trái Đất quay, không phải Mặt Trời tắt",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Cộng hay trừ?",
+   "cau": 5
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người tra",
+     "noi": "Đọc khu vực giờ trên trục."
+    },
+    {
+     "ten": "Bạn 2: Người tính",
+     "noi": "Cộng hoặc trừ, viết phép tính."
+    },
+    {
+     "ten": "Bạn 3: Người soát",
+     "noi": "Kiểm tra có đổi ngày không."
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Hẹn một cuộc gọi",
+   "buoc": [
+    {
+     "ten": "Chọn một thành phố, tra khu vực giờ của thành phố đó."
+    },
+    {
+     "ten": "Tính giờ bên đó cho ít nhất 3 giờ khác nhau ở Việt Nam."
+    },
+    {
+     "ten": "Chọn một giờ gọi và nói vì sao tiện cho cả hai."
+    },
+    {
+     "ten": "Viết tin nhắn hẹn có ghi rõ giờ và thứ của cả hai nơi."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Bạn muốn gọi cho một người ở nước ngoài. Giờ gọi phải tiện cho cả hai bên, không ai phải thức khuya."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Trái Đất hình cầu và tự quay nên ngày đêm nối tiếp nhau",
+    "24 khu vực giờ, Việt Nam ở khu vực giờ số 7",
+    "Phía đông cộng, phía tây trừ, nhớ xem có đổi ngày"
+   ],
+   "chot": "Phía đông đón ngày mới trước",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Vì sao mỗi nơi một giờ?",
+   "loi": "Ở Hà Nội đang là mười hai giờ trưa. Cùng lúc đó, một bạn ở Luân Đôn mới năm giờ sáng. Vì sao lại như vậy? Câu trả lời nằm ở chuyển động của Trái Đất.",
+   "y": [
+    "Địa lí 6"
+   ]
+  },
+  {
+   "tieu_de": "Một nửa sáng, một nửa tối",
+   "loi": "Trái Đất có dạng hình cầu. Vì vậy, Mặt Trời chỉ chiếu sáng được một nửa. Nửa sáng là ngày. Nửa tối là đêm. Mặt Trời không hề tắt.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ngay_dem.png",
+    "mo_ta": "Một nửa Trái Đất hướng về Mặt Trời là ngày, nửa kia là đêm"
+   }
+  },
+  {
+   "tieu_de": "Hai điều kiện",
+   "loi": "Nếu Trái Đất không tự quay, vẫn có ngày và đêm, nhưng chúng không nối tiếp nhau mỗi hai mươi bốn giờ. Nhờ tự quay từ tây sang đông, mọi nơi lần lượt đi qua vùng sáng, rồi vùng tối.",
+   "bang": {
+    "cot": [
+     "Trái Đất",
+     "Có ngày và đêm không?",
+     "Có nối tiếp mỗi 24 giờ không?"
+    ],
+    "dong": [
+     [
+      "Hình cầu, không tự quay",
+      "Có",
+      "Không"
+     ],
+     [
+      "Hình cầu, tự quay",
+      "Có",
+      "Có"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Chia giờ",
+   "loi": "Trái Đất quay một vòng ba trăm sáu mươi độ trong hai mươi bốn giờ. Chia ra, mỗi giờ quay được mười lăm độ. Người ta chia bề mặt Trái Đất thành hai mươi bốn khu vực giờ.",
+   "cong_thuc": "360° : 24 giờ = 15° mỗi giờ"
+  },
+  {
+   "tieu_de": "Trục giờ",
+   "loi": "Luân Đôn ở khu vực giờ số không. Hà Nội ở khu vực giờ số bảy. Tô ky ô là số chín. Càng về phía đông, ngày mới tới càng sớm. Đi về phía đông thì cộng, đi về phía tây thì trừ.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/truc_gio.png",
+    "mo_ta": "Trục giờ: Niu Oóc −5, Luân Đôn 0, Hà Nội +7, Tô-ky-ô +9"
+   }
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Bây giờ thử nhé. Hà Nội là tám giờ sáng thứ Hai. Niu Oóc ở khu vực giờ âm năm. Bên đó là mấy giờ, thứ mấy? Tạm dừng để tính.",
+   "thu": "Hà Nội 8 giờ sáng thứ Hai. Niu Oóc (−5) là mấy giờ, thứ mấy?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Cùng kiểm tra",
+   "loi": "Từ bảy tới âm năm là mười hai giờ. Tám trừ mười hai được âm bốn. Cộng hai mươi bốn, được hai mươi giờ. Vì đã lùi qua nửa đêm, nên bên đó vẫn là tối Chủ nhật.",
+   "bang": {
+    "cot": [
+     "Thành phố",
+     "Độ lệch với Hà Nội",
+     "Phép tính",
+     "Kết quả"
+    ],
+    "dong": [
+     [
+      "Tô-ky-ô (+9)",
+      "2 giờ, phía đông",
+      "8 + 2",
+      "10 giờ thứ Hai"
+     ],
+     [
+      "Luân Đôn (0)",
+      "7 giờ, phía tây",
+      "8 − 7",
+      "1 giờ thứ Hai"
+     ],
+     [
+      "Niu Oóc (−5)",
+      "12 giờ, phía tây",
+      "8 − 12 + 24",
+      "20 giờ Chủ nhật"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Bốn bước tính giờ",
+   "loi": "Đọc hai khu vực giờ. Trừ để có độ lệch. Phía đông thì cộng, phía tây thì trừ. Cuối cùng, kiểm tra xem có đổi ngày hay không. Nhiều bạn hay quên bước này.",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Đọc hai khu vực giờ",
+     "Trừ để có độ lệch",
+     "Đông thì cộng, tây thì trừ",
+     "Kiểm tra có đổi ngày không"
+    ],
+    "mo_ta": "Đọc hai khu vực giờ → Trừ để có độ lệch → Đông thì cộng, tây thì trừ → Kiểm tra có đổi ngày không"
+   }
+  },
+  {
+   "tieu_de": "Trả lời em nhỏ",
+   "loi": "Nếu em nhỏ hỏi buổi tối Mặt Trời đi đâu, đừng nói Mặt Trời đi ngủ. Hãy nói: Mặt Trời vẫn chiếu sáng, còn chỗ mình đã quay sang phía tối.",
+   "so_sanh": [
+    {
+     "ten": "Đúng",
+     "y": [
+      "Mặt Trời vẫn chiếu sáng",
+      "Trái Đất quay, chỗ ta khuất ánh sáng",
+      "Nửa kia đang là ngày"
+     ]
+    },
+    {
+     "ten": "Sai",
+     "y": [
+      "Mặt Trời đi ngủ",
+      "Mặt Trời tắt",
+      "Mặt Trời quay vòng quanh Trái Đất"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Lần tới khi gọi cho người thân ở xa, bạn hãy tính giờ bên đó trước nhé. Đừng gọi lúc họ đang ngủ.",
+   "buoc": [
+    "Hình cầu và tự quay: ngày đêm nối tiếp",
+    "24 khu vực giờ, Việt Nam số 7",
+    "Đông cộng, tây trừ, nhớ xem đổi ngày"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Trái Đất tự quay một vòng hết khoảng bao lâu?",
+   "dung": "24 giờ",
+   "sai": [
+    "12 giờ",
+    "7 giờ",
+    "365 ngày"
+   ],
+   "giai": "365 ngày là thời gian quay quanh Mặt Trời."
+  },
+  {
+   "k": "mc",
+   "hoi": "Lúc nào cũng có một nửa Trái Đất được chiếu sáng vì sao?",
+   "dung": "Trái Đất có dạng hình cầu",
+   "sai": [
+    "Trái Đất quay quanh Mặt Trăng",
+    "Mặt Trời nhỏ hơn Trái Đất",
+    "Có nhiều mây"
+   ],
+   "giai": "Ánh sáng chỉ tới được một nửa hình cầu."
+  },
+  {
+   "k": "mc",
+   "hoi": "Nếu Trái Đất không tự quay, điều gì xảy ra với ngày đêm?",
+   "dung": "Vẫn có ngày và đêm nhưng không nối tiếp mỗi 24 giờ",
+   "sai": [
+    "Toàn bộ là đêm",
+    "Toàn bộ là ngày",
+    "Không có gì thay đổi"
+   ],
+   "giai": "Nửa sáng sẽ sáng rất lâu."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vì sao Tô-ky-ô đón ngày mới sớm hơn Hà Nội?",
+   "dung": "Tô-ky-ô ở phía đông hơn",
+   "sai": [
+    "Tô-ky-ô lạnh hơn",
+    "Tô-ky-ô đông dân hơn",
+    "Tô-ky-ô ở gần Mặt Trời hơn"
+   ],
+   "giai": "Trái Đất quay từ tây sang đông."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bề mặt Trái Đất chia thành bao nhiêu khu vực giờ?",
+   "dung": "24",
+   "sai": [
+    "12",
+    "7",
+    "360"
+   ],
+   "giai": "Mỗi khu vực ứng với một giờ."
+  },
+  {
+   "k": "mc",
+   "hoi": "Giờ gốc là 10 giờ. Hà Nội lúc đó là mấy giờ?",
+   "dung": "17 giờ",
+   "sai": [
+    "3 giờ",
+    "10 giờ",
+    "15 giờ"
+   ],
+   "giai": "10 + 7 = 17."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hà Nội 9 giờ. Luân Đôn (giờ số 0) là mấy giờ?",
+   "dung": "2 giờ",
+   "sai": [
+    "16 giờ",
+    "9 giờ",
+    "7 giờ"
+   ],
+   "giai": "9 − 7 = 2."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hai nơi cách nhau 45 độ kinh tuyến thì lệch nhau mấy giờ?",
+   "dung": "3 giờ",
+   "sai": [
+    "45 giờ",
+    "15 giờ",
+    "4 giờ"
+   ],
+   "giai": "45 : 15 = 3."
+  },
+  {
+   "k": "mc",
+   "hoi": "Đường kinh tuyến gốc đi qua khu vực giờ nào?",
+   "dung": "Số 0",
+   "sai": [
+    "Số 7",
+    "Số 12",
+    "Số 24"
+   ],
+   "giai": "Khu vực giờ số 0 là giờ gốc."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bay từ Hà Nội tới Tô-ky-ô, phải chỉnh đồng hồ thế nào?",
+   "dung": "Nhanh lên 2 giờ",
+   "sai": [
+    "Chậm lại 2 giờ",
+    "Nhanh lên 9 giờ",
+    "Không cần chỉnh"
+   ],
+   "giai": "Tô-ky-ô ở phía đông, lệch 9 − 7 = 2 giờ."
+  },
+  {
+   "k": "ma",
+   "hoi": "Điều nào đúng về chuyển động tự quay của Trái Đất?",
+   "dung": [
+    "Hướng từ tây sang đông",
+    "Một vòng khoảng 24 giờ"
+   ],
+   "sai": [
+    "Hướng từ đông sang tây",
+    "Một vòng khoảng 365 ngày"
+   ],
+   "giai": "365 ngày là một vòng quanh Mặt Trời."
+  },
+  {
+   "k": "ma",
+   "hoi": "Hệ quả nào do Trái Đất tự quay?",
+   "dung": [
+    "Ngày đêm nối tiếp nhau",
+    "Các nơi có giờ khác nhau"
+   ],
+   "sai": [
+    "Trái Đất có dạng cầu",
+    "Mặt Trời phát sáng"
+   ],
+   "giai": "Hai điều sau không do tự quay."
+  },
+  {
+   "k": "ma",
+   "hoi": "Thành phố nào có giờ sớm hơn Luân Đôn (đón ngày mới trước)?",
+   "dung": [
+    "Hà Nội",
+    "Tô-ky-ô"
+   ],
+   "sai": [
+    "Niu Oóc",
+    "Không có thành phố nào"
+   ],
+   "giai": "Cả hai ở phía đông Luân Đôn."
+  },
+  {
+   "k": "ma",
+   "hoi": "Khi tính giờ, lúc nào phải đổi ngày?",
+   "dung": [
+    "Kết quả từ 24 trở lên",
+    "Kết quả nhỏ hơn 0"
+   ],
+   "sai": [
+    "Kết quả đúng 12",
+    "Kết quả bằng giờ ban đầu"
+   ],
+   "giai": "Một ngày có từ 0 giờ đến trước 24 giờ."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước tính giờ.",
+   "buoc": [
+    "Đọc khu vực giờ hai nơi",
+    "Tính độ lệch",
+    "Cộng hoặc trừ",
+    "Kiểm tra đổi ngày"
+   ],
+   "giai": "Có độ lệch rồi mới cộng trừ."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp theo thứ tự đón ngày mới, từ sớm tới muộn.",
+   "buoc": [
+    "Tô-ky-ô",
+    "Hà Nội",
+    "Luân Đôn",
+    "Niu Oóc"
+   ],
+   "giai": "Đi từ đông sang tây."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Trái Đất tự quay từ {0} sang {1}.",
+   "o": [
+    [
+     "tây",
+     "đông",
+     "bắc"
+    ],
+    [
+     "đông",
+     "tây",
+     "nam"
+    ]
+   ],
+   "giai": "Vì vậy phía đông đón Mặt Trời trước."
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành quy tắc.",
+   "mau": "Nơi cần tính ở phía đông thì {0}, ở phía tây thì {1}.",
+   "o": [
+    [
+     "cộng",
+     "trừ",
+     "nhân"
+    ],
+    [
+     "trừ",
+     "cộng",
+     "chia"
+    ]
+   ],
+   "giai": "Phía đông có giờ sớm hơn."
+  },
+  {
+   "k": "ds",
+   "hoi": "Ban đêm, Mặt Trời ngừng chiếu sáng.",
+   "dung": false,
+   "giai": "Mặt Trời vẫn chiếu nửa kia của Trái Đất."
+  },
+  {
+   "k": "ds",
+   "hoi": "Khi Hà Nội là 1 giờ sáng thứ Sáu, Luân Đôn vẫn là thứ Năm.",
+   "dung": true,
+   "giai": "1 − 7 = −6, tức 18 giờ thứ Năm."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/ngay_dem.png",
+   "mo_ta": "Một nửa Trái Đất hướng về Mặt Trời là ngày, nửa kia là đêm"
+  },
+  "the": [
+   {
+    "ten": "Ngày và đêm",
+    "noi": "Giải thích ngày đêm nối tiếp nhau"
+   },
+   {
+    "ten": "Tính giờ",
+    "noi": "Tính giờ ở nơi khác, chọn giờ gọi"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Quả địa cầu và đèn pin cho mỗi nhóm hoặc cả lớp.",
+  "Bản đồ các khu vực giờ trong sách giáo khoa hoặc atlat.",
+  "Miếng dán nhỏ để đánh dấu Việt Nam."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng trục giờ in sẵn, đếm từng bước thay vì tính."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Tìm giờ họp cho bốn thành phố, có Niu Oóc."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Hẹn một cuộc gọi",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Bạn muốn gọi cho một người ở nước ngoài. Giờ gọi phải tiện cho cả hai bên, không ai phải thức khuya.",
+  "nhiem_vu": [
+   "Chọn một thành phố, tra khu vực giờ của thành phố đó.",
+   "Tính giờ bên đó cho ít nhất 3 giờ khác nhau ở Việt Nam.",
+   "Chọn một giờ gọi và nói vì sao tiện cho cả hai.",
+   "Viết tin nhắn hẹn có ghi rõ giờ và thứ của cả hai nơi."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Tính giờ đúng",
+    "ma": [
+     "D1",
+     "K3"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Đúng cả 3 giờ, có đổi ngày khi cần."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Đúng giờ nhưng quên đổi ngày, hoặc sai một dòng."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Cộng trừ ngược chiều."
+     }
+    ]
+   },
+   {
+    "ten": "Chọn giờ hợp lý",
+    "ma": [
+     "U2"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Giờ gọi tiện cho cả hai, có lý do."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Tiện cho một bên, hoặc thiếu lý do."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Giờ gọi rơi vào giờ ngủ."
+     }
+    ]
+   },
+   {
+    "ten": "Giải thích",
+    "ma": [
+     "U1",
+     "D2"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Nói được vì sao hai nơi khác giờ, dựa vào tự quay."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Có nhắc tự quay nhưng chưa nối với giờ."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không giải thích được."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Lập bảng trước, viết tin nhắn sau.",
+   "Ghi cả hai giờ để người nhận không phải tính."
+  ],
+  "tu_kiem": [
+   "Có ghi khu vực giờ của thành phố.",
+   "Đã kiểm tra đổi ngày.",
+   "Tin nhắn có đủ giờ và thứ của hai nơi."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Chọn thành phố ở châu Á."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Chọn thành phố ở châu Mỹ, có đổi ngày."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "Hẹn ba người ở ba khu vực giờ."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Bảng giờ",
+   "cau": [
+    "Thành phố và khu vực giờ:",
+    "Ba giờ tôi đã tính:"
+   ],
+   "dong": 4
+  },
+  {
+   "ten": "Giờ tôi chọn",
+   "cau": [
+    "Giờ gọi:",
+    "Tiện cho cả hai vì:"
+   ],
+   "dong": 3
+  },
+  {
+   "ten": "Tin nhắn hẹn",
+   "cau": [
+    "Viết tin nhắn:",
+    "Hai nơi khác giờ vì:"
+   ],
+   "dong": 3
+  }
+ ],
+ "so_tay": {
+  "ten": "Hẹn gọi cho cô ở Pa-ri",
+  "gioi_thieu": "Pa-ri ở khu vực giờ +1 vào mùa đông. Ta tìm giờ gọi từng bước.",
+  "phan": [
+   {
+    "ten": "Tìm độ lệch",
+    "y": [
+     "Việt Nam +7, Pa-ri +1"
+    ],
+    "ket_qua": "7 − 1 = 6 giờ. Pa-ri ở phía tây.",
+    "cua_ban": "Thành phố của bạn lệch mấy giờ?"
+   },
+   {
+    "ten": "Lập bảng",
+    "y": [
+     "Trừ 6 cho ba giờ ở Việt Nam"
+    ],
+    "ket_qua": "9 giờ → 3 giờ; 15 giờ → 9 giờ; 20 giờ → 14 giờ.",
+    "cua_ban": "Ba giờ bạn thử là gì?"
+   },
+   {
+    "ten": "Chọn giờ",
+    "y": [
+     "Bỏ giờ rơi vào giờ ngủ"
+    ],
+    "ket_qua": "Chọn 20 giờ Việt Nam, Pa-ri là 14 giờ.",
+    "cua_ban": "Giờ nào tiện cho cả hai?"
+   },
+   {
+    "ten": "Viết tin nhắn",
+    "y": [
+     "Ghi cả hai giờ và thứ"
+    ],
+    "ket_qua": "Con gọi cô lúc 20 giờ thứ Bảy ở Việt Nam, tức 14 giờ thứ Bảy bên cô nhé.",
+    "cua_ban": "Người nhận có phải tự tính không?"
+   }
+  ]
+ }
+}

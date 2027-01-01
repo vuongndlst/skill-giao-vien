@@ -2,15 +2,15 @@
 
 Thầy cô đưa tài liệu một lần. Claude dựng một tuần, một chương hoặc cả khóa rồi đưa lên Canvas ở trạng thái nháp. Thầy cô duyệt và tự bấm Publish.
 
-**[Mở trang tự học từng bước](https://vuongndlst.github.io/skill-giao-vien/)**: 9 bước có video ngắn, hình chụp thật, chỗ viết sẵn câu yêu cầu và hai bài mẫu.
+**[Mở trang tự học từng bước](https://vuongndlst.github.io/skill-giao-vien/)**: 9 bước có video ngắn, hình chụp thật, [kho mẫu câu lệnh theo môn](https://vuongndlst.github.io/skill-giao-vien/#mau-cau) và [bài mẫu của 14 môn](https://vuongndlst.github.io/skill-giao-vien/#mau).
 
 Bộ sản phẩm của một tuần:
 
-- Trên máy: giáo án, slide PowerPoint, phiếu học tập, đáp án, rubric, phiếu báo cáo, sổ tay, Kahoot, video có lời đọc và phụ đề.
+- Trên máy: giáo án, slide PowerPoint (hoặc soạn thẳng trên Canva), phiếu học tập, đáp án, rubric, phiếu báo cáo, sổ tay, Kahoot, video có lời đọc và phụ đề.
 - Trên mạng: website tự học có chứng chỉ (GitHub Pages), video (YouTube, tùy chọn).
 - Trên Canvas: trang mục tiêu, trang từng chặng, bài nhóm, đáp án, bài cá nhân có rubric, quiz. Tất cả ở trạng thái chưa công bố để thầy cô duyệt.
 
-Dùng được cho mọi môn. Có sẵn hai bài mẫu: Tin học 10 và Khoa học tự nhiên 7.
+Dùng được cho mọi môn. Có bài mẫu của 14 môn: Toán, Vật lí, Hóa học, Khoa học tự nhiên, Tin học, Công nghệ, Ngữ văn, Tiếng Anh, Lịch sử, Địa lí, Giáo dục công dân, Mĩ thuật, Âm nhạc, Giáo dục thể chất. Trừ Tin học 10, đây là bài làm thử, chưa dạy trên lớp.
 
 ## Cài đặt: làm một lần
 
@@ -23,6 +23,7 @@ Dùng được cho mọi môn. Có sẵn hai bài mẫu: Tin học 10 và Khoa h
 | Extension Claude in Chrome | [Chrome Web Store](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn) |
 | Tài khoản GitHub, để đăng website | [github.com/signup](https://github.com/signup) |
 | Kênh YouTube, để đăng video | Tùy chọn |
+| Tài khoản Canva, nếu muốn làm slide trên Canva | Tùy chọn. Trong Claude mở **Settings > Connectors > Canva** |
 
 **2. Dán câu này vào mục Code của ứng dụng Claude**
 
@@ -54,12 +55,13 @@ Ba cách này chỉ cài skill. Lần đầu dùng, Claude sẽ cài tiếp gi�
 
 </details>
 
-## Ba câu cần chốt trước
+## Bốn câu cần chốt trước
 
 | Câu hỏi | Chọn |
 |---|---|
 | Tôi cần làm bao nhiêu? | Một tuần, một chương, hoặc cả khóa |
 | Học sinh cần nhìn thấy gì thì mới hiểu? | Bước, công thức, bảng: video người que, có sẵn. Tế bào, bản đồ, máy móc: [explainer-video](https://github.com/doorlessai/explainer-video) |
+| Slide làm ở đâu? | PowerPoint, có sẵn. Hoặc Canva: kết nối một lần, Claude soạn thẳng trong tài khoản của thầy cô |
 | Môn của tôi có việc gì đặc thù? | Có thì nhờ Claude dùng [find-skills](https://github.com/vercel-labs/skills) tìm thêm, thầy cô chọn rồi mới cài |
 
 ## Dùng mỗi tuần
@@ -85,6 +87,15 @@ Làm trọn bài đầu tiên, tôi duyệt xong thì làm lần lượt các b�
 ```
 
 Dừng giữa chừng thì hôm sau mở lại thư mục và gửi: `Làm tiếp khóa trong thư mục này.`
+
+### Làm slide trên Canva
+
+```
+Soạn slide bài [Định lí Pythagore, Toán 8] thẳng trên Canva của tôi. Cho tôi duyệt dàn ý từng slide trước.
+Giữ nguyên câu chữ và con số trong giáo án. Xong thì xem lại từng trang, xóa trang trắng, rồi gửi tôi link.
+```
+
+Canva (canva.com) là trang làm slide, Canvas là lớp học trực tuyến. Đã thử với một bài 6 slide. Hình do Canva vẽ mới nên thầy cô cần xem kỹ.
 
 Hướng dẫn có hình: [PDF từng bước](huong-dan/Huong_dan_tung_buoc.pdf) · [Video](huong-dan/Video_huong_dan.mp4).
 

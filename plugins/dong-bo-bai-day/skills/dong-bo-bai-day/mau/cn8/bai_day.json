@@ -1,0 +1,1896 @@
+{
+ "ma": "CN8",
+ "mon": "Công nghệ",
+ "lop": "8",
+ "ten": "Hình chiếu vuông góc",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Chỉ gửi một tờ giấy, làm sao người thợ làm đúng món đồ bạn nghĩ trong đầu?",
+ "san_pham": "Cuối bài, bạn vẽ được ba hình chiếu của một vật đơn giản để người khác dựng lại đúng vật đó.",
+ "muc_tieu": {
+  "K": [
+   "Nêu tên và hướng nhìn của ba hình chiếu.",
+   "Nêu đúng vị trí ba hình chiếu trên bản vẽ.",
+   "Phân biệt nét liền đậm, nét liền mảnh, nét đứt mảnh."
+  ],
+  "U": {
+   "generalization": "Mỗi hình chiếu chỉ cho biết hai kích thước, nên cần nhiều hình chiếu đặt đúng vị trí để người đọc hình dung trọn một vật thể.",
+   "khai_niem": [
+    {
+     "ten": "Biểu diễn (Representation)",
+     "cau_hoi": "Một hình chiếu có đủ để biết hình dạng của vật không?"
+    },
+    {
+     "ten": "Quy ước (Convention)",
+     "cau_hoi": "Điều gì xảy ra nếu mỗi người tự đặt hình chiếu theo ý mình?"
+    }
+   ]
+  },
+  "D": [
+   "Đọc ba hình chiếu và chọn đúng vật thể.",
+   "Vẽ ba hình chiếu của một vật thể khối đơn giản."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Công nghệ lớp 8",
+ "ds_lop": [
+  "8A1",
+  "8A2",
+  "8A3",
+  "8A4",
+  "8A5",
+  "8A6"
+ ],
+ "chang": [
+  {
+   "ten": "Nhìn từ ba phía",
+   "phut": 25,
+   "y_chinh": "Đứng nhìn từ trước, bằng từ trên, cạnh từ trái",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Đoán vật qua cái bóng",
+     "tieu_de": "Một cái bóng có đủ không?",
+     "mo_ta": "Đoán trước khi học, chưa cần đúng.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Chiếu đèn vào một vật giấu sau màn, bóng của nó là hình chữ nhật. Vật đó có thể là gì?",
+     "buoc": [
+      "Mỗi bạn kể ba vật có bóng chữ nhật.",
+      "Bóng thứ hai (chiếu từ trên) là hình tròn. Loại bớt vật nào?",
+      "Viết: cần mấy cái bóng thì chắc chắn?"
+     ],
+     "phan_viec": "Một bạn ghi danh sách, hai bạn phản biện.",
+     "ket_qua": "Danh sách trước và sau khi có bóng thứ hai.",
+     "goi_y": [
+      "Lon nước, cuốn sách, hộp sữa cho bóng gì?",
+      "Chiếu từ trên xuống, lon nước cho bóng gì?"
+     ],
+     "mau_cau": [
+      "Bóng thứ nhất cho nhóm mình ... khả năng. Bóng thứ hai loại được ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Bóng",
+        "Có thể là"
+       ],
+       "dong": [
+        [
+         "Chữ nhật (từ trước)",
+         "Lon nước, cuốn sách, hộp sữa"
+        ],
+        [
+         "Thêm: tròn (từ trên)",
+         "Lon nước"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Thêm một hướng nhìn thì bớt được nhiều khả năng."
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Ba hình nói lên một vật",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Hình chiếu vuông góc",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Đọc và bắt lỗi bản vẽ",
+   "phut": 30,
+   "y_chinh": "Cạnh thấy dùng nét liền đậm, cạnh khuất dùng nét đứt",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Bản vẽ này sai ở đâu?",
+     "tieu_de": "Bắt lỗi bản vẽ",
+     "mo_ta": "Dùng kích thước chung để tìm lỗi.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Một bạn vẽ ba hình chiếu của khối hộp dài 70, rộng 40, cao 30 (mm). Người thợ nói không làm được.",
+     "buoc": [
+      "Kiểm tra từng cặp kích thước chung.",
+      "Kiểm tra vị trí từng hình.",
+      "Viết lại bảng đúng."
+     ],
+     "phan_viec": "Một bạn soát dài, một bạn soát rộng, một bạn soát cao.",
+     "ket_qua": "Hai lỗi và bảng đã sửa.",
+     "goi_y": [
+      "Hình chiếu bằng phải cho biết kích thước nào?",
+      "Hình chiếu cạnh đặt bên nào?"
+     ],
+     "mau_cau": [
+      "Lỗi 1: ... vì ... . Lỗi 2: ... vì ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Hình",
+        "Kích thước đúng",
+        "Vị trí đúng"
+       ],
+       "dong": [
+        [
+         "Đứng",
+         "70 × 30",
+         "Góc trên bên trái"
+        ],
+        [
+         "Bằng",
+         "70 × 40",
+         "Dưới hình đứng"
+        ],
+        [
+         "Cạnh",
+         "40 × 30",
+         "Bên phải hình đứng"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Hình bằng thiếu chiều rộng 40, nên hai hình bằng và cạnh không khớp."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Hình",
+       "Kích thước bạn ấy vẽ",
+       "Vị trí"
+      ],
+      "dong": [
+       [
+        "Đứng",
+        "70 × 30",
+        "Góc trên bên trái"
+       ],
+       [
+        "Bằng",
+        "70 × 30",
+        "Dưới hình đứng"
+       ],
+       [
+        "Cạnh",
+        "40 × 30",
+        "Bên trái hình đứng"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Vẽ để người khác làm được",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn vẽ được ba hình chiếu của một vật đơn giản để người khác dựng lại đúng vật đó.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Bản vẽ gửi người thợ",
+     "mo_ta": "Vẽ ba hình chiếu của một vật thật trong nhà.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Chiếu bóng một lon nước lên màn. Hỏi: đây là vật gì?",
+   "hs": "Đoán vật, loại dần theo nhóm 3.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Đặt khối bậc thang lên bàn, cho nhìn từ ba phía. Chiếu video.",
+   "hs": "Gọi tên hình chiếu, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Vẽ mẫu một hình, gióng sang hai hình kia.",
+   "hs": "Làm phiếu, bắt lỗi bản vẽ theo nhóm.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Giao bài vẽ. Nhắc vẽ mờ trước, tô đậm sau.",
+   "hs": "Chọn vật, đo, vẽ ba hình chiếu.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Đổi bản vẽ, đoán vật của bạn.",
+   "hs": "Sửa câu đầu bài, trả lời hỏi nhanh.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Ba hướng nhìn",
+   "ten_ngan": "Hướng nhìn",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Nối đúng hướng nhìn với hình chiếu",
+   "khoi_dong": "Nhìn thẳng từ trên xuống một chiếc ly, bạn thấy hình gì?",
+   "dinh_nghia": [
+    {
+     "ten": "Hình chiếu vuông góc",
+     "html": "Hình nhận được khi <b>chiếu vật lên một mặt phẳng</b> bằng các tia vuông góc với mặt phẳng đó."
+    },
+    {
+     "ten": "Ba hình chiếu",
+     "html": "<b>Đứng</b>: nhìn từ trước. <b>Bằng</b>: nhìn từ trên. <b>Cạnh</b>: nhìn từ trái."
+    }
+   ],
+   "y": [
+    "Hình chiếu đứng cho biết chiều dài và chiều cao.",
+    "Hình chiếu bằng cho biết chiều dài và chiều rộng.",
+    "Hình chiếu cạnh cho biết chiều rộng và chiều cao."
+   ],
+   "nhan_manh": "Trước → đứng. Trên → bằng. Trái → cạnh",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/vat_the.png",
+    "mo_ta": "Khối bậc thang dài 60, rộng 30, cao 40 với ba hướng nhìn"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: khối bậc thang 60 × 30 × 40 mm",
+    "de": "Xem hình khối có một bậc bên phải.",
+    "cot": [
+     "Hướng nhìn",
+     "Hình chiếu",
+     "Thấy hình gì",
+     "Kích thước"
+    ],
+    "dong": [
+     [
+      "Từ trước",
+      "Đứng",
+      "Hình chữ L",
+      "60 × 40"
+     ],
+     [
+      "Từ trên",
+      "Bằng",
+      "Chữ nhật có một vạch giữa",
+      "60 × 30"
+     ],
+     [
+      "Từ trái",
+      "Cạnh",
+      "Chữ nhật",
+      "30 × 40"
+     ]
+    ],
+    "ket_luan": "Mỗi hình chỉ có hai kích thước"
+   },
+   "loi_hay_gap": [
+    "Vẽ hình chiếu như ảnh chụp, có chiều sâu. Hình chiếu vuông góc là hình phẳng.",
+    "Nhầm hình chiếu bằng là nhìn từ dưới lên."
+   ],
+   "tom_tat": "Đứng nhìn từ trước, bằng từ trên, cạnh từ trái",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Hình chiếu bằng có hướng nhìn từ đâu?",
+     "dung": "Từ trên xuống",
+     "sai": [
+      "Từ trước tới",
+      "Từ trái sang",
+      "Từ dưới lên"
+     ],
+     "giai": "Bằng ứng với nhìn từ trên.",
+     "goi_y": "Tưởng tượng bạn đứng ở tầng hai nhìn xuống."
+    },
+    {
+     "k": "mc",
+     "hoi": "Hình chiếu đứng cho biết hai kích thước nào?",
+     "dung": "Dài và cao",
+     "sai": [
+      "Dài và rộng",
+      "Rộng và cao",
+      "Chỉ chiều cao"
+     ],
+     "giai": "Nhìn từ trước thì không thấy chiều rộng (chiều sâu).",
+     "goi_y": "Nhìn thẳng vào mặt trước, chiều nào bị che?"
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Nhìn từ đâu?",
+     "huong_dan": "Chọn hình chiếu cho mỗi mô tả của khối bậc thang.",
+     "nhom": [
+      "Hình chiếu đứng",
+      "Hình chiếu bằng",
+      "Hình chiếu cạnh"
+     ],
+     "goi_y": "Hỏi: hình này cho biết hai kích thước nào?",
+     "muc": [
+      {
+       "cau": "Thấy hình chữ L",
+       "nhom": "Hình chiếu đứng",
+       "vi_sao": "Nhìn từ trước mới thấy bậc thang."
+      },
+      {
+       "cau": "Cho biết dài và rộng",
+       "nhom": "Hình chiếu bằng",
+       "vi_sao": "Nhìn từ trên xuống."
+      },
+      {
+       "cau": "Cho biết rộng và cao",
+       "nhom": "Hình chiếu cạnh",
+       "vi_sao": "Nhìn từ trái."
+      },
+      {
+       "cau": "Chữ nhật có một vạch ở giữa",
+       "nhom": "Hình chiếu bằng",
+       "vi_sao": "Vạch đó là mép của bậc."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Đặt đúng chỗ",
+   "ten_ngan": "Vị trí",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Sắp ba hình chiếu đúng vị trí",
+   "khoi_dong": "Ba hình chiếu đặt lung tung trên giấy. Người thợ có biết hình nào nhìn từ đâu không?",
+   "dinh_nghia": [
+    {
+     "ten": "Vị trí ba hình",
+     "html": "Hình chiếu bằng ở <b>dưới</b>, hình chiếu cạnh ở <b>bên phải</b> hình chiếu đứng."
+    },
+    {
+     "ten": "Đường gióng",
+     "html": "Nét mảnh nối các điểm tương ứng để ba hình <b>thẳng hàng</b>."
+    }
+   ],
+   "y": [
+    "Vẽ hình chiếu đứng trước.",
+    "Gióng thẳng xuống để có chiều dài cho hình chiếu bằng.",
+    "Gióng ngang sang để có chiều cao cho hình chiếu cạnh."
+   ],
+   "nhan_manh": "Đứng ở trên bên trái, bằng ở dưới, cạnh ở bên phải",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_hinh_chieu.png",
+    "mo_ta": "Ba hình chiếu của khối bậc thang đặt đúng vị trí"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: kiểm tra ba hình có khớp nhau không",
+    "de": "Kích thước chung phải bằng nhau.",
+    "cot": [
+     "Hai hình",
+     "Kích thước chung",
+     "Khối bậc thang"
+    ],
+    "dong": [
+     [
+      "Đứng và bằng",
+      "Chiều dài",
+      "60 = 60"
+     ],
+     [
+      "Đứng và cạnh",
+      "Chiều cao",
+      "40 = 40"
+     ],
+     [
+      "Bằng và cạnh",
+      "Chiều rộng",
+      "30 = 30"
+     ]
+    ],
+    "ket_luan": "Một cặp không bằng nhau là bản vẽ sai"
+   },
+   "loi_hay_gap": [
+    "Đặt hình chiếu bằng lên trên hình chiếu đứng.",
+    "Hình chiếu cạnh cao hơn hình chiếu đứng vì không gióng."
+   ],
+   "tom_tat": "Bằng ở dưới, cạnh ở bên phải, ba hình thẳng hàng",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Trên bản vẽ, hình chiếu cạnh đặt ở đâu?",
+     "dung": "Bên phải hình chiếu đứng",
+     "sai": [
+      "Bên dưới hình chiếu đứng",
+      "Bên trái hình chiếu đứng",
+      "Đặt đâu cũng được"
+     ],
+     "giai": "Nhìn từ trái, nhưng hình đặt ở bên phải.",
+     "goi_y": "Bên dưới đã là chỗ của hình chiếu bằng."
+    },
+    {
+     "k": "mc",
+     "hoi": "Hình chiếu đứng dài 50 mm. Hình chiếu bằng phải dài bao nhiêu?",
+     "dung": "50 mm",
+     "sai": [
+      "25 mm",
+      "100 mm",
+      "Tùy người vẽ"
+     ],
+     "giai": "Hai hình có chung chiều dài.",
+     "goi_y": "Gióng thẳng từ hình đứng xuống."
+    }
+   ]
+  },
+  {
+   "ten": "Nét vẽ biết nói",
+   "ten_ngan": "Nét vẽ",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Chọn đúng loại nét",
+   "khoi_dong": "Có một lỗ khoan nằm khuất bên trong khối gỗ. Vẽ nó bằng nét gì?",
+   "dinh_nghia": [
+    {
+     "ten": "Nét liền đậm",
+     "html": "Dùng cho <b>cạnh thấy</b> và đường bao thấy."
+    },
+    {
+     "ten": "Nét đứt mảnh",
+     "html": "Dùng cho <b>cạnh khuất</b>, đường bao khuất."
+    }
+   ],
+   "y": [
+    "Nét liền mảnh: đường gióng, đường kích thước.",
+    "Nét gạch dài chấm mảnh: đường tâm, trục đối xứng.",
+    "Vẽ mờ trước, kiểm tra xong mới tô đậm."
+   ],
+   "nhan_manh": "Thấy: liền đậm. Khuất: đứt mảnh",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/net_ve.png",
+    "mo_ta": "Bốn loại nét vẽ và công dụng"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: chọn nét cho khối có lỗ khoan",
+    "de": "Khối hộp có một lỗ tròn khoan thẳng từ trên xuống.",
+    "cot": [
+     "Chi tiết",
+     "Ở hình nào",
+     "Loại nét"
+    ],
+    "dong": [
+     [
+      "Đường bao khối hộp",
+      "Cả ba hình",
+      "Liền đậm"
+     ],
+     [
+      "Miệng lỗ tròn",
+      "Hình chiếu bằng",
+      "Liền đậm"
+     ],
+     [
+      "Thành lỗ bên trong",
+      "Hình chiếu đứng",
+      "Đứt mảnh"
+     ],
+     [
+      "Trục của lỗ",
+      "Hình chiếu đứng",
+      "Gạch dài chấm mảnh"
+     ]
+    ],
+    "ket_luan": "Cùng một lỗ, mỗi hình dùng nét khác nhau"
+   },
+   "loi_hay_gap": [
+    "Bỏ qua cạnh khuất vì không nhìn thấy.",
+    "Tô đậm cả đường gióng làm bản vẽ rối."
+   ],
+   "tom_tat": "Cạnh thấy dùng nét liền đậm, cạnh khuất dùng nét đứt",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Cạnh khuất được vẽ bằng nét nào?",
+     "dung": "Nét đứt mảnh",
+     "sai": [
+      "Nét liền đậm",
+      "Nét liền mảnh",
+      "Không cần vẽ"
+     ],
+     "giai": "Nét đứt cho biết cạnh có thật nhưng bị che.",
+     "goi_y": "Nét này trông như bị ngắt quãng."
+    },
+    {
+     "k": "mc",
+     "hoi": "Đường kích thước được vẽ bằng nét nào?",
+     "dung": "Nét liền mảnh",
+     "sai": [
+      "Nét liền đậm",
+      "Nét đứt mảnh",
+      "Nét gạch dài chấm mảnh"
+     ],
+     "giai": "Nét mảnh để không lẫn với cạnh của vật.",
+     "goi_y": "Nó không phải cạnh của vật nên không tô đậm."
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Điền tên hình thấy được. Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1",
+    "D1"
+   ],
+   "dong": 0,
+   "dap_an": "Nón lá có hình chiếu bằng là hình tròn, đỉnh ở tâm.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Vật (đặt đứng)",
+     "Hình chiếu đứng",
+     "Hình chiếu bằng"
+    ],
+    "hang": [
+     [
+      "Lon nước (mẫu)",
+      "Chữ nhật",
+      "Hình tròn"
+     ],
+     [
+      "Hộp phấn",
+      "",
+      ""
+     ],
+     [
+      "Nón lá",
+      "",
+      ""
+     ],
+     [
+      "Quả bóng",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Lon nước (mẫu)",
+      "Chữ nhật",
+      "Hình tròn"
+     ],
+     [
+      "Hộp phấn",
+      "Chữ nhật",
+      "Chữ nhật"
+     ],
+     [
+      "Nón lá",
+      "Tam giác",
+      "Hình tròn"
+     ],
+     [
+      "Quả bóng",
+      "Hình tròn",
+      "Hình tròn"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Khối hộp dài 60, rộng 25, cao 35 (mm). Ghi kích thước từng hình chiếu.",
+   "ma": [
+    "K1",
+    "K2"
+   ],
+   "dong": 0,
+   "dap_an": "Kiểm tra: chung dài 60, chung cao 35, chung rộng 25.",
+   "bang": {
+    "dau": [
+     "Hình chiếu",
+     "Kích thước (mm)",
+     "Đặt ở đâu"
+    ],
+    "hang": [
+     [
+      "Đứng",
+      "",
+      ""
+     ],
+     [
+      "Bằng",
+      "",
+      ""
+     ],
+     [
+      "Cạnh",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Đứng",
+      "60 × 35",
+      "Góc trên bên trái"
+     ],
+     [
+      "Bằng",
+      "60 × 25",
+      "Dưới hình đứng"
+     ],
+     [
+      "Cạnh",
+      "25 × 35",
+      "Bên phải hình đứng"
+     ]
+    ]
+   }
+  },
+  {
+   "cau": "Vẽ ba hình chiếu của khối bậc thang trên slide, tỉ lệ 1:1, ra giấy kẻ ô.",
+   "ma": [
+    "D2",
+    "K3"
+   ],
+   "dong": 8,
+   "dap_an": "Đứng: chữ L 60 × 40. Bằng: 60 × 30 có vạch ở giữa. Cạnh: 30 × 40. Ba hình thẳng hàng.",
+   "phan": "Phần B. Vận dụng"
+  },
+  {
+   "cau": "Khoan một lỗ tròn đường kính 10 mm xuyên từ trên xuống ở phần thấp của khối. Bổ sung vào ba hình.",
+   "ma": [
+    "D2",
+    "U1",
+    "K3"
+   ],
+   "dong": 4,
+   "dap_an": "Hình bằng: đường tròn liền đậm. Hình đứng: hai nét đứt trong phần cao 20 mm. Hình cạnh: hai nét đứt trong phần cao 20 mm.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Lỗ hiện ra thế nào ở hình chiếu bằng?",
+    "Ở hai hình kia, thành lỗ thấy hay khuất?",
+    "Vẽ thêm đường tâm."
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Nhìn vật từ trước ta được hình chiếu nào?",
+   "dung": "Đứng",
+   "sai": [
+    "Bằng",
+    "Cạnh",
+    "Trục đo"
+   ],
+   "giai": "Hình chiếu đứng nhìn từ trước."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Nhìn vật từ trên ta được hình chiếu nào?",
+   "dung": "Bằng",
+   "sai": [
+    "Đứng",
+    "Cạnh",
+    "Phối cảnh"
+   ],
+   "giai": "Hình chiếu bằng nhìn từ trên."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Hình chiếu bằng nằm ở đâu so với hình chiếu đứng?",
+   "dung": "Bên dưới",
+   "sai": [
+    "Bên trên",
+    "Bên phải",
+    "Bên trái"
+   ],
+   "giai": "Theo quy ước đã học."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Nét đứt mảnh dùng để vẽ gì?",
+   "dung": "Cạnh khuất",
+   "sai": [
+    "Cạnh thấy",
+    "Đường kích thước",
+    "Khung tên"
+   ],
+   "giai": "Khuất nên nét ngắt quãng."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Đường bao thấy vẽ bằng nét nào?",
+   "dung": "Liền đậm",
+   "sai": [
+    "Đứt mảnh",
+    "Liền mảnh",
+    "Gạch dài chấm mảnh"
+   ],
+   "giai": "Phần thấy được thì tô đậm."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Hình chiếu đứng chữ nhật, hình chiếu bằng hình tròn. Vật là gì?",
+   "dung": "Hình trụ",
+   "sai": [
+    "Hình nón",
+    "Hình cầu",
+    "Hình hộp"
+   ],
+   "giai": "Lon nước là ví dụ."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Hình chiếu đứng tam giác, hình chiếu bằng hình tròn có tâm. Vật là gì?",
+   "dung": "Hình nón",
+   "sai": [
+    "Hình trụ",
+    "Hình chóp vuông",
+    "Hình cầu"
+   ],
+   "giai": "Nón lá là ví dụ gần giống."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Chỉ biết hình chiếu đứng là hình vuông. Kết luận nào đúng?",
+   "dung": "Chưa đủ để biết vật",
+   "sai": [
+    "Chắc chắn là hình lập phương",
+    "Chắc chắn là hình trụ",
+    "Vật không có chiều rộng"
+   ],
+   "giai": "Trụ và lập phương đều có thể cho hình vuông."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2"
+   ],
+   "hoi": "Vì sao mọi người phải theo cùng một cách đặt hình chiếu?",
+   "dung": "Để ai đọc cũng hiểu giống nhau",
+   "sai": [
+    "Để tiết kiệm mực in",
+    "Để vẽ nhanh hơn",
+    "Để bản vẽ trông đẹp hơn"
+   ],
+   "giai": "Quy ước giúp người vẽ và người làm hiểu nhau."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K2",
+    "D2"
+   ],
+   "hoi": "Hình chiếu đứng cao 35 mm. Hình chiếu cạnh phải cao bao nhiêu?",
+   "dung": "35 mm",
+   "sai": [
+    "70 mm",
+    "17,5 mm",
+    "Tùy ý"
+   ],
+   "giai": "Hai hình có chung chiều cao."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2"
+   ],
+   "hoi": "Khối hộp dài 80, rộng 50, cao 20 (mm). Diện tích hình chiếu bằng là bao nhiêu mm²?",
+   "so": 4000,
+   "giai": "80 × 50 = 4000."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2"
+   ],
+   "hoi": "Cùng khối đó, diện tích hình chiếu cạnh là bao nhiêu mm²?",
+   "so": 1000,
+   "giai": "50 × 20 = 1000."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1",
+    "K3"
+   ],
+   "hoi": "Hình chiếu đứng có hai nét đứt thẳng đứng, hình chiếu bằng có một đường tròn liền đậm bên trong. Vật có gì?",
+   "dung": "Một lỗ tròn khoan từ trên xuống",
+   "sai": [
+    "Một trụ tròn nhô lên trên",
+    "Một rãnh ở mặt trước",
+    "Hai lỗ ở hai bên"
+   ],
+   "giai": "Thành lỗ khuất khi nhìn từ trước. Trụ nhô lên thì hình chiếu đứng sẽ có nét liền."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Người thợ cần biết gì từ khối này?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/vat_the.png",
+    "mo_ta": "Khối bậc thang dài 60, rộng 30, cao 40 với ba hướng nhìn"
+   },
+   "hoi": "Nhìn thẳng từ trên xuống một chiếc ly, bạn thấy hình gì?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Bạn thấy hình gì khi nhìn từ trước?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Một vật, ba hướng nhìn",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/vat_the.png",
+    "mo_ta": "Khối bậc thang dài 60, rộng 30, cao 40 với ba hướng nhìn"
+   },
+   "the": [
+    {
+     "ten": "Hình chiếu vuông góc",
+     "noi": "Hình nhận được khi chiếu vật lên một mặt phẳng bằng các tia vuông góc với mặt phẳng đó."
+    },
+    {
+     "ten": "Ba hình chiếu",
+     "noi": "Đứng: nhìn từ trước. Bằng: nhìn từ trên. Cạnh: nhìn từ trái."
+    }
+   ],
+   "chot": "Đứng nhìn từ trước, bằng từ trên, cạnh từ trái",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Vẽ hình chiếu như ảnh chụp, có chiều sâu. Hình chiếu vuông góc là hình phẳng."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Khối bậc thang 60 × 30 × 40 mm",
+   "cot": [
+    "Hướng nhìn",
+    "Hình chiếu",
+    "Thấy hình gì",
+    "Kích thước"
+   ],
+   "dong": [
+    [
+     "Từ trước",
+     "Đứng",
+     "Hình chữ L",
+     "60 × 40"
+    ],
+    [
+     "Từ trên",
+     "Bằng",
+     "Chữ nhật có một vạch giữa",
+     "60 × 30"
+    ],
+    [
+     "Từ trái",
+     "Cạnh",
+     "Chữ nhật",
+     "30 × 40"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Mỗi hình chỉ có hai kích thước",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Xem hình khối có một bậc bên phải."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Nhìn từ trước",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Ba hình phải thẳng hàng",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_hinh_chieu.png",
+    "mo_ta": "Ba hình chiếu của khối bậc thang đặt đúng vị trí"
+   },
+   "the": [
+    {
+     "ten": "Vị trí ba hình",
+     "noi": "Hình chiếu bằng ở dưới, hình chiếu cạnh ở bên phải hình chiếu đứng."
+    },
+    {
+     "ten": "Đường gióng",
+     "noi": "Nét mảnh nối các điểm tương ứng để ba hình thẳng hàng."
+    }
+   ],
+   "chot": "Bằng ở dưới, cạnh ở bên phải, ba hình thẳng hàng",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Đặt hình chiếu bằng lên trên hình chiếu đứng."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Kiểm tra ba hình có khớp nhau không",
+   "cot": [
+    "Hai hình",
+    "Kích thước chung",
+    "Khối bậc thang"
+   ],
+   "dong": [
+    [
+     "Đứng và bằng",
+     "Chiều dài",
+     "60 = 60"
+    ],
+    [
+     "Đứng và cạnh",
+     "Chiều cao",
+     "40 = 40"
+    ],
+    [
+     "Bằng và cạnh",
+     "Chiều rộng",
+     "30 = 30"
+    ]
+   ],
+   "nhan_manh": [
+    2
+   ],
+   "chot": "Một cặp không bằng nhau là bản vẽ sai",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Kích thước chung phải bằng nhau."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Ba hình nói lên một vật",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Đặt ở đâu?",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Bốn loại nét, bốn ý nghĩa",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/net_ve.png",
+    "mo_ta": "Bốn loại nét vẽ và công dụng"
+   },
+   "the": [
+    {
+     "ten": "Nét liền đậm",
+     "noi": "Dùng cho cạnh thấy và đường bao thấy."
+    },
+    {
+     "ten": "Nét đứt mảnh",
+     "noi": "Dùng cho cạnh khuất, đường bao khuất."
+    }
+   ],
+   "chot": "Cạnh thấy dùng nét liền đậm, cạnh khuất dùng nét đứt",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Bỏ qua cạnh khuất vì không nhìn thấy."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Chọn nét cho khối có lỗ khoan",
+   "cot": [
+    "Chi tiết",
+    "Ở hình nào",
+    "Loại nét"
+   ],
+   "dong": [
+    [
+     "Đường bao khối hộp",
+     "Cả ba hình",
+     "Liền đậm"
+    ],
+    [
+     "Miệng lỗ tròn",
+     "Hình chiếu bằng",
+     "Liền đậm"
+    ],
+    [
+     "Thành lỗ bên trong",
+     "Hình chiếu đứng",
+     "Đứt mảnh"
+    ],
+    [
+     "Trục của lỗ",
+     "Hình chiếu đứng",
+     "Gạch dài chấm mảnh"
+    ]
+   ],
+   "nhan_manh": [
+    3
+   ],
+   "chot": "Cùng một lỗ, mỗi hình dùng nét khác nhau",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Khối hộp có một lỗ tròn khoan thẳng từ trên xuống."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Hai bản vẽ của cùng một khối hộp",
+   "hai": [
+    {
+     "ten": "Đúng",
+     "noi": [
+      "• Hình bằng ở dưới, dài bằng hình đứng",
+      "• Hình cạnh bên phải, cao bằng hình đứng",
+      "• Cạnh khuất vẽ nét đứt"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Sai",
+     "noi": [
+      "• Hình bằng đặt phía trên",
+      "• Hình cạnh cao hơn hình đứng",
+      "• Bỏ quên cạnh khuất"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Gióng thẳng, gióng ngang rồi mới tô đậm",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Nét đứt nói gì?",
+   "cau": 4
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người nhìn",
+     "noi": "Mô tả vật từ ba hướng."
+    },
+    {
+     "ten": "Bạn 2: Người vẽ",
+     "noi": "Vẽ mờ, gióng, rồi tô đậm."
+    },
+    {
+     "ten": "Bạn 3: Người thợ",
+     "noi": "Đọc bản vẽ, dựng lại bằng khối hoặc đất nặn."
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Bản vẽ gửi người thợ",
+   "buoc": [
+    {
+     "ten": "Chọn một vật dạng khối, đo dài, rộng, cao."
+    },
+    {
+     "ten": "Vẽ ba hình chiếu đúng vị trí, có đường gióng."
+    },
+    {
+     "ten": "Ghi ít nhất ba kích thước."
+    },
+    {
+     "ten": "Nhờ một bạn đọc bản vẽ và nói đó là vật gì. Ghi lại câu trả lời."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Bạn muốn nhờ thợ làm lại một món đồ nhỏ bằng gỗ: hộp bút, giá điện thoại, bậc kê. Người thợ chỉ nhận một tờ bản vẽ, không gặp bạn."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Đứng nhìn từ trước, bằng từ trên, cạnh từ trái",
+    "Bằng ở dưới, cạnh ở bên phải, ba hình thẳng hàng",
+    "Cạnh thấy dùng nét liền đậm, cạnh khuất dùng nét đứt"
+   ],
+   "chot": "Ba hình khớp nhau, ai đọc cũng hiểu",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Ba hình nói lên một vật",
+   "loi": "Bạn nghĩ ra một món đồ và muốn nhờ thợ làm. Tả bằng lời thì dễ hiểu nhầm. Người ta dùng một cách khác: vẽ vật đó từ ba hướng nhìn.",
+   "y": [
+    "Công nghệ 8"
+   ]
+  },
+  {
+   "tieu_de": "Nhìn từ ba phía",
+   "loi": "Đây là một khối có bậc. Ta nhìn nó từ trước, từ trên, và từ trái. Mỗi hướng cho một hình phẳng, gọi là hình chiếu vuông góc.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/vat_the.png",
+    "mo_ta": "Khối bậc thang dài 60, rộng 30, cao 40 với ba hướng nhìn"
+   }
+  },
+  {
+   "tieu_de": "Mỗi hình cho biết gì?",
+   "loi": "Nhìn từ trước thấy hình chữ L, đó là hình chiếu đứng. Nhìn từ trên là hình chiếu bằng. Nhìn từ trái là hình chiếu cạnh. Mỗi hình chỉ cho biết hai kích thước.",
+   "bang": {
+    "cot": [
+     "Hướng nhìn",
+     "Hình chiếu",
+     "Thấy hình gì",
+     "Kích thước"
+    ],
+    "dong": [
+     [
+      "Từ trước",
+      "Đứng",
+      "Hình chữ L",
+      "60 × 40"
+     ],
+     [
+      "Từ trên",
+      "Bằng",
+      "Chữ nhật có một vạch giữa",
+      "60 × 30"
+     ],
+     [
+      "Từ trái",
+      "Cạnh",
+      "Chữ nhật",
+      "30 × 40"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Hãy nghĩ tới một lon nước đặt đứng. Nhìn từ trước, bạn thấy hình gì? Nhìn từ trên xuống, bạn thấy hình gì? Tạm dừng để đoán nhé.",
+   "thu": "Lon nước đặt đứng: nhìn từ trước là hình gì? Nhìn từ trên là hình gì?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Kết quả",
+   "loi": "Từ trước là hình chữ nhật. Từ trên là hình tròn. Nếu chỉ có hình chữ nhật, bạn có thể nghĩ đó là cuốn sách. Có thêm hình tròn, bạn biết ngay là hình trụ.",
+   "buoc": [
+    "Từ trước: hình chữ nhật",
+    "Từ trên: hình tròn",
+    "Ghép lại: hình trụ"
+   ]
+  },
+  {
+   "tieu_de": "Đặt đúng chỗ",
+   "loi": "Hình chiếu bằng đặt bên dưới hình chiếu đứng. Hình chiếu cạnh đặt bên phải. Nhờ vậy, ba hình thẳng hàng với nhau, và người đọc biết hình nào nhìn từ đâu.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_hinh_chieu.png",
+    "mo_ta": "Ba hình chiếu của khối bậc thang đặt đúng vị trí"
+   }
+  },
+  {
+   "tieu_de": "Tự kiểm tra",
+   "loi": "Hình đứng và hình bằng có chung chiều dài. Hình đứng và hình cạnh có chung chiều cao. Hình bằng và hình cạnh có chung chiều rộng. Một cặp không khớp là bản vẽ sai.",
+   "bang": {
+    "cot": [
+     "Hai hình",
+     "Kích thước chung",
+     "Khối bậc thang"
+    ],
+    "dong": [
+     [
+      "Đứng và bằng",
+      "Chiều dài",
+      "60 = 60"
+     ],
+     [
+      "Đứng và cạnh",
+      "Chiều cao",
+      "40 = 40"
+     ],
+     [
+      "Bằng và cạnh",
+      "Chiều rộng",
+      "30 = 30"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Nét vẽ biết nói",
+   "loi": "Cạnh nhìn thấy vẽ nét liền đậm. Cạnh bị che vẽ nét đứt mảnh. Đường gióng và đường kích thước vẽ nét liền mảnh. Đường tâm và trục vẽ nét gạch dài chấm mảnh.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/net_ve.png",
+    "mo_ta": "Bốn loại nét vẽ và công dụng"
+   }
+  },
+  {
+   "tieu_de": "So hai bản vẽ",
+   "loi": "Bản vẽ đúng có ba hình thẳng hàng. Bản vẽ sai đặt hình lung tung, hoặc quên cạnh khuất. Người thợ nhìn vào sẽ làm nhầm.",
+   "so_sanh": [
+    {
+     "ten": "Đúng",
+     "y": [
+      "Hình bằng ở dưới, dài bằng hình đứng",
+      "Hình cạnh bên phải, cao bằng hình đứng",
+      "Cạnh khuất vẽ nét đứt"
+     ]
+    },
+    {
+     "ten": "Sai",
+     "y": [
+      "Hình bằng đặt phía trên",
+      "Hình cạnh cao hơn hình đứng",
+      "Bỏ quên cạnh khuất"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Bây giờ, hãy lấy một cục tẩy hoặc một hộp phấn. Thử vẽ ba hình chiếu của nó, rồi đưa cho bạn bên cạnh đoán nhé.",
+   "buoc": [
+    "Trước: đứng. Trên: bằng. Trái: cạnh",
+    "Bằng ở dưới, cạnh ở bên phải",
+    "Thấy: liền đậm. Khuất: đứt mảnh"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Hình chiếu cạnh trong bài có hướng nhìn từ đâu?",
+   "dung": "Từ trái",
+   "sai": [
+    "Từ trên",
+    "Từ dưới",
+    "Từ sau"
+   ],
+   "giai": "Nhìn từ trái, đặt bên phải hình chiếu đứng."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hình chiếu nào cho biết chiều dài và chiều rộng?",
+   "dung": "Hình chiếu bằng",
+   "sai": [
+    "Hình chiếu đứng",
+    "Hình chiếu cạnh",
+    "Cả ba"
+   ],
+   "giai": "Nhìn từ trên xuống thấy dài và rộng."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hình trụ đứng (lon nước) có hình chiếu bằng là hình gì?",
+   "dung": "Hình tròn",
+   "sai": [
+    "Hình chữ nhật",
+    "Hình tam giác",
+    "Hình vuông"
+   ],
+   "giai": "Nhìn từ trên thấy đáy tròn."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hình trụ đứng có hình chiếu đứng là hình gì?",
+   "dung": "Hình chữ nhật",
+   "sai": [
+    "Hình tròn",
+    "Hình elip",
+    "Hình thang"
+   ],
+   "giai": "Nhìn từ trước không thấy độ cong."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hình nón đặt đứng có hình chiếu đứng là hình gì?",
+   "dung": "Hình tam giác",
+   "sai": [
+    "Hình tròn",
+    "Hình chữ nhật",
+    "Hình vuông"
+   ],
+   "giai": "Nhìn từ trước thấy tam giác cân."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vật có cả ba hình chiếu là hình tròn bằng nhau. Đó là vật gì?",
+   "dung": "Hình cầu",
+   "sai": [
+    "Hình trụ",
+    "Hình nón",
+    "Hình hộp"
+   ],
+   "giai": "Chỉ hình cầu tròn từ mọi phía."
+  },
+  {
+   "k": "mc",
+   "hoi": "Vì sao cần nhiều hơn một hình chiếu?",
+   "dung": "Một hình chỉ cho biết hai kích thước",
+   "sai": [
+    "Để bản vẽ đẹp",
+    "Để dùng hết giấy",
+    "Vì luật bắt vẽ ba hình cho mọi vật"
+   ],
+   "giai": "Còn một kích thước bị che."
+  },
+  {
+   "k": "mc",
+   "hoi": "Hình chiếu bằng đặt ở đâu trên bản vẽ?",
+   "dung": "Dưới hình chiếu đứng",
+   "sai": [
+    "Trên hình chiếu đứng",
+    "Bên phải hình chiếu đứng",
+    "Bên trái hình chiếu đứng"
+   ],
+   "giai": "Theo quy ước đang học."
+  },
+  {
+   "k": "mc",
+   "hoi": "Trục đối xứng được vẽ bằng nét nào?",
+   "dung": "Nét gạch dài chấm mảnh",
+   "sai": [
+    "Nét đứt mảnh",
+    "Nét liền đậm",
+    "Nét liền mảnh"
+   ],
+   "giai": "Đường tâm và trục dùng nét này."
+  },
+  {
+   "k": "mc",
+   "hoi": "Khối hộp dài 40, rộng 20, cao 30. Hình chiếu cạnh có kích thước nào?",
+   "dung": "20 × 30",
+   "sai": [
+    "40 × 30",
+    "40 × 20",
+    "30 × 30"
+   ],
+   "giai": "Hình chiếu cạnh cho rộng và cao."
+  },
+  {
+   "k": "ma",
+   "hoi": "Vật nào có hình chiếu đứng là hình chữ nhật (đặt đứng)?",
+   "dung": [
+    "Hình trụ",
+    "Hình hộp chữ nhật"
+   ],
+   "sai": [
+    "Hình nón",
+    "Hình cầu"
+   ],
+   "giai": "Nhìn từ trước thấy chữ nhật."
+  },
+  {
+   "k": "ma",
+   "hoi": "Hai hình nào có chung chiều cao?",
+   "dung": [
+    "Hình chiếu đứng",
+    "Hình chiếu cạnh"
+   ],
+   "sai": [
+    "Hình chiếu bằng",
+    "Khung tên"
+   ],
+   "giai": "Hình chiếu bằng không cho biết chiều cao."
+  },
+  {
+   "k": "ma",
+   "hoi": "Chi tiết nào dùng nét liền đậm?",
+   "dung": [
+    "Cạnh thấy",
+    "Đường bao thấy"
+   ],
+   "sai": [
+    "Đường gióng",
+    "Cạnh khuất"
+   ],
+   "giai": "Nét đậm dành cho phần nhìn thấy."
+  },
+  {
+   "k": "ma",
+   "hoi": "Dấu hiệu nào cho biết bản vẽ ba hình chiếu bị sai?",
+   "dung": [
+    "Hình bằng dài hơn hình đứng",
+    "Hình cạnh cao hơn hình đứng"
+   ],
+   "sai": [
+    "Hình bằng nằm dưới hình đứng",
+    "Hình cạnh nằm bên phải hình đứng"
+   ],
+   "giai": "Kích thước chung phải bằng nhau."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước vẽ ba hình chiếu.",
+   "buoc": [
+    "Chọn hướng nhìn từ trước",
+    "Vẽ hình chiếu đứng",
+    "Gióng xuống vẽ hình chiếu bằng",
+    "Gióng ngang vẽ hình chiếu cạnh",
+    "Kiểm tra rồi tô đậm"
+   ],
+   "giai": "Hình chiếu đứng vẽ trước."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước đọc một bản vẽ.",
+   "buoc": [
+    "Xem hình chiếu đứng",
+    "Đối chiếu với hình chiếu bằng",
+    "Đối chiếu với hình chiếu cạnh",
+    "Hình dung vật thể"
+   ],
+   "giai": "Ghép dần từng kích thước."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Nhìn từ trước được hình chiếu {0}, nhìn từ trên được hình chiếu {1}.",
+   "o": [
+    [
+     "đứng",
+     "bằng",
+     "cạnh"
+    ],
+    [
+     "bằng",
+     "đứng",
+     "cạnh"
+    ]
+   ],
+   "giai": "Nhìn từ trái được hình chiếu cạnh."
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành quy ước nét vẽ.",
+   "mau": "Cạnh thấy: nét {0}. Cạnh khuất: nét {1}.",
+   "o": [
+    [
+     "liền đậm",
+     "đứt mảnh",
+     "liền mảnh"
+    ],
+    [
+     "đứt mảnh",
+     "liền đậm",
+     "liền mảnh"
+    ]
+   ],
+   "giai": "Khuất thì nét đứt."
+  },
+  {
+   "k": "ds",
+   "hoi": "Hai vật khác nhau có thể có cùng một hình chiếu đứng.",
+   "dung": true,
+   "giai": "Ví dụ hình trụ và hình hộp."
+  },
+  {
+   "k": "ds",
+   "hoi": "Cạnh khuất thì không cần vẽ.",
+   "dung": false,
+   "giai": "Cạnh khuất vẽ bằng nét đứt mảnh."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/vat_the.png",
+   "mo_ta": "Khối bậc thang dài 60, rộng 30, cao 40 với ba hướng nhìn"
+  },
+  "the": [
+   {
+    "ten": "Hướng nhìn",
+    "noi": "Nối đúng hướng nhìn với hình chiếu"
+   },
+   {
+    "ten": "Nét vẽ",
+    "noi": "Chọn đúng loại nét"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Lon nước, hộp phấn, khối gỗ hoặc khối lắp ghép.",
+  "Đèn pin và một tờ giấy trắng làm màn chiếu bóng.",
+  "Thước, bút chì, giấy kẻ ô."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Vẽ trên giấy kẻ ô, dùng khối hộp không có bậc."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Vẽ khối có lỗ, dùng nét đứt cho cạnh khuất."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Bản vẽ gửi người thợ",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Bạn muốn nhờ thợ làm lại một món đồ nhỏ bằng gỗ: hộp bút, giá điện thoại, bậc kê. Người thợ chỉ nhận một tờ bản vẽ, không gặp bạn.",
+  "nhiem_vu": [
+   "Chọn một vật dạng khối, đo dài, rộng, cao.",
+   "Vẽ ba hình chiếu đúng vị trí, có đường gióng.",
+   "Ghi ít nhất ba kích thước.",
+   "Nhờ một bạn đọc bản vẽ và nói đó là vật gì. Ghi lại câu trả lời."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Đúng hình và vị trí",
+    "ma": [
+     "K1",
+     "K2",
+     "D2"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Đủ ba hình, đúng vị trí, kích thước chung khớp nhau."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Đủ ba hình nhưng sai vị trí hoặc lệch một kích thước."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Thiếu hình hoặc vẽ như ảnh chụp."
+     }
+    ]
+   },
+   {
+    "ten": "Nét vẽ và kích thước",
+    "ma": [
+     "K3"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Đúng loại nét, có ba kích thước."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Nét đậm nhạt chưa rõ hoặc thiếu kích thước."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không phân biệt nét, không có kích thước."
+     }
+    ]
+   },
+   {
+    "ten": "Người khác đọc được",
+    "ma": [
+     "U1",
+     "U2",
+     "D1"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Bạn đọc đoán đúng vật, có ghi điều đã sửa."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Đoán gần đúng, chưa ghi điều cần sửa."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không nhờ ai đọc."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Chọn vật có mặt phẳng, dễ đo.",
+   "Vẽ mờ bằng bút chì trước."
+  ],
+  "tu_kiem": [
+   "Hình bằng ở dưới, hình cạnh ở bên phải.",
+   "Ba cặp kích thước chung bằng nhau.",
+   "Cạnh khuất dùng nét đứt."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Vật là khối hộp."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Vật có bậc hoặc rãnh."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "Vật có lỗ, có đủ nét khuất và đường tâm."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Vật của tôi",
+   "cau": [
+    "Tên vật, dài × rộng × cao:",
+    "Hướng tôi chọn làm mặt trước, vì sao:"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Ba hình chiếu",
+   "cau": [
+    "Vẽ hoặc dán bản vẽ:"
+   ],
+   "dong": 10
+  },
+  {
+   "ten": "Người đọc nói gì?",
+   "cau": [
+    "Bạn tôi đoán đó là:",
+    "Tôi đã sửa:"
+   ],
+   "dong": 2
+  }
+ ],
+ "so_tay": {
+  "ten": "Vẽ cục tẩy 50 × 20 × 12 mm",
+  "gioi_thieu": "Cục tẩy là khối hộp dài 50, rộng 20, cao 12. Ta vẽ từng bước.",
+  "phan": [
+   {
+    "ten": "Chọn mặt trước",
+    "y": [
+     "Chọn mặt cho thấy rõ hình dạng nhất"
+    ],
+    "ket_qua": "Mặt dài 50, cao 12.",
+    "cua_ban": "Mặt trước của vật bạn chọn là mặt nào?"
+   },
+   {
+    "ten": "Vẽ hình đứng",
+    "y": [
+     "Chữ nhật 50 × 12, vẽ mờ"
+    ],
+    "ket_qua": "Có chiều dài và chiều cao.",
+    "cua_ban": "Hình đứng của bạn là hình gì?"
+   },
+   {
+    "ten": "Gióng sang hai hình",
+    "y": [
+     "Gióng xuống: hình bằng 50 × 20",
+     "Gióng ngang: hình cạnh 20 × 12"
+    ],
+    "ket_qua": "Chung dài 50, chung cao 12, chung rộng 20.",
+    "cua_ban": "Ba cặp số của bạn có khớp không?"
+   },
+   {
+    "ten": "Tô đậm, ghi kích thước",
+    "y": [
+     "Tô cạnh thấy, giữ đường gióng mảnh"
+    ],
+    "ket_qua": "Ghi 50, 20, 12, mỗi số một lần.",
+    "cua_ban": "Bạn ghi thiếu kích thước nào?"
+   }
+  ]
+ }
+}

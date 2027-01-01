@@ -1,0 +1,2021 @@
+{
+ "ma": "GDCD8",
+ "mon": "Giáo dục công dân",
+ "lop": "8",
+ "ten": "Lập kế hoạch chi tiêu",
+ "thoi_luong": "2 tiết (80 phút)",
+ "tong_phut": 80,
+ "cau_hoi_lon": "Vì sao có bạn hết tiền tiêu vặt ngay từ tuần đầu tháng?",
+ "san_pham": "Cuối bài, bạn có một kế hoạch chi tiêu cho tháng tới và biết cách điều chỉnh khi có việc phát sinh.",
+ "muc_tieu": {
+  "K": [
+   "Phân biệt khoản thiết yếu, khoản mong muốn và khoản tiết kiệm.",
+   "Nêu được các bước lập kế hoạch chi tiêu.",
+   "Nêu được cách theo dõi và điều chỉnh kế hoạch."
+  ],
+  "U": {
+   "generalization": "Khi quyết định trước tiền sẽ đi đâu, ta chủ động với điều quan trọng thay vì để ý thích nhất thời quyết định.",
+   "khai_niem": [
+    {
+     "ten": "Lựa chọn (Choice)",
+     "cau_hoi": "Mua món này thì ta phải bỏ qua điều gì?"
+    },
+    {
+     "ten": "Trách nhiệm (Responsibility)",
+     "cau_hoi": "Vì sao kế hoạch chi tiêu của một học sinh cũng ảnh hưởng tới gia đình?"
+    }
+   ]
+  },
+  "D": [
+   "Lập kế hoạch chi tiêu cân đối với số tiền có sẵn.",
+   "Điều chỉnh kế hoạch khi có khoản phát sinh và giải thích lựa chọn."
+  ]
+ },
+ "nhan": "Bài mẫu",
+ "truong": "Trường THCS và THPT Đinh Thiện Lý",
+ "khoa": "Giáo dục công dân lớp 8",
+ "ds_lop": [
+  "8A1",
+  "8A2",
+  "8A3",
+  "8A4",
+  "8A5",
+  "8A6"
+ ],
+ "chang": [
+  {
+   "ten": "Cần, muốn và một kế hoạch",
+   "phut": 25,
+   "y_chinh": "Thiết yếu là khoản thiếu thì ảnh hưởng ngay",
+   "hinh_thuc": "Dự đoán và video",
+   "kien_thuc": [
+    1,
+    2
+   ],
+   "dan_do": "Viết lại ý chính vào vở, không nhìn bài. Rồi bấm Next.",
+   "hoat_dong": [
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 1: Tiền đi đâu hết?",
+     "tieu_de": "Tìm chỗ tiền biến mất",
+     "mo_ta": "Đọc sổ chi tiêu của một bạn tưởng tượng.",
+     "ma": [
+      "K1",
+      "U1"
+     ],
+     "phut": 7,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Khoa nhận 500 nghìn đầu tháng. Một tuần sau hết sạch, Khoa không nhớ đã tiêu gì. Hãy đọc sổ và tìm giúp.",
+     "buoc": [
+      "Cộng lại xem có đúng 500 không.",
+      "Khoanh các khoản có thể chờ.",
+      "Viết một lời khuyên cho Khoa."
+     ],
+     "phan_viec": "Một bạn cộng, một bạn khoanh, một bạn viết.",
+     "ket_qua": "Tổng tiền các khoản có thể chờ và một lời khuyên.",
+     "goi_y": [
+      "Khoản nào không có thì Khoa vẫn đi học được?",
+      "Đồ giảm giá có phải là tiết kiệm không?"
+     ],
+     "mau_cau": [
+      "Khoa đã chi ... nghìn cho các khoản có thể chờ. Nhóm mình khuyên ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Nhóm",
+        "Các món",
+        "Tổng"
+       ],
+       "dong": [
+        [
+         "Thiết yếu",
+         "Vé xe, vở và bút",
+         "100"
+        ],
+        [
+         "Mong muốn",
+         "Mũ, trà sữa, đồ chơi, phim",
+         "400"
+        ],
+        [
+         "Tiết kiệm",
+         "Không có",
+         "0"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Lời khuyên nên cụ thể, ví dụ: để riêng tiền xe cả tháng ngay ngày đầu.",
+       "Không chê bai bạn. Ai cũng từng tiêu quá tay."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Ngày",
+       "Món",
+       "Nghìn đồng"
+      ],
+      "dong": [
+       [
+        "Thứ Hai",
+        "Mũ mới",
+        "110"
+       ],
+       [
+        "Thứ Ba",
+        "Vé xe buýt",
+        "50"
+       ],
+       [
+        "Thứ Năm",
+        "Trà sữa mời bạn",
+        "90"
+       ],
+       [
+        "Thứ Sáu",
+        "Đồ chơi giảm giá",
+        "140"
+       ],
+       [
+        "Thứ Bảy",
+        "Xem phim",
+        "60"
+       ],
+       [
+        "Chủ nhật",
+        "Vở và bút",
+        "50"
+       ]
+      ]
+     }
+    },
+    {
+     "loai": "video",
+     "ten": "Video: Tiền tiêu vặt đi đâu?",
+     "mo_ta": "Tới chỗ Tạm dừng, tự làm rồi mới xem tiếp.",
+     "ma": [
+      "K1",
+      "K2",
+      "U1"
+     ]
+    },
+    {
+     "loai": "web",
+     "ten": "Web tự học: Lập kế hoạch chi tiêu",
+     "mo_ta": "Học 3 chặng, trả lời đúng thì mở chặng sau.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1"
+     ],
+     "buoc": [
+      "Làm chặng 1 và 2 trên lớp.",
+      "Chặng 3 làm sau phần luyện tập."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Giữ kế hoạch khi có chuyện",
+   "phut": 30,
+   "y_chinh": "Ghi mỗi lần chi, so mỗi tuần, chỉnh khi lệch",
+   "hinh_thuc": "Phiếu và thảo luận",
+   "kien_thuc": [
+    3
+   ],
+   "dan_do": "Đối chiếu đáp án của nhóm, sửa bằng bút khác màu.",
+   "hoat_dong": [
+    {
+     "loai": "phieu",
+     "ten": "Phiếu học tập",
+     "mo_ta": "Làm theo nhóm 3 bạn, mỗi bạn giữ một vai.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "buoc": [
+      "Đọc dòng làm mẫu trước.",
+      "Làm phần A rồi phần B.",
+      "Xong sớm thì làm phần nâng cao."
+     ]
+    },
+    {
+     "loai": "thao_luan",
+     "ten": "Nhóm 2: Chỉnh lại kế hoạch",
+     "tieu_de": "Có 80 nghìn phát sinh",
+     "mo_ta": "Sửa bảng mà tổng vẫn không vượt.",
+     "ma": [
+      "U2",
+      "D1",
+      "D2"
+     ],
+     "phut": 10,
+     "nhom": "Nhóm 3 bạn",
+     "tinh_huong": "Kế hoạch của An là 500 nghìn. Giữa tháng, giày thể thao bị hỏng, sửa hết 80 nghìn. An có tiết thể dục mỗi tuần.",
+     "buoc": [
+      "Sửa giày là cần hay muốn? Nói lý do.",
+      "Chọn khoản để giảm.",
+      "Viết bảng mới, kiểm tra tổng."
+     ],
+     "phan_viec": "Mỗi bạn đề xuất một phương án, rồi chọn một.",
+     "ket_qua": "Bảng mới có tổng 500 và lý do.",
+     "goi_y": [
+      "Có thể giảm hai khoản, mỗi khoản một ít.",
+      "Nếu giảm tiết kiệm thì mục tiêu lùi bao lâu?"
+     ],
+     "mau_cau": [
+      "Nhóm mình giảm ... ở khoản ... vì ..."
+     ],
+     "dap_an": {
+      "mau": {
+       "cot": [
+        "Khoản",
+        "Một phương án"
+       ],
+       "dong": [
+        [
+         "Xe, đồ dùng học tập",
+         "230"
+        ],
+        [
+         "Sửa giày",
+         "80"
+        ],
+        [
+         "Tiết kiệm",
+         "120"
+        ],
+        [
+         "Ăn vặt",
+         "40"
+        ],
+        [
+         "Sách truyện",
+         "30"
+        ]
+       ]
+      },
+      "nhin_ky": [
+       "Có nhiều phương án đúng. Điều kiện chung: tổng 500 và giữ khoản thiết yếu."
+      ]
+     },
+     "cho_san": {
+      "cot": [
+       "Khoản",
+       "Kế hoạch cũ (nghìn)"
+      ],
+      "dong": [
+       [
+        "Xe, đồ dùng học tập",
+        "230"
+       ],
+       [
+        "Tiết kiệm mua máy tính cầm tay",
+        "120"
+       ],
+       [
+        "Ăn vặt",
+        "90"
+       ],
+       [
+        "Sách truyện",
+        "60"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Kế hoạch tháng của bạn",
+   "phut": 25,
+   "y_chinh": "Cuối bài, bạn có một kế hoạch chi tiêu cho tháng tới và biết cách điều chỉnh khi có việc phát sinh.",
+   "hinh_thuc": "Bài cá nhân",
+   "hoat_dong": [
+    {
+     "loai": "bai_tap",
+     "ten": "Bài cá nhân: Kế hoạch một tháng của tôi",
+     "mo_ta": "Lập kế hoạch chi tiêu với số tiền tưởng tượng.",
+     "ma": [
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Tự kiểm tra",
+   "phut": null,
+   "hoat_dong": [
+    {
+     "loai": "chung_chi",
+     "ten": "Thử thách cuối và chứng chỉ",
+     "mo_ta": "Vượt 3 chặng trên web, làm bài kiểm tra cuối, nộp ảnh chứng chỉ.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3"
+     ],
+     "nang_cao": "Làm lại tới khi đúng 10/10. Mỗi lần web rút một đề khác."
+    },
+    {
+     "loai": "quiz",
+     "ten": "Quiz cuối bài",
+     "mo_ta": "Rút câu từ ngân hàng, được làm 2 lần.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    },
+    {
+     "loai": "tom_tat",
+     "ten": "Tóm tắt kiến thức",
+     "mo_ta": "Mở lại khi quên.",
+     "ma": [
+      "K1",
+      "K2",
+      "K3",
+      "U1",
+      "U2",
+      "D1",
+      "D2"
+     ]
+    }
+   ]
+  }
+ ],
+ "tien_trinh": [
+  {
+   "ten": "Khởi động, nhóm 1",
+   "phut": 12,
+   "gv": "Chiếu sổ chi tiêu của Khoa. Hỏi: tiền đi đâu hết?",
+   "hs": "Tìm khoản có thể chờ, đăng lời khuyên lên Canvas.",
+   "ma": [
+    "K1",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Tìm hiểu kiến thức",
+   "phut": 20,
+   "gv": "Cho xếp thẻ cần và muốn. Chiếu video, dừng ở chỗ Tạm dừng.",
+   "hs": "Lập thử một bảng, làm web chặng 1 và 2.",
+   "ma": [
+    "K1",
+    "K2",
+    "U1"
+   ]
+  },
+  {
+   "ten": "Luyện tập trên phiếu, nhóm 2",
+   "phut": 25,
+   "gv": "Làm mẫu một dòng của phiếu. Tổ chức nhóm 2.",
+   "hs": "Chỉnh kế hoạch khi có khoản phát sinh.",
+   "ma": [
+    "K3",
+    "U2",
+    "D1",
+    "D2"
+   ]
+  },
+  {
+   "ten": "Bài cá nhân",
+   "phut": 15,
+   "gv": "Giao bài. Nhắc: dùng số tưởng tượng, không kể thu nhập gia đình.",
+   "hs": "Lập kế hoạch một tháng.",
+   "ma": [
+    "D1",
+    "D2",
+    "U2"
+   ]
+  },
+  {
+   "ten": "Chốt bài",
+   "phut": 8,
+   "gv": "Hỏi: mua món này thì phải bỏ qua điều gì?",
+   "hs": "Sửa câu đầu bài, trả lời hỏi nhanh.",
+   "ma": [
+    "U1",
+    "K1",
+    "K2",
+    "K3"
+   ]
+  }
+ ],
+ "kien_thuc": [
+  {
+   "ten": "Cần hay muốn?",
+   "ten_ngan": "Cần và muốn",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Xếp các khoản chi vào đúng nhóm",
+   "khoi_dong": "Bút viết hết mực và một chiếc ốp điện thoại mới: khoản nào có thể đợi?",
+   "dinh_nghia": [
+    {
+     "ten": "Khoản thiết yếu",
+     "html": "Không có thì <b>ảnh hưởng ngay</b> tới học tập, sức khỏe, đi lại."
+    },
+    {
+     "ten": "Khoản mong muốn",
+     "html": "Có thì vui, <b>chưa có vẫn ổn</b>."
+    }
+   ],
+   "y": [
+    "Hỏi: nếu tháng này không mua thì sao?",
+    "Cùng một món có thể là cần với bạn này, là muốn với bạn khác.",
+    "Tiết kiệm là một khoản, không phải phần thừa còn lại."
+   ],
+   "nhan_manh": "Thiết yếu trước, tiết kiệm ngay, mong muốn sau",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_phan.png",
+    "mo_ta": "Ví dụ chia 500 nghìn đồng: thiết yếu 250, mong muốn 150, tiết kiệm 100"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: xếp nhóm các khoản chi của Minh",
+    "de": "Hỏi: nếu không mua tháng này thì sao?",
+    "cot": [
+     "Khoản chi",
+     "Nếu không mua?",
+     "Nhóm"
+    ],
+    "dong": [
+     [
+      "Vở và bút",
+      "Không có gì để ghi bài",
+      "Thiết yếu"
+     ],
+     [
+      "Vé xe buýt",
+      "Không tới trường được",
+      "Thiết yếu"
+     ],
+     [
+      "Trà sữa",
+      "Vẫn ổn",
+      "Mong muốn"
+     ],
+     [
+      "Góp quỹ mua xe đạp",
+      "Lâu hơn mới đủ tiền",
+      "Tiết kiệm"
+     ]
+    ],
+    "ket_luan": "Câu trả lời phụ thuộc hoàn cảnh mỗi người"
+   },
+   "loi_hay_gap": [
+    "Xếp theo giá: món rẻ thì cho là cần. Phải xét hậu quả khi không có.",
+    "Đợi cuối tháng còn dư mới tiết kiệm. Thường không còn đồng nào."
+   ],
+   "tom_tat": "Thiết yếu là khoản thiếu thì ảnh hưởng ngay",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Câu hỏi nào giúp phân biệt cần và muốn?",
+     "dung": "Nếu không mua thì ảnh hưởng thế nào?",
+     "sai": [
+      "Món này màu gì?",
+      "Bạn bè có món này chưa?",
+      "Món này có đang giảm giá không?"
+     ],
+     "giai": "Hậu quả khi thiếu cho biết khoản đó có thiết yếu không.",
+     "goi_y": "Nghĩ tới điều xảy ra khi thiếu món đó."
+    },
+    {
+     "k": "mc",
+     "hoi": "Nên để dành tiền tiết kiệm vào lúc nào?",
+     "dung": "Ngay khi nhận tiền",
+     "sai": [
+      "Cuối tháng, nếu còn dư",
+      "Sau khi mua hết món thích",
+      "Khi có người nhắc"
+     ],
+     "giai": "Để riêng trước thì không lỡ tiêu mất.",
+     "goi_y": "Lúc nào tiền còn đủ nhất?"
+    }
+   ],
+   "thu": [
+    {
+     "loai": "xep_loai",
+     "ten": "Cần, muốn hay tiết kiệm?",
+     "huong_dan": "Xếp theo hoàn cảnh ghi trong ngoặc.",
+     "nhom": [
+      "Thiết yếu",
+      "Mong muốn",
+      "Tiết kiệm"
+     ],
+     "goi_y": "Nếu tháng này không chi khoản đó thì sao?",
+     "muc": [
+      {
+       "cau": "Thuốc theo đơn bác sĩ (đang bệnh)",
+       "nhom": "Thiết yếu",
+       "vi_sao": "Thiếu thuốc ảnh hưởng ngay tới sức khỏe."
+      },
+      {
+       "cau": "Hộp bút thứ ba (hai hộp vẫn dùng tốt)",
+       "nhom": "Mong muốn",
+       "vi_sao": "Chưa có vẫn ổn."
+      },
+      {
+       "cau": "Bỏ ống heo 20 nghìn mỗi tuần",
+       "nhom": "Tiết kiệm",
+       "vi_sao": "Để dành cho mục tiêu sau này."
+      },
+      {
+       "cau": "Vé xem phim (bạn rủ cuối tuần)",
+       "nhom": "Mong muốn",
+       "vi_sao": "Vui nhưng có thể chờ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Năm bước lập kế hoạch",
+   "ten_ngan": "Lập kế hoạch",
+   "ma": [
+    "K2",
+    "U1"
+   ],
+   "phut": 7,
+   "muc_tieu": "Lập được bảng thu chi cân đối",
+   "khoi_dong": "Biết mình có 500 nghìn. Bạn sẽ viết gì đầu tiên lên tờ giấy?",
+   "dinh_nghia": [
+    {
+     "ten": "Kế hoạch chi tiêu",
+     "html": "Bảng ghi <b>số tiền có</b> và <b>dự định dùng</b> trước khi tiêu."
+    },
+    {
+     "ten": "Cân đối",
+     "html": "Tổng các khoản <b>không vượt quá</b> số tiền có."
+    }
+   ],
+   "y": [
+    "Ghi số tiền có và mục tiêu tiết kiệm.",
+    "Liệt kê các khoản, ghi khoản thiết yếu trước.",
+    "Cộng lại. Vượt thì giảm khoản mong muốn trước."
+   ],
+   "nhan_manh": "Tiền có ≥ thiết yếu + tiết kiệm + mong muốn",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ghi số tiền có",
+     "Đặt mục tiêu tiết kiệm",
+     "Ghi khoản thiết yếu",
+     "Thêm khoản mong muốn",
+     "Cộng lại, chỉnh cho vừa"
+    ],
+    "mo_ta": "Ghi số tiền có → Đặt mục tiêu tiết kiệm → Ghi khoản thiết yếu → Thêm khoản mong muốn → Cộng lại, chỉnh cho vừa"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: kế hoạch tháng của Minh (số ví dụ)",
+    "de": "Minh có 500 nghìn đồng cho một tháng.",
+    "cot": [
+     "Khoản",
+     "Nhóm",
+     "Số tiền"
+    ],
+    "dong": [
+     [
+      "Vé xe buýt",
+      "Thiết yếu",
+      "180 nghìn"
+     ],
+     [
+      "Vở, bút",
+      "Thiết yếu",
+      "70 nghìn"
+     ],
+     [
+      "Góp mua xe đạp",
+      "Tiết kiệm",
+      "100 nghìn"
+     ],
+     [
+      "Ăn vặt, xem phim",
+      "Mong muốn",
+      "150 nghìn"
+     ],
+     [
+      "Tổng",
+      "",
+      "500 nghìn"
+     ]
+    ],
+    "ket_luan": "Tổng đúng bằng số tiền có"
+   },
+   "loi_hay_gap": [
+    "Ghi khoản mong muốn trước rồi mới tới tiền xe, tiền vở.",
+    "Quên các khoản nhỏ. Mỗi ngày 10 nghìn là 300 nghìn một tháng."
+   ],
+   "tom_tat": "Ghi tiền có, tiết kiệm, thiết yếu, mong muốn, rồi cộng lại",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Tổng các khoản dự định là 560 nghìn, bạn chỉ có 500 nghìn. Nên làm gì trước?",
+     "dung": "Giảm khoản mong muốn",
+     "sai": [
+      "Bỏ tiền xe tới trường",
+      "Vay bạn 60 nghìn",
+      "Giữ nguyên, tính sau"
+     ],
+     "giai": "Khoản mong muốn có thể chờ.",
+     "goi_y": "Khoản nào giảm bớt mà ít ảnh hưởng nhất?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Mỗi ngày đi học mua một ly nước 12 nghìn, tháng có 22 ngày học. Hết bao nhiêu?",
+     "dung": "264 nghìn",
+     "sai": [
+      "34 nghìn",
+      "120 nghìn",
+      "360 nghìn"
+     ],
+     "giai": "12 × 22 = 264.",
+     "goi_y": "Nhân số tiền một ngày với số ngày."
+    }
+   ]
+  },
+  {
+   "ten": "Khi kế hoạch bị lệch",
+   "ten_ngan": "Điều chỉnh",
+   "ma": [
+    "K3",
+    "U2"
+   ],
+   "phut": 7,
+   "muc_tieu": "Theo dõi, điều chỉnh khi có việc phát sinh",
+   "khoi_dong": "Tuần thứ hai, bút chì màu hỏng và bạn thân sinh nhật. Kế hoạch có hỏng luôn không?",
+   "dinh_nghia": [
+    {
+     "ten": "Theo dõi",
+     "html": "Ghi lại <b>ngay khi chi</b>, mỗi tuần so với kế hoạch một lần."
+    },
+    {
+     "ten": "Khoản phát sinh",
+     "html": "Khoản <b>không dự tính trước</b> nhưng phải xử lý."
+    }
+   ],
+   "y": [
+    "Ghi mỗi lần chi: ngày, món, số tiền.",
+    "Có khoản phát sinh thì chuyển từ khoản mong muốn sang.",
+    "Khó quá thì nói với bố mẹ sớm, đừng giấu."
+   ],
+   "nhan_manh": "Ghi → so → chỉnh",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/tieu_mot_tuan.png",
+    "mo_ta": "Biểu đồ một bạn tiêu hết 500 nghìn đồng của cả tháng chỉ trong tuần đầu, số ví dụ"
+   },
+   "vi_du_bang": {
+    "tieu_de": "Ví dụ: Minh xử lý quà sinh nhật 60 nghìn",
+    "de": "Khoản phát sinh: quà cho bạn thân. Tổng vẫn phải là 500 nghìn.",
+    "cot": [
+     "Khoản",
+     "Trước",
+     "Sau"
+    ],
+    "dong": [
+     [
+      "Thiết yếu",
+      "250",
+      "250"
+     ],
+     [
+      "Tiết kiệm",
+      "100",
+      "100"
+     ],
+     [
+      "Mong muốn khác",
+      "150",
+      "90"
+     ],
+     [
+      "Quà sinh nhật",
+      "0",
+      "60"
+     ],
+     [
+      "Tổng",
+      "500",
+      "500"
+     ]
+    ],
+    "ket_luan": "Lấy từ khoản mong muốn, tổng không đổi"
+   },
+   "loi_hay_gap": [
+    "Thấy lệch một lần rồi bỏ luôn kế hoạch.",
+    "Vay tiền bạn để giữ nguyên các khoản mong muốn."
+   ],
+   "tom_tat": "Ghi mỗi lần chi, so mỗi tuần, chỉnh khi lệch",
+   "hoi": [
+    {
+     "k": "mc",
+     "hoi": "Có khoản phát sinh 40 nghìn, nên lấy từ đâu trước?",
+     "dung": "Khoản mong muốn",
+     "sai": [
+      "Tiền xe tới trường",
+      "Tiền thuốc",
+      "Vay bạn bè"
+     ],
+     "giai": "Khoản mong muốn có thể giảm mà ít ảnh hưởng.",
+     "goi_y": "Khoản nào chưa có vẫn ổn?"
+    },
+    {
+     "k": "mc",
+     "hoi": "Vì sao nên ghi ngay khi chi?",
+     "dung": "Để không quên các khoản nhỏ",
+     "sai": [
+      "Để khoe với bạn",
+      "Để tiêu nhanh hơn",
+      "Vì thầy cô bắt buộc"
+     ],
+     "giai": "Các khoản nhỏ rất dễ quên.",
+     "goi_y": "Bạn có nhớ hết những món đã mua tuần trước không?"
+    }
+   ]
+  }
+ ],
+ "phieu": [
+  {
+   "cau": "Xếp nhóm và nói điều xảy ra nếu không mua. Dòng đầu đã làm mẫu.",
+   "ma": [
+    "K1"
+   ],
+   "dong": 0,
+   "dap_an": "Chấp nhận cách xếp khác nếu học sinh nêu hoàn cảnh hợp lý.",
+   "phan": "Phần A. Làm quen",
+   "bang": {
+    "dau": [
+     "Khoản",
+     "Nếu không mua?",
+     "Nhóm"
+    ],
+    "hang": [
+     [
+      "Vé xe buýt (mẫu)",
+      "Không tới trường được",
+      "Thiết yếu"
+     ],
+     [
+      "Vở mới khi vở cũ đã hết",
+      "",
+      ""
+     ],
+     [
+      "Móc khóa bạn nào cũng có",
+      "",
+      ""
+     ],
+     [
+      "Để dành mua sách ôn thi",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "Vé xe buýt (mẫu)",
+      "Không tới trường được",
+      "Thiết yếu"
+     ],
+     [
+      "Vở mới khi vở cũ đã hết",
+      "Không ghi bài được",
+      "Thiết yếu"
+     ],
+     [
+      "Móc khóa bạn nào cũng có",
+      "Vẫn ổn",
+      "Mong muốn"
+     ],
+     [
+      "Để dành mua sách ôn thi",
+      "Lâu hơn mới đủ tiền",
+      "Tiết kiệm"
+     ]
+    ],
+    "lam_mau": [
+     0
+    ]
+   }
+  },
+  {
+   "cau": "Lan có 400 nghìn. Xe 160, đồ dùng 40, muốn để dành 25% số tiền. Còn bao nhiêu cho khoản mong muốn?",
+   "ma": [
+    "K2",
+    "D1"
+   ],
+   "dong": 3,
+   "dap_an": "Để dành 100. Còn 400 − 160 − 40 − 100 = 100 nghìn.",
+   "goi_y": "25% của 400 là bao nhiêu?"
+  },
+  {
+   "cau": "Giữa tháng Lan phải mua kính bảo hộ 45 nghìn cho giờ thí nghiệm. Chỉnh kế hoạch và giải thích.",
+   "ma": [
+    "D2",
+    "U1",
+    "K3"
+   ],
+   "dong": 4,
+   "dap_an": "Lấy 45 nghìn từ khoản mong muốn, còn 55 nghìn. Kính là khoản cần vì giờ thí nghiệm bắt buộc có.",
+   "phan": "Phần B. Vận dụng"
+  },
+  {
+   "cau": "Bạn muốn mua đàn ukulele 720 nghìn. Lập hai phương án tiết kiệm và chọn một.",
+   "ma": [
+    "D1",
+    "U1",
+    "U2"
+   ],
+   "dong": 2,
+   "dap_an": "Nhiều đáp án đúng. Phép tính phải khớp 720 và có nói điều phải bỏ bớt.",
+   "phan": "Phần nâng cao",
+   "nang_cao": true,
+   "buoc": [
+    "Mỗi phương án phải bỏ bớt khoản nào?",
+    "Phương án nào dễ giữ hơn?",
+    "Có cách nào khác không, ví dụ mượn đàn để thử trước?"
+   ],
+   "bang": {
+    "dau": [
+     "Phương án",
+     "Mỗi tháng để dành",
+     "Mấy tháng"
+    ],
+    "hang": [
+     [
+      "A",
+      "",
+      ""
+     ],
+     [
+      "B",
+      "",
+      ""
+     ]
+    ],
+    "dap_an": [
+     [
+      "A",
+      "120 nghìn",
+      "6"
+     ],
+     [
+      "B",
+      "180 nghìn",
+      "4"
+     ]
+    ]
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Khoản thiết yếu là gì?",
+   "dung": "Khoản thiếu thì ảnh hưởng ngay tới học tập, sức khỏe",
+   "sai": [
+    "Khoản tốn nhiều tiền nhất trong tháng",
+    "Khoản mà bạn bè trong lớp đều có",
+    "Khoản mua để vui vào cuối tuần"
+   ],
+   "giai": "Xét hậu quả khi thiếu."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K1"
+   ],
+   "hoi": "Khoản nào là tiết kiệm?",
+   "dung": "Để riêng 50 nghìn mua sách tham khảo",
+   "sai": [
+    "Mua hai món được giảm giá",
+    "Tiền xe buýt",
+    "Mua trà sữa cỡ nhỏ"
+   ],
+   "giai": "Để dành cho mục tiêu sau."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Bước đầu tiên khi lập kế hoạch là gì?",
+   "dung": "Ghi số tiền mình có",
+   "sai": [
+    "Đi mua đồ",
+    "Hỏi bạn mua gì",
+    "Xem quảng cáo"
+   ],
+   "giai": "Biết có bao nhiêu mới chia được."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K3"
+   ],
+   "hoi": "Khoản phát sinh là khoản thế nào?",
+   "dung": "Không dự tính trước",
+   "sai": [
+    "Lớn nhất trong tháng",
+    "Luôn là mong muốn",
+    "Do bạn bè trả"
+   ],
+   "giai": "Ví dụ: đồ dùng bị hỏng."
+  },
+  {
+   "nhom": "NB",
+   "ma": [
+    "K2"
+   ],
+   "hoi": "Tổng các khoản so với số tiền có phải thế nào?",
+   "dung": "Không vượt quá",
+   "sai": [
+    "Luôn gấp đôi",
+    "Luôn lớn hơn",
+    "Không liên quan"
+   ],
+   "giai": "Đó là cân đối."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Có 400 nghìn: xe 150, vở 50, tiết kiệm 80. Còn bao nhiêu cho mong muốn?",
+   "dung": "120 nghìn",
+   "sai": [
+    "200 nghìn",
+    "280 nghìn",
+    "100 nghìn"
+   ],
+   "giai": "400 − 280 = 120."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U1"
+   ],
+   "hoi": "Mua đôi giày 450 nghìn từ quỹ xe đạp. Điều gì xảy ra với mục tiêu xe đạp?",
+   "dung": "Bị lùi lại",
+   "sai": [
+    "Tới nhanh hơn",
+    "Không đổi",
+    "Tự hoàn thành"
+   ],
+   "giai": "Chọn món này là bỏ qua hoặc lùi món kia."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "D2",
+    "K3"
+   ],
+   "hoi": "Bút hỏng, cần 30 nghìn. Cách nào hợp lý nhất?",
+   "dung": "Giảm 30 nghìn ở khoản ăn vặt",
+   "sai": [
+    "Không mua bút, ngừng ghi bài",
+    "Vay bạn rồi tính sau",
+    "Bỏ hết kế hoạch"
+   ],
+   "giai": "Lấy từ khoản mong muốn."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "U2"
+   ],
+   "hoi": "Vì sao tiêu hết tiền sớm ảnh hưởng tới gia đình?",
+   "dung": "Bố mẹ phải bù thêm ngoài dự tính",
+   "sai": [
+    "Bạn bè sẽ buồn",
+    "Cửa hàng đóng cửa",
+    "Không ảnh hưởng gì"
+   ],
+   "giai": "Gia đình cũng có kế hoạch riêng."
+  },
+  {
+   "nhom": "TH",
+   "ma": [
+    "K1",
+    "U1"
+   ],
+   "hoi": "Hai bạn cùng mua điện thoại. Với bạn nào đây gần với khoản cần hơn?",
+   "dung": "Bạn ở xa nhà, chưa có máy để liên lạc",
+   "sai": [
+    "Bạn muốn đổi màu khác",
+    "Bạn thấy lớp có người mua",
+    "Bạn thích chụp ảnh đẹp hơn"
+   ],
+   "giai": "Xét hoàn cảnh cụ thể."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Mỗi ngày học mua đồ uống 15 nghìn, tháng 20 ngày học. Hết bao nhiêu nghìn đồng?",
+   "so": 300,
+   "giai": "15 × 20 = 300."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D1"
+   ],
+   "hoi": "Muốn có 480 nghìn sau 4 tháng. Mỗi tháng cần để dành bao nhiêu nghìn đồng?",
+   "so": 120,
+   "giai": "480 : 4 = 120."
+  },
+  {
+   "nhom": "VD",
+   "ma": [
+    "D2",
+    "U2"
+   ],
+   "hoi": "Tuần 3 còn 60 nghìn, vẫn cần 50 nghìn tiền xe. Bạn rủ đi xem phim 70 nghìn. Cách nào hợp lý?",
+   "dung": "Giữ tiền xe, hẹn bạn tháng sau hoặc rủ chơi ở nhà",
+   "sai": [
+    "Đi xem phim, đi học bằng cách xin tiền bạn",
+    "Vay thêm để làm cả hai",
+    "Nghỉ học vài hôm"
+   ],
+   "giai": "Giữ khoản thiết yếu và vẫn giữ được tình bạn."
+  }
+ ],
+ "slide": [
+  {
+   "kieu": "hoi",
+   "nhan": "Khởi động",
+   "tieu_de": "Vì sao tuần đầu đã hết tiền?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/tieu_mot_tuan.png",
+    "mo_ta": "Biểu đồ một bạn tiêu hết 500 nghìn đồng của cả tháng chỉ trong tuần đầu, số ví dụ"
+   },
+   "hoi": "Bút viết hết mực và một chiếc ốp điện thoại mới: khoản nào có thể đợi?",
+   "the": [
+    {
+     "ten": "Viết nhanh 1 phút",
+     "noi": "Ghi một ý vào giấy, đưa cho bạn bên cạnh đọc.",
+     "mau": "cam"
+    }
+   ],
+   "chot": "Món nào có thể chờ?",
+   "ghi_chu": "Chưa sửa câu trả lời. Ghi lại vài ý để cuối bài quay lại."
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "500 nghìn đồng được chia thế nào?",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_phan.png",
+    "mo_ta": "Ví dụ chia 500 nghìn đồng: thiết yếu 250, mong muốn 150, tiết kiệm 100"
+   },
+   "the": [
+    {
+     "ten": "Khoản thiết yếu",
+     "noi": "Không có thì ảnh hưởng ngay tới học tập, sức khỏe, đi lại."
+    },
+    {
+     "ten": "Khoản mong muốn",
+     "noi": "Có thì vui, chưa có vẫn ổn."
+    }
+   ],
+   "chot": "Thiết yếu là khoản thiếu thì ảnh hưởng ngay",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Xếp theo giá: món rẻ thì cho là cần. Phải xét hậu quả khi không có."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Xếp nhóm các khoản chi của Minh",
+   "cot": [
+    "Khoản chi",
+    "Nếu không mua?",
+    "Nhóm"
+   ],
+   "dong": [
+    [
+     "Vở và bút",
+     "Không có gì để ghi bài",
+     "Thiết yếu"
+    ],
+    [
+     "Vé xe buýt",
+     "Không tới trường được",
+     "Thiết yếu"
+    ],
+    [
+     "Trà sữa",
+     "Vẫn ổn",
+     "Mong muốn"
+    ],
+    [
+     "Góp quỹ mua xe đạp",
+     "Lâu hơn mới đủ tiền",
+     "Tiết kiệm"
+    ]
+   ],
+   "nhan_manh": [
+    3
+   ],
+   "chot": "Câu trả lời phụ thuộc hoàn cảnh mỗi người",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Hỏi: nếu không mua tháng này thì sao?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Thế nào là thiết yếu?",
+   "cau": 1
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Năm bước, làm theo thứ tự",
+   "hinh": {
+    "loai": "so_do",
+    "o": [
+     "Ghi số tiền có",
+     "Đặt mục tiêu tiết kiệm",
+     "Ghi khoản thiết yếu",
+     "Thêm khoản mong muốn",
+     "Cộng lại, chỉnh cho vừa"
+    ],
+    "mo_ta": "Ghi số tiền có → Đặt mục tiêu tiết kiệm → Ghi khoản thiết yếu → Thêm khoản mong muốn → Cộng lại, chỉnh cho vừa"
+   },
+   "the": [
+    {
+     "ten": "Kế hoạch chi tiêu",
+     "noi": "Bảng ghi số tiền có và dự định dùng trước khi tiêu."
+    },
+    {
+     "ten": "Cân đối",
+     "noi": "Tổng các khoản không vượt quá số tiền có."
+    }
+   ],
+   "chot": "Ghi tiền có, tiết kiệm, thiết yếu, mong muốn, rồi cộng lại",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Ghi khoản mong muốn trước rồi mới tới tiền xe, tiền vở."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Kế hoạch tháng của Minh (số ví dụ)",
+   "cot": [
+    "Khoản",
+    "Nhóm",
+    "Số tiền"
+   ],
+   "dong": [
+    [
+     "Vé xe buýt",
+     "Thiết yếu",
+     "180 nghìn"
+    ],
+    [
+     "Vở, bút",
+     "Thiết yếu",
+     "70 nghìn"
+    ],
+    [
+     "Góp mua xe đạp",
+     "Tiết kiệm",
+     "100 nghìn"
+    ],
+    [
+     "Ăn vặt, xem phim",
+     "Mong muốn",
+     "150 nghìn"
+    ],
+    [
+     "Tổng",
+     "",
+     "500 nghìn"
+    ]
+   ],
+   "nhan_manh": [
+    4
+   ],
+   "chot": "Tổng đúng bằng số tiền có",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Minh có 500 nghìn đồng cho một tháng."
+  },
+  {
+   "kieu": "video",
+   "nhan": "Video",
+   "tieu_de": "Video: Tiền tiêu vặt đi đâu?",
+   "buoc": [
+    {
+     "ten": "Xem một lượt"
+    },
+    {
+     "ten": "Tới Tạm dừng thì tự làm"
+    },
+    {
+     "ten": "Ghi lại một ý mới"
+    }
+   ],
+   "chot": "Dừng ở chỗ Tạm dừng, đừng xem trước đáp án",
+   "ghi_chu": "Dừng video ở cảnh Tạm dừng, chờ đủ thời gian."
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Bắt đầu từ đâu?",
+   "cau": 3
+  },
+  {
+   "kieu": "hinh",
+   "nhan": "Khái niệm",
+   "tieu_de": "Tuần đầu đã hết tiền",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/tieu_mot_tuan.png",
+    "mo_ta": "Biểu đồ một bạn tiêu hết 500 nghìn đồng của cả tháng chỉ trong tuần đầu, số ví dụ"
+   },
+   "the": [
+    {
+     "ten": "Theo dõi",
+     "noi": "Ghi lại ngay khi chi, mỗi tuần so với kế hoạch một lần."
+    },
+    {
+     "ten": "Khoản phát sinh",
+     "noi": "Khoản không dự tính trước nhưng phải xử lý."
+    }
+   ],
+   "chot": "Ghi mỗi lần chi, so mỗi tuần, chỉnh khi lệch",
+   "ghi_chu": "Cho học sinh nhìn hình và nói trước, rồi mới đọc chữ. Lỗi hay gặp: Thấy lệch một lần rồi bỏ luôn kế hoạch."
+  },
+  {
+   "kieu": "bang",
+   "nhan": "Ví dụ",
+   "tieu_de": "Minh xử lý quà sinh nhật 60 nghìn",
+   "cot": [
+    "Khoản",
+    "Trước",
+    "Sau"
+   ],
+   "dong": [
+    [
+     "Thiết yếu",
+     "250",
+     "250"
+    ],
+    [
+     "Tiết kiệm",
+     "100",
+     "100"
+    ],
+    [
+     "Mong muốn khác",
+     "150",
+     "90"
+    ],
+    [
+     "Quà sinh nhật",
+     "0",
+     "60"
+    ],
+    [
+     "Tổng",
+     "500",
+     "500"
+    ]
+   ],
+   "nhan_manh": [
+    4
+   ],
+   "chot": "Lấy từ khoản mong muốn, tổng không đổi",
+   "ghi_chu": "Che dòng cuối, cho học sinh đoán trước khi mở. Khoản phát sinh: quà cho bạn thân. Tổng vẫn phải là 500 nghìn."
+  },
+  {
+   "kieu": "so_sanh",
+   "nhan": "Đối chiếu",
+   "tieu_de": "Hai cách nghĩ khi thấy đồ giảm giá",
+   "hai": [
+    {
+     "ten": "Chủ động",
+     "noi": [
+      "• Món này có trong kế hoạch không?",
+      "• Không mua thì có sao không?",
+      "• Cần thì mua, không cần thì thôi"
+     ],
+     "mau": "teal"
+    },
+    {
+     "ten": "Theo ý thích",
+     "noi": [
+      "• “Giảm một nửa là lời rồi”",
+      "• “Ai cũng có”",
+      "• Quên hỏi: mình bỏ qua điều gì?"
+     ],
+     "mau": "do"
+    }
+   ],
+   "chot": "Giảm giá mà không cần thì vẫn là chi thêm",
+   "ghi_chu": "Hỏi trước: em sẽ sửa câu nào?"
+  },
+  {
+   "kieu": "tu_kiem_tra",
+   "nhan": "Tự kiểm tra",
+   "tieu_de": "Khoản phát sinh là gì?",
+   "cau": 4
+  },
+  {
+   "kieu": "the",
+   "nhan": "Phiếu học tập",
+   "tieu_de": "Nhóm 3 bạn, mỗi bạn một vai",
+   "the": [
+    {
+     "ten": "Bạn 1: Người ghi",
+     "noi": "Viết bảng, cộng tổng."
+    },
+    {
+     "ten": "Bạn 2: Người hỏi",
+     "noi": "Hỏi: nếu không mua thì sao?"
+    },
+    {
+     "ten": "Bạn 3: Người soát",
+     "noi": "Kiểm tra tổng và mục tiêu tiết kiệm."
+    }
+   ],
+   "chot": "Đổi vai khi sang câu tiếp theo",
+   "ghi_chu": "Đi quanh lớp, hỏi: vì sao nhóm em chọn vậy?"
+  },
+  {
+   "kieu": "buoc",
+   "nhan": "Bài cá nhân",
+   "tieu_de": "Kế hoạch một tháng của tôi",
+   "buoc": [
+    {
+     "ten": "Ghi mục tiêu tiết kiệm và số tiền để dành."
+    },
+    {
+     "ten": "Liệt kê ít nhất 6 khoản, ghi nhóm và số tiền."
+    },
+    {
+     "ten": "Cộng tổng, kiểm tra không vượt 600 nghìn."
+    },
+    {
+     "ten": "Nêu một khoản phát sinh và cho thấy bạn chỉnh bảng thế nào."
+    }
+   ],
+   "chot": "Tự kiểm bằng danh sách cuối bài trước khi nộp",
+   "ghi_chu": "Hãy tưởng tượng bạn có 600 nghìn cho tháng tới. Đừng ghi số tiền thật của gia đình. Lập kế hoạch để cuối tháng vẫn còn tiền cho điều quan trọng."
+  },
+  {
+   "kieu": "ghi_nho",
+   "nhan": "Tổng kết",
+   "tieu_de": "Ghi vở 3 ý",
+   "y": [
+    "Thiết yếu là khoản thiếu thì ảnh hưởng ngay",
+    "Ghi tiền có, tiết kiệm, thiết yếu, mong muốn, rồi cộng lại",
+    "Ghi mỗi lần chi, so mỗi tuần, chỉnh khi lệch"
+   ],
+   "chot": "Quyết định trước, tiêu chủ động",
+   "ghi_chu": "Trả lại tờ giấy đầu bài cho học sinh tự sửa."
+  }
+ ],
+ "video": [
+  {
+   "tieu_de": "Tiền tiêu vặt đi đâu?",
+   "loi": "Khoa nhận năm trăm nghìn đồng đầu tháng. Một tuần sau, ví trống không. Khoa không nhớ mình đã tiêu gì. Chuyện này có quen với bạn không?",
+   "y": [
+    "Giáo dục công dân 8"
+   ]
+  },
+  {
+   "tieu_de": "Nhìn lại một tuần",
+   "loi": "Mỗi cột là tiền tiêu trong một ngày. Đường màu đậm là tổng đã tiêu. Tới Chủ nhật, đường này chạm mức năm trăm. Cả tháng còn lại không còn đồng nào.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/tieu_mot_tuan.png",
+    "mo_ta": "Biểu đồ một bạn tiêu hết 500 nghìn đồng của cả tháng chỉ trong tuần đầu, số ví dụ"
+   }
+  },
+  {
+   "tieu_de": "Cần hay muốn?",
+   "loi": "Hãy hỏi một câu: nếu tháng này không mua thì sao? Không có vé xe thì không tới trường được, đó là khoản thiết yếu. Không có trà sữa thì vẫn ổn, đó là khoản mong muốn.",
+   "bang": {
+    "cot": [
+     "Khoản chi",
+     "Nếu không mua?",
+     "Nhóm"
+    ],
+    "dong": [
+     [
+      "Vở và bút",
+      "Không có gì để ghi bài",
+      "Thiết yếu"
+     ],
+     [
+      "Vé xe buýt",
+      "Không tới trường được",
+      "Thiết yếu"
+     ],
+     [
+      "Trà sữa",
+      "Vẫn ổn",
+      "Mong muốn"
+     ],
+     [
+      "Góp quỹ mua xe đạp",
+      "Lâu hơn mới đủ tiền",
+      "Tiết kiệm"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Chia tiền từ đầu",
+   "loi": "Đây là một ví dụ. Một nửa cho khoản thiết yếu. Một phần để tiết kiệm. Phần còn lại cho khoản mong muốn. Tỉ lệ có thể khác, tùy hoàn cảnh của mỗi nhà.",
+   "hinh": {
+    "loai": "anh",
+    "tep": "hinh/ba_phan.png",
+    "mo_ta": "Ví dụ chia 500 nghìn đồng: thiết yếu 250, mong muốn 150, tiết kiệm 100"
+   }
+  },
+  {
+   "tieu_de": "Đến lượt bạn",
+   "loi": "Thử tính nhé. Bạn có ba trăm nghìn. Khoản thiết yếu là một trăm sáu mươi. Để dành năm mươi. Vậy còn bao nhiêu cho khoản mong muốn? Tạm dừng để tính.",
+   "thu": "Có 300 nghìn. Thiết yếu 160, tiết kiệm 50. Còn bao nhiêu cho mong muốn?",
+   "dung_lai": 5
+  },
+  {
+   "tieu_de": "Kiểm tra",
+   "loi": "Còn chín mươi nghìn. Nhớ rằng tiết kiệm được để riêng ngay từ đầu, không phải phần thừa cuối tháng.",
+   "cong_thuc": "300 − 160 − 50 = 90"
+  },
+  {
+   "tieu_de": "Một kế hoạch đầy đủ",
+   "loi": "Minh ghi khoản thiết yếu trước, rồi khoản tiết kiệm, cuối cùng mới tới khoản mong muốn. Cộng lại vừa đúng năm trăm nghìn. Nếu vượt, Minh sẽ giảm khoản mong muốn trước.",
+   "bang": {
+    "cot": [
+     "Khoản",
+     "Nhóm",
+     "Số tiền"
+    ],
+    "dong": [
+     [
+      "Vé xe buýt",
+      "Thiết yếu",
+      "180 nghìn"
+     ],
+     [
+      "Vở, bút",
+      "Thiết yếu",
+      "70 nghìn"
+     ],
+     [
+      "Góp mua xe đạp",
+      "Tiết kiệm",
+      "100 nghìn"
+     ],
+     [
+      "Ăn vặt, xem phim",
+      "Mong muốn",
+      "150 nghìn"
+     ],
+     [
+      "Tổng",
+      "",
+      "500 nghìn"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Khi có việc bất ngờ",
+   "loi": "Bạn thân sinh nhật, Minh cần sáu mươi nghìn mua quà. Minh lấy từ khoản mong muốn. Khoản thiết yếu và tiết kiệm giữ nguyên. Tổng vẫn là năm trăm.",
+   "bang": {
+    "cot": [
+     "Khoản",
+     "Trước",
+     "Sau"
+    ],
+    "dong": [
+     [
+      "Thiết yếu",
+      "250",
+      "250"
+     ],
+     [
+      "Tiết kiệm",
+      "100",
+      "100"
+     ],
+     [
+      "Mong muốn khác",
+      "150",
+      "90"
+     ],
+     [
+      "Quà sinh nhật",
+      "0",
+      "60"
+     ],
+     [
+      "Tổng",
+      "500",
+      "500"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Khi thấy giảm giá",
+   "loi": "Thấy món đồ giảm một nửa, hãy dừng lại một chút. Món này có trong kế hoạch không? Nếu không cần, thì không mua mới là giữ được tiền.",
+   "so_sanh": [
+    {
+     "ten": "Chủ động",
+     "y": [
+      "Món này có trong kế hoạch không?",
+      "Không mua thì có sao không?",
+      "Cần thì mua, không cần thì thôi"
+     ]
+    },
+    {
+     "ten": "Theo ý thích",
+     "y": [
+      "“Giảm một nửa là lời rồi”",
+      "“Ai cũng có”",
+      "Quên hỏi: mình bỏ qua điều gì?"
+     ]
+    }
+   ]
+  },
+  {
+   "tieu_de": "Nhớ ba điều",
+   "loi": "Kế hoạch không cấm bạn mua đồ mình thích. Nó giúp bạn mua được điều mình thật sự muốn. Hãy thử với tháng tới nhé.",
+   "buoc": [
+    "Thiết yếu là khoản thiếu thì ảnh hưởng ngay",
+    "Để dành ngay, cộng lại cho vừa",
+    "Ghi mỗi lần chi, chỉnh khi lệch"
+   ],
+   "nhan_vat": "vui"
+  }
+ ],
+ "ngan_hang_web": [
+  {
+   "k": "mc",
+   "hoi": "Khoản nào là thiết yếu với một học sinh đi học xa nhà?",
+   "dung": "Vé xe buýt tới trường",
+   "sai": [
+    "Ốp điện thoại mới",
+    "Trà sữa mỗi ngày",
+    "Vé xem ca nhạc"
+   ],
+   "giai": "Không có vé thì không tới trường được."
+  },
+  {
+   "k": "mc",
+   "hoi": "Kế hoạch chi tiêu nên lập vào lúc nào?",
+   "dung": "Trước khi tiêu",
+   "sai": [
+    "Sau khi hết tiền",
+    "Khi bị nhắc",
+    "Cuối năm"
+   ],
+   "giai": "Kế hoạch là quyết định trước."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bạn có 300 nghìn: thiết yếu 160, tiết kiệm 50. Tối đa bao nhiêu cho mong muốn?",
+   "dung": "90 nghìn",
+   "sai": [
+    "140 nghìn",
+    "250 nghìn",
+    "110 nghìn"
+   ],
+   "giai": "300 − 160 − 50 = 90."
+  },
+  {
+   "k": "mc",
+   "hoi": "Muốn mua đôi giày 600 nghìn, mỗi tháng để dành 100 nghìn. Mất bao lâu?",
+   "dung": "6 tháng",
+   "sai": [
+    "5 tháng",
+    "10 tháng",
+    "1 tháng"
+   ],
+   "giai": "600 : 100 = 6."
+  },
+  {
+   "k": "mc",
+   "hoi": "Món đồ giảm giá 50% nhưng bạn không cần. Mua thì sao?",
+   "dung": "Vẫn là chi thêm tiền",
+   "sai": [
+    "Tiết kiệm được một nửa",
+    "Không tốn tiền",
+    "Trở thành khoản thiết yếu"
+   ],
+   "giai": "Không mua thì giữ được cả số tiền."
+  },
+  {
+   "k": "mc",
+   "hoi": "Kế hoạch cân đối nghĩa là gì?",
+   "dung": "Tổng chi không vượt quá tiền có",
+   "sai": [
+    "Các khoản bằng nhau",
+    "Không chi khoản nào",
+    "Chỉ mua đồ rẻ"
+   ],
+   "giai": "So tổng các khoản với số tiền có."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bạn bè rủ mua món đang thịnh hành. Việc nào nên làm trước?",
+   "dung": "Xem lại kế hoạch",
+   "sai": [
+    "Mua ngay kẻo hết",
+    "Vay tiền",
+    "Giấu bố mẹ"
+   ],
+   "giai": "Kế hoạch giúp quyết định tỉnh táo hơn."
+  },
+  {
+   "k": "mc",
+   "hoi": "Bao lâu nên so chi tiêu với kế hoạch một lần?",
+   "dung": "Mỗi tuần",
+   "sai": [
+    "Mỗi năm",
+    "Không cần",
+    "Khi hết tiền"
+   ],
+   "giai": "So sớm thì còn kịp chỉnh."
+  },
+  {
+   "k": "mc",
+   "hoi": "Tuần đầu tiêu 200 trong 500 nghìn của tháng 4 tuần. Mỗi tuần còn lại nên tiêu nhiều nhất bao nhiêu?",
+   "dung": "100 nghìn",
+   "sai": [
+    "125 nghìn",
+    "200 nghìn",
+    "300 nghìn"
+   ],
+   "giai": "Còn 300 nghìn cho 3 tuần."
+  },
+  {
+   "k": "mc",
+   "hoi": "Khi gặp khó khăn về tiền, việc nào nên làm?",
+   "dung": "Nói sớm với bố mẹ",
+   "sai": [
+    "Vay người lạ trên mạng",
+    "Bỏ bữa sáng cả tháng",
+    "Giấu và chờ tháng sau"
+   ],
+   "giai": "Người lớn giúp được khi biết sớm."
+  },
+  {
+   "k": "ma",
+   "hoi": "Khoản nào thường là mong muốn?",
+   "dung": [
+    "Vé xem phim",
+    "Đồ chơi sưu tầm"
+   ],
+   "sai": [
+    "Vở ghi bài",
+    "Thuốc theo đơn"
+   ],
+   "giai": "Chưa có vẫn ổn."
+  },
+  {
+   "k": "ma",
+   "hoi": "Việc nào giúp giữ đúng kế hoạch?",
+   "dung": [
+    "Ghi lại mỗi lần chi",
+    "Để riêng tiền tiết kiệm ngay từ đầu"
+   ],
+   "sai": [
+    "Mua khi thấy giảm giá",
+    "Đợi cuối tháng mới xem lại"
+   ],
+   "giai": "Hai việc đầu làm cho tiền có chỗ rõ ràng."
+  },
+  {
+   "k": "ma",
+   "hoi": "Khi tổng dự định vượt số tiền có, cách nào hợp lý?",
+   "dung": [
+    "Giảm khoản mong muốn",
+    "Dời một món sang tháng sau"
+   ],
+   "sai": [
+    "Bỏ khoản đi lại tới trường",
+    "Vay để mua cho đủ"
+   ],
+   "giai": "Giữ khoản thiết yếu trước."
+  },
+  {
+   "k": "ma",
+   "hoi": "Kế hoạch chi tiêu cần có những gì?",
+   "dung": [
+    "Số tiền có",
+    "Các khoản dự định và số tiền"
+   ],
+   "sai": [
+    "Tên các bạn trong lớp",
+    "Giá của mọi món trong cửa hàng"
+   ],
+   "giai": "Có hai phần đó mới cân đối được."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp các bước lập kế hoạch.",
+   "buoc": [
+    "Ghi số tiền có",
+    "Đặt khoản tiết kiệm",
+    "Ghi khoản thiết yếu",
+    "Thêm khoản mong muốn",
+    "Cộng lại và chỉnh"
+   ],
+   "giai": "Mong muốn ghi sau cùng."
+  },
+  {
+   "k": "sx",
+   "hoi": "Sắp xếp việc cần làm khi có khoản phát sinh.",
+   "buoc": [
+    "Xem khoản đó có cần không",
+    "Chọn khoản mong muốn để giảm",
+    "Sửa lại bảng",
+    "Kiểm tra tổng"
+   ],
+   "giai": "Xét cần hay không trước."
+  },
+  {
+   "k": "dd",
+   "hoi": "Điền vào chỗ trống.",
+   "mau": "Khoản thiếu thì ảnh hưởng ngay là khoản {0}, khoản chưa có vẫn ổn là khoản {1}.",
+   "o": [
+    [
+     "thiết yếu",
+     "mong muốn",
+     "phát sinh"
+    ],
+    [
+     "mong muốn",
+     "thiết yếu",
+     "tiết kiệm"
+    ]
+   ],
+   "giai": "Hỏi: nếu không có thì sao?"
+  },
+  {
+   "k": "dd",
+   "hoi": "Hoàn thành câu.",
+   "mau": "Nên để dành {0} khi nhận tiền và ghi lại {1} khi chi.",
+   "o": [
+    [
+     "ngay",
+     "sau",
+     "cuối tháng"
+    ],
+    [
+     "ngay",
+     "tuần sau",
+     "cuối năm"
+    ]
+   ],
+   "giai": "Làm ngay thì không quên."
+  },
+  {
+   "k": "ds",
+   "hoi": "Món rẻ thì luôn là khoản thiết yếu.",
+   "dung": false,
+   "giai": "Phải xét hậu quả khi không có, không xét giá."
+  },
+  {
+   "k": "ds",
+   "hoi": "Cùng một món có thể là cần với người này và là muốn với người khác.",
+   "dung": true,
+   "giai": "Tùy hoàn cảnh mỗi người."
+  }
+ ],
+ "bia": {
+  "hinh": {
+   "loai": "anh",
+   "tep": "hinh/tieu_mot_tuan.png",
+   "mo_ta": "Biểu đồ một bạn tiêu hết 500 nghìn đồng của cả tháng chỉ trong tuần đầu, số ví dụ"
+  },
+  "the": [
+   {
+    "ten": "Cần và muốn",
+    "noi": "Xếp các khoản chi vào đúng nhóm"
+   },
+   {
+    "ten": "Điều chỉnh",
+    "noi": "Theo dõi, điều chỉnh khi có việc phát sinh"
+   }
+  ]
+ },
+ "chuan_bi": [
+  "Thẻ ghi các khoản chi để xếp nhóm.",
+  "Bảng kế hoạch trống cho mỗi học sinh.",
+  "Dặn học sinh dùng số tưởng tượng. Không yêu cầu nói về thu nhập của gia đình."
+ ],
+ "phan_hoa": [
+  {
+   "nhom": "Cần hỗ trợ thêm",
+   "cach": "Dùng bảng có sẵn các khoản, chỉ cần điền số và cộng."
+  },
+  {
+   "nhom": "Đúng nhịp lớp",
+   "cach": "Làm đủ phần A, B của phiếu."
+  },
+  {
+   "nhom": "Học nhanh",
+   "cach": "Lập kế hoạch 3 tháng cho một mục tiêu tiết kiệm."
+  }
+ ],
+ "bai_tap": {
+  "ten": "Kế hoạch một tháng của tôi",
+  "phu": "Làm cá nhân",
+  "diem": 10,
+  "tinh_huong": "Hãy tưởng tượng bạn có 600 nghìn cho tháng tới. Đừng ghi số tiền thật của gia đình. Lập kế hoạch để cuối tháng vẫn còn tiền cho điều quan trọng.",
+  "nhiem_vu": [
+   "Ghi mục tiêu tiết kiệm và số tiền để dành.",
+   "Liệt kê ít nhất 6 khoản, ghi nhóm và số tiền.",
+   "Cộng tổng, kiểm tra không vượt 600 nghìn.",
+   "Nêu một khoản phát sinh và cho thấy bạn chỉnh bảng thế nào."
+  ],
+  "cach_nop": [
+   "Làm vào phiếu báo cáo.",
+   "Bấm Start Assignment, tải file hoặc ảnh chụp rõ lên.",
+   "Xem lại bài đã nộp có mở được không."
+  ],
+  "tieu_chi": [
+   {
+    "ten": "Bảng cân đối",
+    "ma": [
+     "K2",
+     "D1"
+    ],
+    "diem": 4,
+    "muc": [
+     {
+      "diem": 4,
+      "mo_ta": "Đủ 6 khoản, đúng nhóm, tổng không vượt 600."
+     },
+     {
+      "diem": 2,
+      "mo_ta": "Đủ khoản nhưng sai tổng hoặc sai nhóm một khoản."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không cộng tổng hoặc vượt số tiền."
+     }
+    ]
+   },
+   {
+    "ten": "Điều chỉnh",
+    "ma": [
+     "K3",
+     "D2"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Bảng mới hợp lý, giữ khoản thiết yếu, tổng đúng."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Có chỉnh nhưng tổng chưa đúng."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không có bảng sau khi chỉnh."
+     }
+    ]
+   },
+   {
+    "ten": "Giải thích lựa chọn",
+    "ma": [
+     "U1",
+     "U2"
+    ],
+    "diem": 3,
+    "muc": [
+     {
+      "diem": 3,
+      "mo_ta": "Nói rõ được gì, bỏ qua gì, ảnh hưởng tới ai."
+     },
+     {
+      "diem": 1.5,
+      "mo_ta": "Có lý do nhưng chưa nói điều phải bỏ qua."
+     },
+     {
+      "diem": 0,
+      "mo_ta": "Không có lý do."
+     }
+    ]
+   }
+  ],
+  "han_chu": "22:00 thứ Bảy",
+  "goi_y": [
+   "Ghi khoản thiết yếu trước.",
+   "Đừng quên khoản nhỏ lặp lại mỗi ngày."
+  ],
+  "tu_kiem": [
+   "Có mục tiêu tiết kiệm cụ thể.",
+   "Tổng không vượt 600 nghìn.",
+   "Không ghi thông tin tiền bạc của gia đình."
+  ],
+  "muc_do": [
+   {
+    "ten": "Cơ bản",
+    "viec": "Dùng bảng có sẵn 6 khoản."
+   },
+   {
+    "ten": "Khá",
+    "viec": "Thêm sổ ghi chi tiêu cho một tuần."
+   },
+   {
+    "ten": "Nâng cao",
+    "viec": "Lập kế hoạch cho 3 tháng."
+   }
+  ]
+ },
+ "bao_cao": [
+  {
+   "ten": "Kế hoạch ban đầu",
+   "cau": [
+    "Mục tiêu tiết kiệm:",
+    "Các khoản, nhóm, số tiền:",
+    "Tổng:"
+   ],
+   "dong": 4
+  },
+  {
+   "ten": "Khi có khoản phát sinh",
+   "cau": [
+    "Khoản phát sinh:",
+    "Tôi giảm ở:",
+    "Tổng mới:"
+   ],
+   "dong": 2
+  },
+  {
+   "ten": "Nhìn lại",
+   "cau": [
+    "Tôi được gì, bỏ qua gì:",
+    "Điều này ảnh hưởng tới ai:"
+   ],
+   "dong": 3
+  }
+ ],
+ "so_tay": {
+  "ten": "Kế hoạch của Vy để mua sách",
+  "gioi_thieu": "Vy có 450 nghìn (số ví dụ), muốn mua bộ sách 240 nghìn sau 3 tháng.",
+  "phan": [
+   {
+    "ten": "Tính tiền để dành",
+    "y": [
+     "240 chia cho 3 tháng"
+    ],
+    "ket_qua": "Mỗi tháng để dành 80 nghìn.",
+    "cua_ban": "Mục tiêu của bạn chia ra mỗi tháng bao nhiêu?"
+   },
+   {
+    "ten": "Ghi khoản thiết yếu",
+    "y": [
+     "Xe 170, đồ dùng học tập 60"
+    ],
+    "ket_qua": "Còn 450 − 80 − 230 = 140 nghìn.",
+    "cua_ban": "Khoản thiết yếu của bạn là gì?"
+   },
+   {
+    "ten": "Chia khoản mong muốn",
+    "y": [
+     "Ăn vặt 90, quà nhỏ cho em 50"
+    ],
+    "ket_qua": "Tổng 80 + 230 + 140 = 450, vừa đủ.",
+    "cua_ban": "Tổng của bạn có vượt không?"
+   },
+   {
+    "ten": "Chỉnh khi có việc",
+    "y": [
+     "Vy phải mua áo mưa 40 nghìn"
+    ],
+    "ket_qua": "Giảm ăn vặt từ 90 còn 50. Tổng vẫn 450.",
+    "cua_ban": "Nếu có việc bất ngờ, bạn giảm khoản nào?"
+   }
+  ]
+ }
+}
